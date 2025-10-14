@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Changed from #dark to .heading-dark */
+.heading-dark {
+    color: #333;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-dark-h2 {
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light-h2 {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-dark-h3 {
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light-h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light-h4 {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-dark-h4 {
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light-h5 {
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-dark-h5 {
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-light-h6 {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+.heading-dark-h6 {
+    color: #333;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 130%;
+    display: block;
+}
+
+p {
+    max-width: 800px;
+    text-align: center;
+}
+
+hr.solid {
+  border-top: 3px solid #bbb;
+  width: 80%;
+  margin: 1rem auto;
+}
+
+/* Responsive heading sizes */
+@media (max-width: 1024px) {
+    .heading-dark, .heading-light {
+        font-size: 1.75rem;
+    }
+    
+    .heading-dark-h2, .heading-light-h2 {
+        font-size: 1.3rem;
+    }
+    
+    .heading-dark-h3, .heading-light-h3 {
+        font-size: 1.1rem;
+    }
+    
+    .heading-dark-h4, .heading-light-h4 {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .heading-dark, .heading-light {
+        font-size: 1.5rem;
+    }
+    
+    .heading-dark-h2, .heading-light-h2 {
+        font-size: 1.2rem;
+    }
+    
+    .heading-dark-h3, .heading-light-h3 {
+        font-size: 1rem;
+    }
+    
+    .heading-dark-h4, .heading-light-h4 {
+        font-size: 0.875rem;
+    }
+    
+    .heading-dark-h5, .heading-light-h5 {
+        font-size: 0.8rem;
+    }
+    
+    .heading-dark-h6, .heading-light-h6 {
+        font-size: 0.75rem;
+    }
+}
