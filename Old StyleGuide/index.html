@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <title>Peaked Bouldering</title>
+
+  <link href="css/header.css" rel="stylesheet">
+  <link href="css/interactive.css" rel="stylesheet">
+  <link href="css/global.css" rel="stylesheet">
+  <link href="css/text.css" rel="stylesheet">
+  <link href="css/combined.css" rel="stylesheet">
+  <link href="css/citations.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#">
+          <span class="logo-text">PEAKED</span>
+        </a>
+      </div>
+      <div class="nav-links">
+        <ul>
+          <li><a href="#interactive_elements">Interactive Elements</a></li>
+          <li><a href="#text_elements">Text Elements</a></li>
+          <li><a href="#combined_elements">Combined Elements</a></li>
+          <li><a href="#citations">Citations</a></li>
+        </ul>
+      </div>
+    </nav>
+    <h1 class="hero-title-large">PEAKED</h1>
+    <h1 class="hero-title-small">Eat. Boulder. Sleep. Repeat.</h1>
+    <!-- A written description of the product or service -->
+    <!-- Colour palettes and fonts that you feel will best describe the service -->
+    <!-- Potential imagery and/or art direction that will best describe the service -->
+  </header>
+
+  <!-- INTERACTIVE ELEMENTS SECTION // -->
+  <div class="containerInteractive">
+    <section id="interactive_elements">
+      <div>
+        <div class="introText">
+          <h1 class="heading-dark">Interactive Elements</h1>
+          <!-- Link within paragraph of text -->
+          <h2 class="heading-dark-h2">What is bouldering? </h2>
+          <p class="description">
+            <a class="in-text" href="https://en.wikipedia.org/wiki/Bouldering" target="_blank">Bouldering</a> is a form
+            of rock climbing that
+            is performed on small rock formations or artificial rock walls
+            without the use of ropes or harnesses. Climbers use climbing
+            shoes to help them grip the rock and may use chalk to keep their
+            hands dry. Bouldering problems are typically shorter and more
+            powerful than traditional climbing routes, making it a great way
+            to build strength and technique.
+          </p>
+        </div>
+        <hr class="solid">
+
+        <!-- Default Button styling section -->
+
+        <div class="threeColumn">
+          <div class="navigationLink">
+            <h3 class="heading-dark-h3">Navigation Link</h3>
+
+            <h4 class="heading-dark-h4">CSS selector:</h4>
+            <p>.button-nav</p>
+
+            <h4 class="heading-dark-h4">Rendered element:</h4>
+            <a class="button-nav" href="#">Light Button</a>
+            <a class="button-nav-dark" href="#">Dark Button</a>
+          </div>
+
+          <div class="inputField">
+            <h3 class="heading-dark-h3">Text Input Field with Label</h3>
+            <!-- 
+              - label is describes input field and for attribute links to input id
+              - input is where user can type text
+              -->
+            <form>
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" placeholder="Name">
+            </form>
+          </div>
+
+          <div class="imageLink">
+            <h3 class="heading-dark-h3">Image as a Link</h3>
+            <h4 class="heading-dark-h4">Where we are located:</h4>
+            <!-- 
+              - a tag creates a hyperlink
+              - href is the URL destination
+              - img is used to embed an image
+              - alt provides alternative text for the image
+              -->
+            <a href="https://www.google.com/maps/place/Vancouver,+BC/data=!4m2!3m1!1s0x548673f143a94fb3:0xbb9196ea9b81f38b?sa=X&ved=1t:242&ictx=111"
+              target="_blank">
+              <img class="map" src="image/vancouver.png" alt="Vancouver">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TEXT ELEMENTS SECTION // -->
+  <div class="containerText">
+    <section id="text_elements">
+      <div class="allHeadings">
+        <h1 class="heading-light">Text Elements</h1>
+        <h2 class="heading-light-h2">Headings</h2>
+        <div class="headings">
+          <h3 class="heading-light-h3">Heading 3</h3>
+          <h4 class="heading-light-h4">Heading 4</h4>
+          <h5 class="heading-light-h5">Heading 5</h5>
+          <h6 class="heading-light-h6">Heading 6</h6>
+        </div>
+      </div>
+      <hr class="solid">
+
+      <div class="paragraphs">
+        <h2 class="heading-light-h2">Paragraphs</h2>
+        <!-- 
+        - p is used for paragraphs
+        -->
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat. Duis aute irure dolor in
+          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+          pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+          culpa qui officia deserunt mollit anim id est laborum.</p>
+      </div>
+      <hr class="solid">
+
+      <div class="numberedLists">
+        <h2 class="heading-light-h2">Numbered Lists</h2>
+        <!-- 
+        - ol is used for ordered (numbered) lists
+        - li is used for each list item
+        -->
+        <h3 class="heading-light-h3">FAQ</h3>
+        <div class="faqDescription">
+          <p>Most common questions:</p>
+          <ol>
+            <li>Is there student discount?</li>
+            <li>What are the hours of operation?</li>
+            <li>Are there rentals?</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- COMBINED ELEMENTS SECTION // -->
+  <!-- What your main navigation will be (likely a combination of 'menu or navigation links') -->
+  <div class="containerCombined">
+    <section id="combined_elements">
+
+      <div class="mainNavigation">
+        <h1 class="heading-dark">Combined Elements</h1>
+        <h2 class="heading-dark-h2">Main Navigation</h2>
+        <!-- 
+          - nav is used to group navigation links
+          - a creates a hyperlink
+          - href is the URL destination
+          -->
+      </div>
+      <div class="navBarDisplay">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="#">
+              <span class="logo-text">PEAKED</span>
+            </a>
+          </div>
+          <div class="nav-links">
+            <ul>
+              <li><a href="#interactive_elements">Interactive
+                  Elements</a></li>
+              <li><a href="#text_elements">Text Elements</a></li>
+              <li><a href="#combined_elements">Combined Elements</a></li>
+              <li><a href="#citations">Citations</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <hr class="solid">
+
+      <div class="productCards">
+        <h2 class="heading-dark-h2">Product Listings</h2>
+        <!-- 
+          - nav is used to group navigation links
+          - a creates a hyperlink
+          - href is the URL destination
+          -->
+      </div>
+      <div class="membership-grid">
+        <!-- 1 Month Membership -->
+        <div class="membership-card">
+          <div class="card-image">
+            <img src="image/1month.png" alt="1 Month Membership Card">
+          </div>
+          <div class="card-content">
+            <h2 class="membership-title">1 Month Membership</h2>
+            <p class="membership-description">
+              Get unlimited access to all climbing walls and facilities for 30 days.
+            </p>
+          </div>
+          <div class="card-footer">
+            <div class="price">CA$100</div>
+            <button class="buy-button">Buy Now</button>
+          </div>
+        </div>
+
+
+        <!-- 1 Year Membership -->
+
+        <div class="membership-card">
+          <div class="card-image">
+            <img src="image/1year.png" alt="1 Year Membership Card">
+          </div>
+          <div class="card-content">
+            <h2 class="membership-title">1 Year Membership</h2>
+            <p class="membership-description">
+              Save big with 12 months of unlimited climbing access and exclusive member perks.
+            </p>
+          </div>
+          <div class="card-footer">
+            <div class="price">CA$250</div>
+            <button class="buy-button">Buy Now</button>
+          </div>
+        </div>
+
+
+        <!-- Lifetime Membership -->
+        <div class="membership-card">
+          <div class="card-image">
+            <img src="image/lifetime.png" alt="Lifetime Membership Card">
+          </div>
+          <div class="card-content">
+            <h2 class="membership-title">Lifetime Membership</h2>
+            <p class="membership-description">
+              Climb forever with our ultimate one-time payment for unlimited lifetime access.
+            </p>
+          </div>
+          <div class="card-footer">
+            <div class="price">CA$1000</div>
+            <button class="buy-button">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="solid">
+
+      <div class="mailingList">
+        <h2 class="heading-dark-h2">Mailing List Sign-Up Form</h2>
+        <h3 class="heading-dark-h3">Subscribe to our Newsletter</h3>
+        <form>
+          <input type="email" id="email" name="email" placeholder="Your email" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <div class="citations">
+    <section id="citations">
+      <h2 class="heading-light-h2">Citations</h2>
+
+      <ul>
+        <li>Sharanda, Mikhail. Designer. 2018. <strong>Manrope [Font]</strong>.
+          Retrieved from <a
+            href="https://fonts.google.com/specimen/Manrope">https://fonts.google.com/specimen/Manrope</a>
+        </li>
+
+        <li>Wikipedia. <strong>Bouldering Definition</strong>.
+          Retrieved from <a href="https://en.wikipedia.org/wiki/Bouldering">https://en.wikipedia.org/wiki/Bouldering</a>
+        </li>
+
+        <li>W3Schools. <strong>CSS Navbar Tutorial</strong>.
+          Retrieved from <a
+            href="https://www.w3schools.com/css/css_navbar.asp">https://www.w3schools.com/css/css_navbar.asp</a>
+        </li>
+
+        <li>W3Schools. <strong>CSS Reference</strong>.
+          Retrieved from <a
+            href="https://www.w3schools.com/CSSref/index.php">https://www.w3schools.com/CSSref/index.php</a>
+        </li>
+
+        <li>W3Schools. <strong>CSS Grid Column</strong>.
+          Retrieved from <a
+            href="https://www.w3schools.com/CSSref/pr_grid-column.php">https://www.w3schools.com/CSSref/pr_grid-column.php</a>
+        </li>
+
+        <li>W3Schools. <strong>CSS3 Buttons</strong>.
+          Retrieved from <a
+            href="https://www.w3schools.com/css/css3_buttons.asp">https://www.w3schools.com/css/css3_buttons.asp</a>
+        </li>
+
+        <li>W3Schools. <strong>CSS3 Borders</strong>.
+          Retrieved from <a
+            href="https://www.w3schools.com/css/css3_borders.asp">https://www.w3schools.com/css/css3_borders.asp</a>
+        </li>
+
+        <li>Mozilla Developer Network. <strong>CSS Child Combinator</strong>.
+          Retrieved from <a
+            href="https://developer.mozilla.org/en-US/docs/Web/CSS/Child_combinator">https://developer.mozilla.org/en-US/docs/Web/CSS/Child_combinator</a>
+        </li>
+
+        <li>Peloton. <strong>Design Inspiration</strong>.
+          Retrieved from <a href="https://www.onepeloton.com/en-CA">https://www.onepeloton.com/en-CA</a>
+        </li>
+
+        <li>Approach Climbing. <strong>Design Inspiration</strong>.
+          Retrieved from <a href="https://approachclimbing.ca/">https://approachclimbing.ca/</a>
+        </li>
+
+        <li>Progression Bouldering. <strong>Design Inspiration</strong>.
+          Retrieved from <a href="https://www.progressionbouldering.com/">https://www.progressionbouldering.com/</a>
+        </li>
+
+        <li>Hive Climbing. <strong>Design Inspiration</strong>.
+          Retrieved from <a href="https://www.hiveclimbing.com/">https://www.hiveclimbing.com/</a>
+        </li>
+
+        <li>Momentum Movement Academy. <strong>Design Inspiration</strong>.
+          Retrieved from <a href="https://www.momentum-movement.ca/">https://www.momentum-movement.ca/</a>
+        </li>
+
+        <li>ChatGPT. OpenAI. <strong>Generate the Membership Images</strong>.
+          Retrieved from <a
+            href="https://chatgpt.com/share/68e2dfe0-7834-8006-a31a-7da7f6b23a4a">https://chatgpt.com/share/68e2dfe0-7834-8006-a31a-7da7f6b23a4a</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+</body>
+
+</html>
