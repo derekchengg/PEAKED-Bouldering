@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: #242424;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* sets the space between the logo and nav */
+  align-items: center;
+  padding: 1.5rem 3rem;
+  position: fixed;
+  /* stretches the navbar to the edges of the screen */
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #242424;
+}
+
+.logo a {
+  text-decoration: none;
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.15em;
+}
+
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+  letter-spacing: 0.02em;
+}
+
+.nav-links a:hover {
+  opacity: 0.6;
+}
+
+.hero-title-large {
+  font-size: 6rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  margin: 0;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.hero-title-small {
+  font-size: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  margin: 0;
+  color: #aaa;
+}
