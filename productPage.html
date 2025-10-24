@@ -1,90 +1,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Product page</title>
     <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="styles/fonts.css">
+    <link rel="stylesheet" href="styles/product.css">
     <link rel="stylesheet" href="components.css">
 
 </head>
 
 <body>
-    <div class="container">
-        <img src="images/header.png" alt="Image of the bouldering gym" class="hero-image">
-        <div class="overlay">
-            <nav class="navbar">
-                <div class="logo">
-                    <a href="#">
-                        <span class="logo-text">PEAKED</span>
-                    </a>
-                </div>
-                <div class="nav-links">
-                    <ul>
-                        <li><a href="#interactive_elements">Home</a></li>
-                        <li><a href="#text_elements">Products</a></li>
-                        <li><a href="#combined_elements">Combined Elements</a></li>
-                        <li><a href="#citations">Citations</a></li>
-                    </ul>
-                </div>
-            </nav>
-            <h1 class="hero-title-large">MEMBERSHIPS</h1>
-            <h1 class="hero-title-small">Climbing Gym</h1>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#">
+                <span class="logo-text">PEAKED</span>
+            </a>
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="#interactive_elements">Home</a></li>
+                <li><a href="#text_elements">Products</a></li>
+                <li><a href="#combined_elements">Combined Elements</a></li>
+                <li><a href="#citations">Citations</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header class="pass-header">
+        <div class="pass-title">
+            <h1 class="pass-header">PASSES</h1>
+            <p class="pass-description">Find the pass that fits your climb. Choose daily, monthly, or yearly access and enjoy full gym perks.</p>  
+            <button class="join-button">Join Us</button>
+        </div>
+        <img class="pass-title-image" src="images/Passes_Image.png">
+    </header>
+
+
+
+
+
+    <div class="membership-grid">
+        <!-- 1 day Membership -->
+    <div class="pass-card">
+        <div class="card-badge">Day Pass</div>
+
+        <div class="card-body">
+            <div class="price">
+            <span class="currency">$</span>
+            <span class="amount">24</span>
+            </div>
+
+            <div class="discount">regular price</div>
+
+            <div class="card-description">
+            Drop in anytime for a full day of climbing.
+            </div>
+
+            <div class="card-suggestion">
+            Perfect for visitors or those just testing the walls before committing.
+            </div>
+
+            <button class="buy-btn">Buy now</button>
         </div>
     </div>
 
 
-    <div class="membership-grid">
+
         <!-- 1 Month Membership -->
-        <div class="membership-card">
-            <div class="card-image">
-                <img src="image/1month.png" alt="1 Month Membership Card">
+    <div class="pass-card">
+        <div class="card-badge">Monthly Pass</div>
+
+        <div class="card-body">
+            <div class="price">
+            <span class="currency">$</span>
+            <span class="amount">150</span>
             </div>
-            <div class="card-content">
-                <h2 class="membership-title">1 Month Membership</h2>
-                <p class="membership-description">
-                    Get unlimited access to all climbing walls and facilities for 30 days.
-                </p>
-            </div>
-            <div class="card-footer">
-                <div class="price">CA$100</div>
-                <button class="buy-button">Buy Now</button>
-            </div>
+
+            <p class="discount">save 58% </p>
+
+            <p class="card-description">Climb up to 15 times a month.</p>
+
+            <p class="card-suggestion">Great for regulars who want flexibility. </p>
+
+
+            <button class="buy-btn">Buy now</button>
         </div>
+    </div>
 
 
-        <!-- 1 Year Membership -->
 
-        <div class="membership-card">
-            <div class="card-image">
-                <img src="image/1year.png" alt="1 Year Membership Card">
+             <!-- 1 Year Membership -->
+    <div class="pass-card">
+        <div class="card-badge">Annual Pass</div>
+
+        <div class="card-body">
+            <div class="price">
+            <span class="currency">$</span>
+            <span class="amount">1200</span>
             </div>
-            <div class="card-content">
-                <h2 class="membership-title">1 Year Membership</h2>
-                <p class="membership-description">
-                    Save big with 12 months of unlimited climbing access and exclusive member perks.
-                </p>
-            </div>
-            <div class="card-footer">
-                <div class="price">CA$250</div>
-                <button class="buy-button">Buy Now</button>
-            </div>
-        </div>
+
+            <p class="discount">save over 75% </p>
+
+            <p class="card-description">Unlimited climbing all year long. Includes a free day pass every month.</p>
+
+            <p class="card-suggestion">The best value for dedicated climbers.</p>
 
 
-        <!-- Lifetime Membership -->
-        <div class="membership-card">
-            <div class="card-image">
-                <img src="image/lifetime.png" alt="Lifetime Membership Card">
-            </div>
-            <div class="card-content">
-                <h2 class="membership-title">Lifetime Membership</h2>
-                <p class="membership-description">
-                    Climb forever with our ultimate one-time payment for unlimited lifetime access.
-                </p>
-            </div>
-            <div class="card-footer">
-                <div class="price">CA$1000</div>
-                <button class="buy-button">Buy Now</button>
-            </div>
+            <button class="buy-btn">Buy now</button>
         </div>
     </div>
 
