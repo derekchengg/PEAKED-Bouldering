@@ -1,0 +1,51 @@
+.pass-header {
+    height: 45rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #020202;
+    color: white;
+}
+
+.pass-title-container {
+    flex: 1;
+    width:20rem;
+    margin: 5rem;
+    text-align: center;
+    justify-content: center;
+}
+
+.pass-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    text-align: center;
+}
+
+.pass-description {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+/* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
+.pass-title-image{
+    background-image: url('images/Passes_Image.png');
+  flex: 1;
+  justify-content: right;
+  background-repeat: no-repeat;
+  height:auto; 
+  width:20rem;
+}
+
+.join-button {
+    margin-top: 2rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #000000;
+    background-color: #d8d8d8;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
