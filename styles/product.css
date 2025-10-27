@@ -1,5 +1,5 @@
-header.pass-header {
-    height: 55rem;
+.pass-header {
+    height: 45rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -7,16 +7,19 @@ header.pass-header {
     color: white;
 }
 
-.pass-title {
+.pass-title-container {
     flex: 1;
     width:20rem;
     margin: 5rem;
     text-align: center;
+    justify-content: center;
 }
 
-.pass-title h1 {
+.pass-title {
     font-size: 3rem;
     margin-bottom: 1rem;
+    width: 100%;
+    text-align: center;
 }
 
 .pass-description {
@@ -27,6 +30,7 @@ header.pass-header {
 
 /* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
 .pass-title-image{
+    background-image: url('images/Passes_Image.png');
   flex: 1;
   justify-content: right;
   background-repeat: no-repeat;
