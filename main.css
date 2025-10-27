@@ -1,5 +1,7 @@
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
@@ -7,9 +9,6 @@ body {
   background-color: #000;
   color: #fff;
   line-height: 1.6;
-  max-width: 100%;
-  margin: 0;
-  padding: 0;
 }
 
 .navbar {
@@ -22,9 +21,11 @@ body {
   top: 0;
   left: 0;
   right: 0;
-  /* background-color: rgba(0, 0, 0, 0.7);  https://www.w3schools.com/css/css_image_transparency.asp */
+  background-color: transparent;
+  z-index: 100;
 }
 
+/* Remove link underlines - https://www.w3schools.com/css/css_link.asp */
 .logo a {
   text-decoration: none;
 }
@@ -45,7 +46,6 @@ body {
 .nav-links a {
   color: #fff;
   text-decoration: none;
-  transition: opacity 0.3s ease;
   letter-spacing: 0.02em;
 }
 
@@ -53,33 +53,16 @@ body {
   opacity: 0.6;
 }
 
-.hero-title-large {
-  font-size: 6rem;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  margin: 0;
-  margin-bottom: 1rem;
-  color: #fff;
-  
-  /* https://www.w3schools.com/howto/howto_css_image_text.asp */
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.hero-title-small {
-  font-size: 1.5rem;
-  font-weight: 300;
-  letter-spacing: 0.1em;
-  margin: 0;
-  color: #aaa;
-}
-
-.container {
+.hero-container {
   position: relative;
-  text-align: center;
-  color: white;
+  height: 100vh; /* view ports https://css-tricks.com/fun-viewport-units/ */
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/header.png'); /* background image https://www.w3schools.com/css/css_background.asp */
 }
 
 .overlay {
@@ -89,11 +72,343 @@ body {
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.5); 
-  z-index: 1;
+  /* flexbox centering - https://css-tricks.com/centering-css-complete-guide/ */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.hero-image {
+.hero-content {
+  text-align: center;
+}
+
+.hero-title-large {
+  font-size: 6rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  margin: 0;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.hero-title-small {
+  font-size: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #aaa;
+}
+.location-section {
+  background-color: #000;
+  padding: 4rem 3rem;
+}
+
+.location-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 3rem;
+}
+
+.map-container {
+  flex: 1.5;
+}
+
+.map-image {
   width: 100%;
-  height: auto;
-  border-radius: 10px;
+  height: 350px;
+  background: #2a2a2a;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+/* https://www.w3schools.com/css/css_pseudo_elements.asp */
+.map-image::before {
+  /* https://developer.mozilla.org/en-US/docs/Web/CSS/content https://css-tricks.com/css-content/*/
+  content: '';
+  background-image: url('images/location.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.location-info {
+  margin-top: 1rem;
+}
+
+.location-info h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.location-info p {
+  font-size: 0.95rem;
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.btn-open {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-open:hover {
+  background-color: #444;
+}
+
+.hours-card {
+  flex: 1;
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.hours-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #ccc;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* https://www.w3schools.com/cssref/sel_last-child.php */
+.hours-row:last-child {
+  border-bottom: none;
+}
+
+/* Community Section */
+.community-section {
+  background-color: #f5f5f5;
+  padding: 0;
+}
+
+.community-content {
+  display: flex;
+  min-height: 500px;
+}
+
+.community-image {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  background-image: url('images/climbing.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.community-text {
+  flex: 1;
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.community-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  background-color: #333;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  display: inline-block;
+  align-self: flex-start; /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
+}
+
+.community-text p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.btn-events {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  align-self: flex-start;
+}
+
+.btn-events:hover {
+  background-color: #444;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  background-color: #fff;
+  color: #000;
+  padding: 4rem 3rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.newsletter-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.newsletter-section p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.btn-subscribe {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-subscribe:hover {
+  background-color: #333;
+}
+
+/* Features Section */
+.features-section {
+  background-color: #0a0a0a;
+  padding: 4rem 3rem;
+  display: flex;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  flex: 1;
+  background-color: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #aaa;
+}
+
+/* Footer */
+.footer {
+  background-color: #000;
+  padding: 3rem 3rem 2rem;
+  border-top: 1px solid #222;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 4rem;
+}
+
+.footer-column {
+  flex: 1;
+}
+
+.footer-column h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons a {
+  width: 35px;
+  height: 35px;
+  background-color: #222;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+}
+
+.social-icons a:hover {
+  background-color: #333;
 }

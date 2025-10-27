@@ -5,34 +5,148 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> <!-- ICONS -->
     <link rel="stylesheet" href="main.css">
+    
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script> <!-- ICONS -->
 </head>
 
 <body>
-    <div class="container">
-        <img src="images/header.png" alt="Image of the bouldering gym" class="hero-image">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#"><span class="logo-text">PEAKED</span></a>
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products & Bookings</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-container">
+        <div class="hero-image"></div>
         <div class="overlay">
-            <nav class="navbar">
-                <div class="logo">
-                    <a href="#">
-                        <span class="logo-text">PEAKED</span>
-                    </a>
-                </div>
-                <div class="nav-links">
-                    <ul>
-                        <li><a href="#interactive_elements">Interactive Elements</a></li>
-                        <li><a href="#text_elements">Text Elements</a></li>
-                        <li><a href="#combined_elements">Combined Elements</a></li>
-                        <li><a href="#citations">Citations</a></li>
-                    </ul>
-                </div>
-            </nav>
-            <h1 class="hero-title-large">PEAKED</h1>
-            <h1 class="hero-title-small">Climbing Gym</h1>
+            <div class="hero-content">
+                <h1 class="hero-title-large">PEAKED</h1>
+                <p class="hero-subtitle">Eat · Boulder · Sleep · Repeat</p>
+            </div>
         </div>
     </div>
 
+    <section class="location-section">
+        <div class="location-content">
+            <div class="map-container">
+                <div class="map-image"></div>
+                <div class="location-info">
+                    <h2>Find us at</h2>
+                    <p>123 Example Ave, Vancouver, BC V6A 1A1</p>
+                    <button class="btn-open">Open in Maps</button>
+                </div>
+            </div>
+            <div class="hours-card">
+                <h2>Hours</h2>
+                <div class="hours-list">
+                    <div class="hours-row">
+                        <span>Monday</span>
+                        <span>7am - 10pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Tuesday</span>
+                        <span>7am - 10pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Wednesday</span>
+                        <span>7am - 10pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Thursday</span>
+                        <span>7am - 10pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Friday</span>
+                        <span>7am - 11pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Saturday</span>
+                        <span>8am - 11pm</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Sunday</span>
+                        <span>8am - 10pm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section class="community-section">
+        <div class="community-content">
+            <div class="community-image"></div>
+            <div class="community-text">
+                <h2>Community Events</h2>
+                <p>Join us for our weekly community bouldering events, a relaxed and welcoming space for climbers of all levels to connect, challenge themselves, and have fun. Whether you’re working on a new route or just starting out, come meet other climbers, share beta, and enjoy a great atmosphere filled with encouragement and good energy. Shoes, chalk, and positive vibes provided.</p>
+                <button class="btn-events">Explore Events Calendar</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <h2>JOIN OUR NEWS LETTER</h2>
+        <p>Get instantly notified about upcoming bouldering events, community meetups, and special offers. Stay connected with the latest updates, climbing tips, and local stories from our community. Sign up today and never miss a climb.</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Email Address" class="newsletter-input">
+            <button type="submit" class="btn-subscribe">Subscribe</button>
+        </form>
+    </section>
+
+    <section class="features-section">
+        <div class="feature-card">
+            <div class="feature-icon"><i class="fa fa-mobile-phone"></i></div>
+            <h3>Private Bookings</h3>
+            <p>Book the gym for your group, team, or special event. Enjoy a private climbing session with full access to our facilities and staff support for a personalized experience.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><i class="fa fa-shield"></i></div>
+            <h3>Prioritize Safety</h3>
+            <p>Your safety comes first. Our routes, mats, and equipment are regularly inspected, and staff are always available to guide proper climbing techniques and spotting practices. Climb confidently and focus on having fun.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><i class='fas fa-user-friends'></i></div>
+            <h3>Inclusive</h3>
+            <p>Everyone is welcome here. We strive to create a supportive and inclusive space where climbers of all backgrounds, abilities, and identities can feel comfortable, respected, and empowered to reach new heights.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Bookings</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Community Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>The Hive</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Location & Hours</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
