@@ -8,7 +8,7 @@
 </head>
 
 <body>
-   <nav class="navbar">
+    <nav class="navbar">
         <div class="logo">
             <a href="#"><span class="logo-text">PEAKED</span></a>
         </div>
@@ -38,72 +38,142 @@
 
     <!-- memership section -->
     <div class="membership-section">
-        <div class="membership-grid">
+        <div class="membership-flex">
             <!-- 1 day Membership -->
-        <div class="pass-card">
-            <div class="card-badge">Day Pass</div>
+            <div class="pass-card">
+                <div class="card-badge">Day Pass</div>
 
-            <div class="card-body">
-                <p class="amount"><span class="currency">$</span>24</p>
+                <div class="card-body">
+                    <p class="amount"><span class="currency">$</span>24</p>
 
-                <div class="discount">regular price</div>
+                    <div class="discount">regular price</div>
 
-                <div class="card-description">
-                Drop in anytime for a full day of climbing.
+                    <div class="card-description">
+                        Drop in anytime for a full day of climbing.
+                    </div>
+
+                    <div class="card-suggestion">
+                        Perfect for visitors or those just testing the walls before committing.
+                    </div>
+
                 </div>
-
-                <div class="card-suggestion">
-                Perfect for visitors or those just testing the walls before committing.
-                </div>
-
             </div>
-        </div>
 
 
 
             <!-- 1 Month Membership -->
-        <div class="pass-card">
-            <div class="card-badge">Monthly Pass</div>
+            <div class="pass-card">
+                <div class="card-badge">Monthly Pass</div>
 
-            <div class="card-body">
-                <p class="amount"><span class="currency">$</span>150</p>
-
-
-                <p class="discount">save 58% </p>
-
-                <p class="card-description">Climb up to 15 times a month.</p>
-
-                <p class="card-suggestion">Great for regulars who want flexibility. </p>
-
-            </div>
-        </div>
+                <div class="card-body">
+                    <p class="amount"><span class="currency">$</span>150</p>
 
 
+                    <p class="discount">save 58% </p>
 
-                <!-- 1 Year Membership -->
-        <div class="pass-card">
-            <div class="card-badge">Annual Pass</div>
+                    <p class="card-description">Climb up to 15 times a month.</p>
 
-            <div class="card-body">
-                <div class="card-info">
-                    <p class="amount"><span class="currency">$</span>1200</p>
+                    <p class="card-suggestion">Great for regulars who want flexibility. </p>
 
-                    <p class="discount">save over 75% </p>
-
-                    <p class="card-description">Unlimited climbing all year long. Includes a free day pass every month.</p>
-
-                    <p class="card-suggestion">The best value for dedicated climbers.</p>
                 </div>
             </div>
 
+
+
+            <!-- 1 Year Membership -->
+            <div class="pass-card">
+                <div class="card-badge">Annual Pass</div>
+
+                <div class="card-body">
+                    <div class="card-info">
+                        <p class="amount"><span class="currency">$</span>1200</p>
+
+                        <p class="discount">save over 75% </p>
+
+                        <p class="card-description">Unlimited climbing all year long. Includes a free day pass every
+                            month.</p>
+
+                        <p class="card-suggestion">The best value for dedicated climbers.</p>
+                    </div>
+                </div>
+
+            </div>
         </div>
-        </div>
-        <button class="next-btn">NEXT STEP</button>
+        <div> <button class="next-btn">NEXT STEP</button></div>
 
     </div>
 
     <!-- details section -->
-    <div class="details-section"></div>
+    <div class="details-section">
+        <!-- https://www.w3schools.com/html/html_form_elements.asp -->
+        <form id="bio-form" action="/submit">
+            <h1>Your Information</h1>
+
+            <div class="input-group">
+                <label for="first-name">First Name</label>
+                <input id="first-name" name="first_name" type="text" placeholder="Enter First Name" required />
+            </div>
+
+            <div class="input-group">
+                <label for="last-name">Last Name</label>
+                <input id="last-name" name="last_name" type="text" placeholder="Enter Last Name" required />
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="example@email.com" required />
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-email">Confirm Email</label>
+                <input id="confirm-email" name="confirm_email" type="email" placeholder="Re-enter Email" required />
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="Enter Phone Number" />
+            </div>
+
+
+            <div class="input-group">
+                <label for="dob">Date of Birth</label>
+                <input id="dob" name="date_of_birth" type="date" placeholder="MM/DD/YY" />
+            </div>
+
+            <!-- https://www.w3schools.com/tags/tag_fieldset.asp -->
+            <!-- used to group the Address related fields -->
+            <fieldset>
+                <legend>Address</legend>
+
+                <div class="input-group">
+                    <label for="street">Street Address</label>
+                    <input id="street" name="street" type="text" placeholder="123 Main St" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="city">City</label>
+                    <input id="city" name="city" type="text" placeholder="Enter City" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="state">Province/State</label>
+                    <input id="state" name="state" type="text" placeholder="Enter Province or State" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="postal">Postal Code</label>
+                    <input id="postal" name="postal_code" type="text" placeholder="A1A 1A1" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="country">Country</label>
+                    <input id="country" name="country" type="text" placeholder="Enter Country" required />
+                </div>
+            </fieldset>
+
+        </form>
+
+    </div>
 
     <!-- details section -->
     <div class="confirmation-section"></div>
