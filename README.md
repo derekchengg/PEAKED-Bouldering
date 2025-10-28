@@ -6,9 +6,7 @@
 - Navbar turn black when hovered over white background section
 
 # Marcus Fixes
-- Fix button positioning in card
-- Fix media queries --> change px to rem
 - Add new Form page
-- make products page responsive
+- make products page responsive for mobile
 
 
