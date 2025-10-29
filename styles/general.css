@@ -11,6 +11,7 @@ body {
   line-height: 1.6;
 }
 
+/* Navbar */
 .navbar {
   display: flex;
   justify-content: space-between; /* sets the space between the logo and nav */
@@ -23,6 +24,7 @@ body {
   right: 0;
   background-color: transparent;
   z-index: 100;
+  mix-blend-mode: difference;
 }
 
 /* Remove link underlines - https://www.w3schools.com/css/css_link.asp */
@@ -53,6 +55,15 @@ body {
   opacity: 0.6;
 }
 
+/* Invert navbar colors on dark background, needed with the mix-blend-mode in navbar class */
+/* https://stackoverflow.com/questions/76140621/how-to-set-text-colour-based-on-background-colour */
+.logo-text,
+.nav-links a {
+  color: white;
+  mix-blend-mode: difference;
+}
+
+/* Hero Section */
 .hero-container {
   position: relative;
   height: 100vh; /* view ports https://css-tricks.com/fun-viewport-units/ */
@@ -63,6 +74,8 @@ body {
   width: 100%;
   height: 100%;
   background-image: url('/images/header.png'); /* background image https://www.w3schools.com/css/css_background.asp */
+  background-repeat: no-repeat; /* https://stackoverflow.com/questions/50595480/zooming-in-out-inside-of-window-causes-image-to-duplicate */
+  background-size: cover; /* this makes sure the image covers entire container, if using auto then it will be a fixed size (zoom in and out to see effect) */
 }
 
 .overlay {
