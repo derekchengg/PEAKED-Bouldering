@@ -4,29 +4,28 @@
 }
 
 .description-content {
-    display: flex;
+  display: flex;
   min-height: 600px;
 }
 
-.description-text {
-  flex: 1;
-  padding: 4rem 3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background-color: #fff;
-}
 
-.description-text h3 {
+.description-content h3 {
+  flex: 1;
+  display:inline-block;
   font-size: 2rem;
   font-weight: 700;
   color: #333;
   display: inline-block;
+  text-align: center;
+  align-items: center;
+  margin:3rem auto;
+
   align-self: flex-start; /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
 }
 
-.description-text p {
+.description-content p {
   display: inline-block;
+  flex: 1;
   font-size: 0.95rem;
   line-height: 1.8;
   color: #333;
