@@ -22,15 +22,15 @@
         </div>
     </nav>
     <div class="progress-indicator">
-        <div class="select-step">
+        <div class="progress-step">
             <!-- include image icons -->
             <p class="step-label">SELECT PASS</p>
         </div>
-        <div class="step-details">
+        <div class="progress-step">
             <!-- include image icons -->
             <p class="step-label">PAYMENT DETAILS</p>
         </div>
-        <div class="step-confirmation">
+        <div class="progress-step">
             <!-- include image icons -->
             <p class="step-label">CONFIRMATION</p>
         </div>
@@ -78,8 +78,6 @@
                 </div>
             </div>
 
-
-
             <!-- 1 Year Membership -->
             <div class="pass-card">
                 <div class="card-badge">Annual Pass</div>
@@ -106,48 +104,42 @@
     <!-- details section -->
     <div class="details-section">
         <!-- https://www.w3schools.com/html/html_form_elements.asp -->
-        <form id="bio-form" action="/submit">
-            <h1>Your Information</h1>
-
-            <div class="input-group">
-                <label for="first-name">First Name</label>
-                <input id="first-name" name="first_name" type="text" placeholder="Enter First Name" required />
-            </div>
-
-            <div class="input-group">
-                <label for="last-name">Last Name</label>
-                <input id="last-name" name="last_name" type="text" placeholder="Enter Last Name" required />
-            </div>
-
-            <div class="input-group">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="example@email.com" required />
-            </div>
-
-            <div class="input-group">
-                <label for="confirm-email">Confirm Email</label>
-                <input id="confirm-email" name="confirm_email" type="email" placeholder="Re-enter Email" required />
-            </div>
-
-            <div class="input-group">
-                <label for="phone">Phone Number</label>
-                <input id="phone" name="phone" type="tel" placeholder="Enter Phone Number" />
-            </div>
-
-
-            <div class="input-group">
-                <label for="dob">Date of Birth</label>
-                <input id="dob" name="date_of_birth" type="date" placeholder="MM/DD/YY" />
-            </div>
-
-            <!-- https://www.w3schools.com/tags/tag_fieldset.asp -->
-            <!-- used to group the Address related fields -->
-            <fieldset>
-                <legend>Address</legend>
+        <div id="membership-section" class="form-section">
+            <h2>Membership Info</h2>
+            <form id="bio-form" action="/submit">
 
                 <div class="input-group">
+                    <label for="first-name">First Name</label>
+                    <input id="first-name" name="first_name" type="text" placeholder="Enter First Name" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="last-name">Last Name</label>
+                    <input id="last-name" name="last_name" type="text" placeholder="Enter Last Name" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="example@email.com" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="confirm-email">Confirm Email</label>
+                    <input id="confirm-email" name="confirm_email" type="email" placeholder="Re-enter Email" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" placeholder="Enter Phone Number" />
+                </div>
+
+                <div class="input-group">
+                    <label for="dob">Date of Birth</label>
+                    <input id="dob" name="date_of_birth" type="date" placeholder="MM/DD/YY" />
+                </div>
+                <div class="input-group">
                     <label for="street">Street Address</label>
-                    <input id="street" name="street" type="text" placeholder="123 Main St" required />
+                    <input id="address" name="address" type="text" placeholder="123 Main St" required />
                 </div>
 
                 <div class="input-group">
@@ -165,14 +157,56 @@
                     <input id="postal" name="postal_code" type="text" placeholder="A1A 1A1" required />
                 </div>
 
-                <div class="input-group">
+                <div class="input-group long-input">
                     <label for="country">Country</label>
                     <input id="country" name="country" type="text" placeholder="Enter Country" required />
                 </div>
-            </fieldset>
 
-        </form>
+            </form>
+        </div>
 
+        <div id="payment-section" class="form-section">
+            <form id="payment-form" action="/submit">
+
+                <div class="input-group long-input">
+                    <label for="cardholder-name">Cardholder Name</label>
+                    <input id="cardholder-name" name="cardholder_name" type="text" placeholder="Enter Cardholder Name" required />
+                </div>
+
+                <div class="input-group long-input">
+                    <label for="card-number">Card Number</label>
+                    <input id="card-number" name="card_number" type="text" placeholder="Enter Card Number" required />
+                </div>
+
+
+                <div class="input-group">
+                    <label for="cardholder-address">Billing Address</label>
+                    <input id="cardholder-address" name="cardholder_address" type="text" placeholder="123 Main St" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="city">City</label>
+                    <input id="city" name="city" type="text" placeholder="Enter City" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="cardholder-state">Province/State</label>
+                    <input id="cardholder-state" name="cardholder_state" type="text" placeholder="Enter Province or State" required />
+                </div>
+
+                <div class="input-group">
+                    <label for="cardholder-postal">Postal Code</label>
+                    <input id="cardholder-postal" name="cardholder_postal" type="text" placeholder="A1A 1A1" required />
+                </div>
+
+                <div class="input-group long-input">
+                    <label for="cardholder-country">Country</label>
+                    <input id="cardholder-country" name="cardholder_country" type="text" placeholder="Enter Country" required />
+                </div>
+
+            </form>
+        </div>
+        
     </div>
 
     <!-- details section -->
