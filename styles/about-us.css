@@ -1,0 +1,56 @@
+.description-section {
+  background-color: #f5f5f5;
+  padding: 0;
+}
+
+.description-content {
+    display: flex;
+  min-height: 600px;
+}
+
+.description-text {
+  flex: 1;
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.description-text h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  display: inline-block;
+  align-self: flex-start; /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
+}
+
+.description-text p {
+  display: inline-block;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.team-section {
+  background-color: #272626;
+  padding: 0;
+
+}
+
+.team-content {
+    display: flex;
+  min-height: 600px;
+}
+
+.team-content h3 {
+  font-size: 2rem;
+  padding-top: 4rem;
+  padding-left: 2rem;
+  font-weight: 700;
+  display: inline-block;
+  align-self: flex-start;
+}
+
+
