@@ -1,13 +1,15 @@
+/* Location Section */
 .location-section {
-  background-color: #000;
-  padding: 4rem 3rem;
+  background-color: var(--color-background);
+  padding: var(--space-md) var(--space-md);
 }
 
 .location-content {
-  max-width: 1200px;
+  max-width: var(--container-max-width);
   margin: 0 auto;
   display: flex;
-  gap: 3rem;
+  flex-direction: column;
+  gap: var(--space-md);
 }
 
 .map-container {
@@ -16,10 +18,10 @@
 
 .map-image {
   width: 100%;
-  height: 350px;
-  background: #2a2a2a;
-  border-radius: 8px;
-  margin-bottom: 1.5rem;
+  height: 15rem;
+  background: var(--color-map-bg);
+  border-radius: var(--border-radius);
+  margin-bottom: var(--space-md);
   position: relative;
 }
 
@@ -27,7 +29,7 @@
 .map-image::before {
   /* https://developer.mozilla.org/en-US/docs/Web/CSS/content https://css-tricks.com/css-content/*/
   content: '';
-  background-image: url('images/location.png');
+  background-image: url('../images/location.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -39,7 +41,7 @@
 }
 
 .location-info {
-  margin-top: 1rem;
+  margin-top: var(--space-sm);
 }
 
 .location-info h2 {
@@ -48,20 +50,23 @@
   margin-bottom: 0.5rem;
 }
 
-.location-info p {
+.location-info p,
+.location-info address {
   font-size: 0.95rem;
-  color: #aaa;
-  margin-bottom: 1rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+  font-style: normal;
 }
 
 .btn-open {
-  background-color: #333;
-  color: #fff;
+  background-color: var(--color-surface-darker);
+  color: var(--color-text);
   border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 4px;
+  padding: 0.75rem var(--space-md);
+  border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
+  width: 100%;
 }
 
 .btn-open:hover {
@@ -70,15 +75,15 @@
 
 .hours-card {
   flex: 1;
-  background-color: #1a1a1a;
-  padding: 2rem;
-  border-radius: 8px;
+  background-color: var(--color-surface-dark);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
 }
 
 .hours-card h2 {
   font-size: 1.5rem;
   font-weight: 600;
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--space-md);
 }
 
 .hours-list {
@@ -91,9 +96,9 @@
   display: flex;
   justify-content: space-between;
   font-size: 0.9rem;
-  color: #ccc;
+  color: var(--color-border-subtle);
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.1);
 }
 
 /* https://www.w3schools.com/cssref/sel_last-child.php */
@@ -103,17 +108,19 @@
 
 /* Community Section */
 .community-section {
-  background-color: #f5f5f5;
+  background-color: var(--color-surface-light);
   padding: 0;
 }
 
 .community-content {
   display: flex;
-  min-height: 500px;
+  flex-direction: column;
+  min-height: 31.25rem;
 }
 
 .community-image {
   flex: 1;
+  min-height: 18.75rem;
   background-color: white;
   background-image: url('/images/climbing.png');
   background-size: cover;
@@ -122,40 +129,42 @@
 
 .community-text {
   flex: 1;
-  padding: 4rem 3rem;
+  padding: var(--space-md) var(--space-md);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background-color: #fff;
+  background-color: var(--color-text);
 }
 
 .community-text h2 {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  margin-bottom: 1.5rem;
-  background-color: #333;
-  color: #fff;
-  padding: 0.75rem 1.5rem;
+  margin-bottom: var(--space-md);
+  background-color: var(--color-surface-darker);
+  color: var(--color-text);
+  padding: 0.75rem var(--space-md);
   display: inline-block;
-  align-self: flex-start; /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
+  align-self: flex-start;
+  /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
 }
 
 .community-text p {
   font-size: 0.95rem;
   line-height: 1.8;
-  color: #333;
-  margin-bottom: 2rem;
+  color: var(--color-surface-darker);
+  margin-bottom: var(--space-md);
 }
 
 .btn-events {
-  background-color: #333;
-  color: #fff;
+  background-color: var(--color-surface-darker);
+  color: var(--color-text);
   border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 4px;
+  padding: 0.75rem var(--space-md);
+  border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
   align-self: flex-start;
+  width: 100%;
 }
 
 .btn-events:hover {
@@ -164,98 +173,227 @@
 
 /* Newsletter Section */
 .newsletter-section {
-  background-color: #fff;
-  color: #000;
-  padding: 4rem 3rem;
+  background-color: var(--color-text);
+  color: var(--color-background);
+  padding: var(--space-md) var(--space-md);
   text-align: center;
   margin: 0 auto;
 }
 
 .newsletter-section h2 {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
   letter-spacing: 0.05em;
 }
 
 .newsletter-section p {
   font-size: 0.95rem;
   line-height: 1.8;
-  color: #666;
-  margin-bottom: 2rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
 }
 
 .newsletter-form {
   display: flex;
-  gap: 1rem;
-  max-width: 500px;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 31.25rem;
   margin: 0 auto;
 }
 
 .newsletter-input {
   flex: 1;
-  padding: 0.75rem 1rem;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  padding: 0.75rem var(--space-sm);
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.25rem;
   font-size: 0.9rem;
 }
 
 .btn-subscribe {
-  background-color: #000;
-  color: #fff;
+  background-color: var(--color-background);
+  color: var(--color-text);
   border: none;
-  padding: 0.75rem 2rem;
-  border-radius: 4px;
+  padding: 0.75rem var(--space-md);
+  border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
+  width: 100%;
 }
 
 .btn-subscribe:hover {
-  background-color: #333;
+  background-color: var(--color-surface-darker);
 }
 
 /* Features Section */
 .features-section {
   background-color: #0a0a0a;
-  padding: 4rem 3rem;
+  padding: var(--space-md) var(--space-md);
   display: flex;
-  gap: 2rem;
+  flex-direction: column;
+  gap: var(--space-md);
   margin: 0 auto;
 }
 
 .feature-card {
   flex: 1;
-  background-color: #1a1a1a;
-  padding: 2.5rem;
-  border-radius: 8px;
+  background-color: var(--color-surface-dark);
+  padding: var(--space-md) var(--space-md);
+  border-radius: var(--border-radius);
   text-align: center;
 }
 
 .feature-icon {
   font-size: 2.5rem;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
   display: block;
 }
 
 .feature-card h3 {
   font-size: 1.3rem;
   font-weight: 600;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
 }
 
 .feature-card p {
   font-size: 0.9rem;
   line-height: 1.7;
-  color: #aaa;
+  color: var(--color-text-muted);
 }
 
 /* https://fonts.google.com/icons?selected=Material+Symbols+Outlined:groups:FILL@0;wght@400;GRAD@0;opsz@24&icon.query=people&icon.size=24&icon.color=%23e3e3e3 */
 .material-symbols-outlined {
-  font-size: 48px !important; /* override other font-size settings */
+  font-size: 3rem !important;
+  /* override other font-size settings */
   font-variation-settings:
-  'FILL' 0,
-  'wght' 400,
-  'GRAD' 0,
-  'opsz' 24
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
 }
 
+/* Tablet */
+@media (min-width: 48rem) {
+  .location-section {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .location-content {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .map-container {
+    flex: 1;
+  }
+
+  .map-image {
+    height: 18.75rem;
+  }
+
+  .btn-open {
+    width: auto;
+  }
+
+  .hours-card {
+    padding: var(--space-md);
+  }
+
+  .community-content {
+    flex-direction: row;
+  }
+
+  .community-image {
+    min-height: 31.25rem;
+  }
+
+  .community-text {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .community-text h2 {
+    font-size: 1.75rem;
+  }
+
+  .btn-events {
+    width: auto;
+  }
+
+  .newsletter-section {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .newsletter-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .btn-subscribe {
+    width: auto;
+  }
+
+  .features-section {
+    padding: var(--space-lg) var(--space-md);
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .feature-card {
+    padding: var(--space-md);
+  }
+}
+
+/* Desktop */
+@media (min-width: 64rem) {
+  .location-section {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .location-content {
+    gap: var(--space-lg);
+  }
+
+  .map-container {
+    flex: 1.5;
+  }
+
+  .map-image {
+    height: 21.875rem;
+  }
+
+  .community-text {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .community-text h2 {
+    font-size: 2rem;
+  }
+
+  .newsletter-section {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .newsletter-section h2 {
+    font-size: 2rem;
+  }
+
+  .features-section {
+    padding: var(--space-xl) var(--space-lg);
+    flex-direction: row;
+    gap: var(--space-md);
+  }
+
+  .feature-card {
+    padding: 2.5rem;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 80rem) {
+  .newsletter-form {
+    max-width: 37.5rem;
+  }
+}

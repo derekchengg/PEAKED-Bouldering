@@ -1,3 +1,31 @@
+:root {
+  /* Base colors */
+  --color-background: #000;
+  --color-text: #fff;
+  
+  /* Surface colors */
+  --color-surface-light: #f5f5f5;
+  --color-surface-dark: #1a1a1a;
+  --color-surface-darker: #333;
+  --color-map-bg: #2a2a2a;
+  
+  /* Element colors */
+  --color-border: #ddd;
+  --color-border-subtle: #ccc;
+  --color-text-muted: #aaa;
+  --color-text-secondary: #666;
+  
+  /* Spacing */
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+  --space-xl: 4rem;
+  
+  /* Layout */
+  --container-max-width: 75rem;
+  --border-radius: 0.5rem;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,17 +34,28 @@
 
 body {
   font-family: 'Manrope', sans-serif;
-  background-color: #000;
-  color: #fff;
+  background-color: var(--color-background);
+  color: var(--color-text);
   line-height: 1.6;
+}
+
+/* https://css-tricks.com/inclusively-hidden/ for screen reader */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
 }
 
 /* Navbar */
 .navbar {
   display: flex;
-  justify-content: space-between; /* sets the space between the logo and nav */
+  justify-content: space-between;
+  /* sets the space between the logo and nav */
   align-items: center;
-  padding: 1.5rem 3rem;
+  padding: var(--space-sm) var(--space-md);
   position: fixed;
   /* stretches the navbar to the edges of the screen */
   top: 0;
@@ -33,22 +72,42 @@ body {
 }
 
 .logo-text {
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--color-text);
   letter-spacing: 0.15em;
 }
 
 .nav-links ul {
   display: flex;
+  flex-direction: column;
   list-style: none;
-  gap: 2.5rem;
+  gap: var(--space-md);
+}
+
+.nav-links {
+  position: fixed;
+  top: 4rem;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.95);
+  padding: var(--space-md) var(--space-md);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.nav-links.active {
+  max-height: 20rem;
 }
 
 .nav-links a {
-  color: #fff;
+  color: var(--color-text);
   text-decoration: none;
   letter-spacing: 0.02em;
+  font-size: 1.125rem;
+  display: block;
+  padding: 0.5rem 0;
 }
 
 .nav-links a:hover {
@@ -59,32 +118,37 @@ body {
 /* https://stackoverflow.com/questions/76140621/how-to-set-text-colour-based-on-background-colour */
 .logo-text,
 .nav-links a {
-  color: white;
+  color: var(--color-text);
   mix-blend-mode: difference;
 }
 
 /* Hero Section */
-.hero-container {
+.hero {
   position: relative;
-  height: 100vh; /* view ports https://css-tricks.com/fun-viewport-units/ */
+  height: 100vh;
+  /* view ports https://css-tricks.com/fun-viewport-units/ */
   overflow: hidden;
 }
 
 .hero-image {
   width: 100%;
   height: 100%;
-  background-image: url('/images/header.png'); /* background image https://www.w3schools.com/css/css_background.asp */
-  background-repeat: no-repeat; /* https://stackoverflow.com/questions/50595480/zooming-in-out-inside-of-window-causes-image-to-duplicate */
-  background-size: cover; /* this makes sure the image covers entire container, if using auto then it will be a fixed size (zoom in and out to see effect) */
+  background-image: url('/images/header.png');
+  /* background image https://www.w3schools.com/css/css_background.asp */
+  background-repeat: no-repeat;
+  /* https://stackoverflow.com/questions/50595480/zooming-in-out-inside-of-window-causes-image-to-duplicate */
+  background-size: cover;
+  /* this makes sure the image covers entire container, if using auto then it will be a fixed size (zoom in and out to see effect) */
+  background-position: center;
 }
 
-.overlay {
+.hero-overlay {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.5); 
+  background-color: rgba(0, 0, 0, 0.5);
   /* flexbox centering - https://css-tricks.com/centering-css-complete-guide/ */
   display: flex;
   align-items: center;
@@ -93,37 +157,37 @@ body {
 
 .hero-content {
   text-align: center;
+  padding: 0 var(--space-sm);
 }
 
-.hero-title-large {
-  font-size: 6rem;
+.hero-title {
+  font-size: 3rem;
   font-weight: 800;
   letter-spacing: 0.2em;
-  margin: 0;
-  margin-bottom: 1rem;
-  color: #fff;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
 }
 
-.hero-title-small {
-  font-size: 1.5rem;
+.hero-subtitle {
+  font-size: 1rem;
   font-weight: 300;
   letter-spacing: 0.1em;
-  color: #aaa;
+  color: var(--color-text-muted);
 }
-
 
 /* Footer */
 .footer {
-  background-color: #000;
-  padding: 3rem 3rem 2rem;
+  background-color: var(--color-background);
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
   border-top: 1px solid #222;
 }
 
 .footer-content {
-  max-width: 1200px;
+  max-width: var(--container-max-width);
   margin: 0 auto;
   display: flex;
-  gap: 4rem;
+  flex-direction: column;
+  gap: var(--space-md);
 }
 
 .footer-column {
@@ -133,44 +197,122 @@ body {
 .footer-column h4 {
   font-size: 1.1rem;
   font-weight: 600;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
 }
 
 .footer-column ul {
   list-style: none;
 }
 
-.footer-column ul li {
+.footer-column li {
   margin-bottom: 0.5rem;
 }
 
 .footer-column a {
-  color: #aaa;
+  color: var(--color-text-muted);
   text-decoration: none;
   font-size: 0.9rem;
 }
 
 .footer-column a:hover {
-  color: #fff;
+  color: var(--color-text);
 }
 
 .social-icons {
   display: flex;
-  gap: 1rem;
+  gap: var(--space-sm);
 }
 
 .social-icons a {
-  width: 35px;
-  height: 35px;
+  width: 2.1875rem;
+  height: 2.1875rem;
   background-color: #222;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  color: #fff;
+  color: var(--color-text);
 }
 
 .social-icons a:hover {
-  background-color: #333;
+  background-color: var(--color-surface-darker);
+}
+
+/* Tablet */
+@media (min-width: 48rem) {
+  .navbar {
+    padding: var(--space-md) var(--space-md);
+  }
+
+  .logo-text {
+    font-size: 1.8rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    position: static;
+    width: auto;
+    background-color: transparent;
+    padding: 0;
+    display: block;
+    max-height: none;
+  }
+
+  .nav-links ul {
+    flex-direction: row;
+    gap: var(--space-md);
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+    padding: 0;
+  }
+
+  .hero-title {
+    font-size: 4.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .footer {
+    padding: var(--space-lg) var(--space-md) var(--space-md);
+  }
+
+  .footer-content {
+    flex-direction: row;
+    gap: var(--space-lg);
+  }
+}
+
+/* Desktop */
+@media (min-width: 64rem) {
+  .navbar {
+    padding: var(--space-md) var(--space-lg);
+  }
+
+  .nav-links ul {
+    gap: 2.5rem;
+  }
+
+  .hero-title {
+    font-size: 6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .footer {
+    padding: var(--space-lg) var(--space-lg) var(--space-md);
+  }
+
+  .footer-content {
+    gap: var(--space-xl);
+  }
 }
