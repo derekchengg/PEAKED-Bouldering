@@ -334,6 +334,10 @@ body {
 
 /* Desktop */
 @media (min-width: 64rem) {
+  .nav-links {
+    display: block;
+  
+  }
   .navbar {
     padding: var(--space-sm) var(--space-sm);
   }

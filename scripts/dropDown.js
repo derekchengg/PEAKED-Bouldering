@@ -1,22 +1,36 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const menu = document.getElementById('menu');
-  const navLinks = document.querySelector('.nav-links');
+  let menu = document.getElementById('menu');
+  let navLinks = document.querySelector('.nav-links');
 
-  if (!menu || !navLinks) return;
-
-  // Set initial accessibility attributes
   menu.setAttribute('aria-expanded', 'false');
   menu.setAttribute('aria-controls', 'nav-links');
 
   menu.addEventListener('click', () => {
-    const currentDisplay = window.getComputedStyle(navLinks).display;
+    let currentDisplay = window.getComputedStyle(navLinks).display;
+    let viewportWidth = window.innerWidth || document.documentElement.clientWidth;
 
-    if (currentDisplay === 'none') {
+    // If display = none
+    if (currentDisplay === 'none' || viewportWidth > 48 * 16) {
       navLinks.style.display = 'block';
       menu.setAttribute('aria-expanded', 'true');
     } else {
+      // Otherwise hide again
       navLinks.style.display = 'none';
       menu.setAttribute('aria-expanded', 'false');
     }
   });
+
+  //reset nav display on window resize
+  window.addEventListener('resize', () => {
+    console.log(window.innerWidth)
+
+    // If desktop size show nav
+    if (window.innerWidth > 768) {
+      navLinks.style.display = 'block';
+      menu.setAttribute('aria-expanded', 'false');
+    }else{
+      navLinks.style.display = 'none';
+    }
+  })
+
 });
