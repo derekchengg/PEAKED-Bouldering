@@ -49,12 +49,37 @@
 
 }
 
+
 .team-content {
-    display: flex;
-  min-height: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  padding: 5rem 5rem;
+  margin-left: 3rem;
 }
 
-.team-content h3 {
+.content-image {
+  height: 70%;
+  width: 70%;
+  border-radius: 0.5rem; 
+  box-shadow: 0 0, -1.5rem -0.5rem 0 black;
+}
+
+.content-box {
+  padding: 3rem;
+  flex: 1;
+  text-align: center;
+}
+
+
+.content-subheading h4{
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin: 0.25rem 0;
+}
+
+.team-heading {
   font-size: 2rem;
   padding-top: 4rem;
   padding-left: 2rem;
@@ -62,5 +87,15 @@
   display: inline-block;
   align-self: flex-start;
 }
+/* 
+.team-content h3 {
+  font-size: 2rem;
+  padding-top: 4rem;
+  padding-left: 2rem;
+  font-weight: 700;
+  display: inline-block;
+  align-self: flex-start;
+} */
+
 
 
