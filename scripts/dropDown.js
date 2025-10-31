@@ -22,14 +22,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   //reset nav display on window resize
   window.addEventListener('resize', () => {
-    console.log(window.innerWidth)
-
+    menu.setAttribute('aria-expanded', 'false');
     // If desktop size show nav
     if (window.innerWidth > 768) {
       navLinks.style.display = 'block';
-      menu.setAttribute('aria-expanded', 'false');
+      menu.style.display = 'none';
     }else{
       navLinks.style.display = 'none';
+      menu.style.display = 'block'; 
     }
   })
 

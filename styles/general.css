@@ -68,9 +68,10 @@ body {
   background-color: rgba(0, 0, 0, 0.842);
 }
 .hamburger {
-  display: none;
+  display: block;
   font-size: 2rem;
   color: var(--color-text);
+  
 }
 /* Remove link underlines - https://www.w3schools.com/css/css_link.asp */
 .logo a {
@@ -281,16 +282,20 @@ body {
     flex-direction: row;
     width: 100%;
   }
-  .hamburger{
-    display: block;
+  .hamburger-container{
+    display: flex;
     width: 35rem;
-    text-align: right;
+    justify-content: right;
+  }
+  .hamburger{
     cursor: pointer;
+    background: none;
+    border: none;
   }
 
   .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-items: space-between;
   flex-direction: column;
   align-items: center;
   padding: 1rem 2rem;
@@ -313,15 +318,6 @@ body {
   padding: 0;
   display: flex;
   gap: 1.5rem;
-}
-
-.menu-toggle {
-  display: none;
-  font-size: 1.8rem;
-  background: none;
-  color: white;
-  border: none;
-  cursor: pointer;
 }
 
   .nav-links a {

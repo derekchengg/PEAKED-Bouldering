@@ -27,13 +27,25 @@
 
 /* https://www.w3schools.com/cssref/pr_background-image.php */
 .hero-image {
-    background-image: url('/images/Passes_Image.png');
+    background-image: url('../images/Passes_Image.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat, repeat;
     width: auto;
     height: 50rem;
     margin-top: 6.4rem;
+}
+.sub-heading {
+    display: block;
+    width: 43rem;
+    font-size: 2rem;
+    font-weight: 700;
+    background-color: #3b3b3b8c;
+    text-align: center;
+    margin: 4rem 0 2rem 3rem;
+    letter-spacing: 0.3rem;
+    color: #ffffff;
+    padding: 1rem;
 }
 
 .pass-title-container {
@@ -61,7 +73,7 @@
 }
 /* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
 .pass-title-image{
-  background-image: url('images/Passes_Image.png');
+  background-image: url('../images/Passes_Image.png');
   flex: 1;
   justify-content: right;
   background-repeat: no-repeat;
@@ -157,6 +169,7 @@ margin-top: 1rem;
   margin-bottom: 2rem;
 }
 
+
 /* Button */
 .buy-btn {
   position: relative;
@@ -196,6 +209,13 @@ margin-top: 1rem;
   .membership-flex{
     gap: 1rem;
   }
-
+  .sub-heading{
+    width: 95%;
+    font-size: 1.8rem;
+    margin: 3rem auto 2rem auto;
+  }
+.pass-description{
+  width: 22rem;
+}
     
 }
