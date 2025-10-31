@@ -68,7 +68,7 @@ body {
   background-color: rgba(0, 0, 0, 0.842);
 }
 .hamburger {
-  display: block;
+  display: none;
   font-size: 2rem;
   color: var(--color-text);
   
@@ -288,6 +288,7 @@ body {
     justify-content: right;
   }
   .hamburger{
+    display: block;
     cursor: pointer;
     background: none;
     border: none;
