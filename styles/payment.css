@@ -38,7 +38,8 @@ body {
   display: none;
   padding: var(--space-md) 1rem;
   max-width: var(--container-max-width);
-  margin: 0 auto;
+  margin: 3rem auto;
+
 }
 
 .checkout-step.active {
@@ -189,7 +190,9 @@ button {
 
 .button-row {
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 2rem;
   justify-content: center;
   align-items: center;
   margin-top: var(--space-lg);
@@ -222,7 +225,7 @@ form > div {
 
 .input-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: 1.5rem;
   margin-bottom: 1.5rem;
 }
@@ -233,7 +236,9 @@ form > div {
 }
 
 .full-width {
-  grid-column: 1 / -1;
+  grid-column-start: 1;
+  grid-column-end: -1;
+  margin-bottom: 1.5rem;
 }
 
 label {
@@ -271,7 +276,7 @@ input::placeholder {
   grid-template-columns: 1fr;
   gap: var(--space-md);
   margin-bottom: var(--space-md);
-  max-width: 600px;
+  max-width: 37.5rem;
   margin-left: auto;
   margin-right: auto;
 }
@@ -328,7 +333,7 @@ input::placeholder {
   border-radius: var(--border-radius);
   padding: var(--space-lg);
   text-align: center;
-  margin-top: var(--space-md);
+  margin-top: var(--space-lg);
   animation: fadeIn 0.5s ease;
 }
 
@@ -390,11 +395,11 @@ input::placeholder {
   }
 
   .confirmation-layout {
-    max-width: 700px;
+    max-width: 43.75rem;
   }
 }
 
-@media (max-width: 47.9375rem) {
+@media (max-width: 48rem) {
   .membership-flex {
     flex-direction: column;
     align-items: center;

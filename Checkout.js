@@ -23,6 +23,7 @@ const CHECKOUT_STEPS = ['step-1', 'step-2', 'step-3'];
 const TOTAL_STEPS = CHECKOUT_STEPS.length;
 
 // CSS-Tricks updateStepVisibility() function
+// purpose: update progress indicator visual
 function updateStepVisibility(stepIndex) {
     // Hide all checkout steps
     const allSteps = document.querySelectorAll('.checkout-step');
@@ -45,6 +46,7 @@ function updateStepVisibility(stepIndex) {
 }
 
 // CSS-Tricks navRight click handler
+// purpose: next progress step
 function goToNextStep() {
     if (currentFormStep < TOTAL_STEPS - 1) {
         currentFormStep++;
@@ -53,6 +55,7 @@ function goToNextStep() {
 }
 
 // CSS-Tricks navLeft click handler
+// purpose: previous progress step
 function goToPreviousStep() {
     if (currentFormStep > 0) {
         currentFormStep--;
@@ -60,6 +63,7 @@ function goToPreviousStep() {
     }
 }
 
+// purpose: calculate pricing for selected membership --> go to next step
 function selectMembership(cardElement) {
     // Extract membership data from card
     checkoutData.membership = cardElement.dataset.pass;
@@ -79,6 +83,7 @@ function selectMembership(cardElement) {
 }
 
 // Validation pattern from CSS-Tricks
+// purpose: ensure user enters name --> prevents error when showing welcome message
 function validateUserDetails() {
     const firstNameInput = document.getElementById('first-name');
     const lastNameInput = document.getElementById('last-name');
@@ -100,6 +105,7 @@ function validateUserDetails() {
 }
 
 // CSS-Tricks updateSummaryValues() function
+// purpose: populate order summary with selected membership and pricing
 function updateOrderSummary() {
     // Update membership name
     const membershipElement = document.getElementById('confirm-membership');
@@ -127,6 +133,7 @@ function updateOrderSummary() {
 }
 
 // Form submit handler pattern from CSS-Tricks
+// purpose: Show confirmation / welcome message page
 function handleFormSubmit() {
     // Hide confirmation content
     const confirmationLayout = document.querySelector('.confirmation-layout');
@@ -150,6 +157,7 @@ function handleFormSubmit() {
 }
 
 // CSS-Tricks DOMContentLoaded pattern
+// purpose: controls event flow for checkout process
 document.addEventListener('DOMContentLoaded', () => {
     // Show first step on load
     updateStepVisibility(0);
