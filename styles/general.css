@@ -4,10 +4,8 @@
   --color-text: #fff;
   
   /* New Colors instead of Black and White (Monochrome) */
-  --color-primary: #ff6b35; 
-  --color-primary-dark: #cc5529;
-  --color-primary-light: #ff8c61;
-  --color-accent: rgb(255, 207, 50);
+  --color-primary: #FFC50F; 
+  --color-accent: #FFC50F;
   
   /* Surface colors */
   --color-surface-light: #f5f5f5;
