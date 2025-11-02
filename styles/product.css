@@ -27,7 +27,7 @@
 
 /* https://www.w3schools.com/cssref/pr_background-image.php */
 .hero-image {
-    background-image: url('../images/Passes_Image.png');
+    background-image: url('../../images/Passes_Image.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat, repeat;
