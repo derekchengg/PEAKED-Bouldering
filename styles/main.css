@@ -35,7 +35,7 @@
 
 .map-image::before {
   content: '';
-  background-image: url('../IAT339-CompanyProject/images/location.png');
+  background-image: url('../../IAT339-CompanyProject/images/location.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
