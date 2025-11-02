@@ -27,7 +27,7 @@
 
 /* https://www.w3schools.com/cssref/pr_background-image.php */
 .hero-image {
-    background-image: url('../IAT339-CompanyProject/images/Passes_Image.png');
+    background-image: url('../images/Passes_Image.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat, repeat;
@@ -37,13 +37,13 @@
 }
 .sub-heading {
     display: block;
-    width: 43rem;
+    width: 38rem;
     font-size: 2rem;
     font-weight: 700;
     background-color: #3b3b3b8c;
     text-align: center;
     margin: 4rem 0 2rem 3rem;
-    letter-spacing: 0.3rem;
+    letter-spacing: 0.15rem;
     color: #ffffff;
     padding: 1rem;
 }
@@ -110,9 +110,9 @@
   width: 20rem;
   background: #fff;
   color: #111;
-  border-radius: 18px;
+  border-radius: 0.3rem;
   padding: 2.5rem 1.75rem 2rem;
-  box-shadow: 1.3rem 1.3rem 0 rgba(160, 160, 160, 0.25);
+  box-shadow: 1.2rem 1.2rem 0 rgba(160, 160, 160, 0.25);
   text-align: center;
   margin: 1rem;
   margin-bottom: 3rem;
