@@ -58,7 +58,7 @@ body {
 
 /* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
 .pass-title-image {
-  background-image: url('images/Passes_Image.png');
+  background-image: url('../IAT339-CompanyProject/images/Passes_Image.png');
   flex: 1;
   justify-content: right;
   background-repeat: no-repeat;
