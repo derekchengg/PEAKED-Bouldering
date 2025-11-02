@@ -7,6 +7,144 @@
   background-position: center;
 }
 
+
+.pass-container {
+  /* margin-top:1rem; */
+  background-color: rgba(43, 43, 43, 0.25);
+}
+
+/* 
+  https://www.w3schools.com/cssref/func_minmax.php 
+  https://www.w3schools.com/cssref/func_repeat.php
+*/
+.pass-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0;
+  margin-left: 0;
+  height: 45rem;
+}
+
+/* https://www.w3schools.com/cssref/pr_background-image.php */
+.pass-image {
+  background-image: url('../images/Passes_Image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat, repeat;
+  width: auto;
+  height: 50rem;
+  /* margin-top: 6.4rem; */
+}
+
+.sub-heading {
+  display: block;
+  width: 38rem;
+  font-size: 2rem;
+  font-weight: 700;
+  background-color: #3b3b3b8c;
+  text-align: center;
+  margin: 4rem 0 2rem 3rem;
+  letter-spacing: 0.15rem;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+.pass-title-container {
+  max-width: 45rem;
+  margin: 4.3rem auto;
+  text-align: center; 
+  padding: 0 2rem; 
+}
+
+.pass-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  text-align: center;
+  letter-spacing: 0.3rem;
+}
+
+.pass-description {
+  margin: 2rem auto; 
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #d8d8d8;
+  letter-spacing: 0.05rem;
+  max-width: 40rem; 
+}
+
+/* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
+.pass-title-image {
+  background-image: url('../IAT339-CompanyProject/images/Passes_Image.png');
+  flex: 1;
+  justify-content: right;
+  background-repeat: no-repeat;
+  height: auto;
+  width: 20rem;
+}
+
+.join-button {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 500px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: #0a0a0a;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.join-button span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.join-button:hover span {
+  color: #0a0a0a; 
+}
+
+.join-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #ffffff; /* White overlay */
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.join-button:hover::before {
+  transform: translate3d(100%, 0, 0); /* Slide white overlay away */
+}
+
+.join-button:focus {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
+}
+
+.join-button:active {
+  transform: scale(0.95);
+}
+
 /* Location Section */
 .location-section {
   background-color: var(--color-background);
