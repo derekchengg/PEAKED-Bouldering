@@ -7,22 +7,33 @@
     <link rel="stylesheet" href="./styles/general.css">
     <link rel="stylesheet" href="./styles/payment.css">
     <script src="./scripts/Checkout.js" defer></script>
+    <script src="./scripts/dropDown.js" defer></script>
+
 
 </head>
 
 <body>
     <nav class="navbar">
-        <div class="logo">
-            <a href="#"><span class="logo-text">PEAKED</span></a>
+        <div class="top-nav-level">
+            <div class="logo">
+                <a href="#"><span class="logo-text">PEAKED</span></a>
+            </div>
+            <div class="hamburger-container">
+                <button class="hamburger" id="menu" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-icon">&#9776;</span>
+                </button>
+            </div>
         </div>
+    
         <div class="nav-links">
             <ul>
-                <li><a href="main.html">Home</a></li>
-                <li><a href="productPage.html">Products & Bookings</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Contacts</a></li>
+                <li><a href="./main.html">Home</a></li>
+                <li><a href="./productPage.html">Passes</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./contact.html">Contacts</a></li>
             </ul>
         </div>
+
     </nav>
 
     <!-- Progress Indicator -->
@@ -44,7 +55,7 @@
             <h2 class="step-title">Select a membership</h2>
             
             <div class="membership-flex">
-                <div class="pass-card" data-pass="day" data-price="24">
+                <div class="pass-card" data-pass="day" data-price="24" aria-label="Select Day Pass">
                     <div class="card-badge">Day Pass</div>
                     <div class="card-body">
                         <p class="amount"><span class="currency">$</span>24</p>
@@ -59,7 +70,7 @@
                     </div>
                 </div>
 
-                <div class="pass-card" data-pass="monthly" data-price="150">
+                <div class="pass-card" data-pass="monthly" data-price="150" aria-label="Select Monthly Pass">
                     <div class="card-badge">Monthly Pass</div>
                     <div class="card-body">
                         <p class="amount"><span class="currency">$</span>150</p>
@@ -70,7 +81,7 @@
                     </div>
                 </div>
 
-                <div class="pass-card recommended" data-pass="annual" data-price="1200">
+                <div class="pass-card recommended" data-pass="annual" data-price="1200" aria-label="Select Annual Pass">
                     <div class="card-badge">Annual Pass</div>
                     <div class="recommended-badge">BEST VALUE</div>
                     <div class="card-body">
@@ -81,10 +92,10 @@
                         <!-- <button class="select-btn">Select</button> -->
                     </div>
                 </div>
-                <div class="button-row">
+            </div>
+            <div class="button-row">
                     <button type="button" class="next-btn">Next Step</button>
                 </div>
-            </div>
         </div>
     </div>
 

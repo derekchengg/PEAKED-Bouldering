@@ -69,6 +69,7 @@ body {
 .pass-card {
   position: relative;
   width: 22rem;
+  min-width: 22rem;
   background: var(--color-surface-dark);
   border: 2px solid var(--color-surface-darker);
   border-radius: var(--border-radius);
@@ -336,7 +337,7 @@ input::placeholder {
 
 .success-message {
   background: var(--color-surface-dark);
-  border: 2px solid #4CAF50;
+  border: 2px solid #FFC50F;
   border-radius: var(--border-radius);
   padding: var(--space-lg);
   text-align: center;
@@ -356,7 +357,7 @@ input::placeholder {
 }
 
 .success-message h2 {
-  color: #4CAF50;
+  color: #FFC50F;
   margin-bottom: 1rem;
   font-size: 2rem;
 }
