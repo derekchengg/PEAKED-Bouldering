@@ -1,7 +1,7 @@
 .hero-image {
   width: 100%;
   height: 100%;
-  background-image: url('../../images/header.png');
+  background-image: url('../../IAT339-CompanyProject/images/header.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -35,7 +35,7 @@
 
 .map-image::before {
   content: '';
-  background-image: url('../IAT339-CompanyProject/images/location.png');
+  background-image: url('../../IAT339-CompanyProject/images/location.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
