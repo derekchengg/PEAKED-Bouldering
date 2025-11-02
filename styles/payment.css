@@ -79,14 +79,14 @@ body {
 }
 
 .pass-card:hover {
-  border-color: var(--color-text);
+  border-color: #FFC50F;
   transform: translateY(-5px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
-.pass-card.recommended {
+/* .pass-card.recommended {
   border-color: var(--color-text);
-}
+} */
 
 .card-badge {
   position: absolute;
