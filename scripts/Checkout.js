@@ -17,7 +17,6 @@ const checkoutData = {
     firstName: null,
     lastName: null
 };
-
 //  CSS-Tricks formSteps array pattern
 const CHECKOUT_STEPS = ['step-1', 'step-2', 'step-3'];
 const TOTAL_STEPS = CHECKOUT_STEPS.length;
@@ -164,23 +163,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.addEventListener('click', (event) => {
         const target = event.target;
-        const button = target.closest('.select-btn, .next-btn, .back-btn, #final-submit');
+        const button = target.closest('.pass-card, .next-btn, .back-btn, #final-submit');
 
         if (!button) return;
 
         event.preventDefault();
+        
+        if (button.classList.contains('pass-card')) {
+            const allCards = document.querySelectorAll('.pass-card');
+            allCards.forEach(card => card.classList.remove('selected'));
 
-        // Handle different button types
-        if (button.classList.contains('select-btn')) {
-            // Membership selection
             const membershipCard = button.closest('.pass-card');
             if (membershipCard) {
-                selectMembership(membershipCard);
+                membershipCard.classList.add('selected');
             }
         }
         else if (button.classList.contains('next-btn')) {
+            //First step: membership selection
+            if(currentFormStep === 0) {
+                const selectedCard = document.querySelector('.pass-card.selected');
+                if (selectedCard) {
+                    selectMembership(selectedCard);
+                }
             // Validate and proceed to confirmation
-            if (validateUserDetails()) {
+            }
+            else if (validateUserDetails()) {
                 updateOrderSummary();
                 goToNextStep();
             }
