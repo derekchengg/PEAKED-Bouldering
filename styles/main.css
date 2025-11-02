@@ -1,7 +1,7 @@
 /* Location Section */
 .location-section {
   background-color: var(--color-background);
-  padding: var(--space-md) var(--space-md);
+  padding: var(--space-md) var(--space-sm);
 }
 
 .location-content {
@@ -25,9 +25,7 @@
   position: relative;
 }
 
-/* https://www.w3schools.com/css/css_pseudo_elements.asp */
 .map-image::before {
-  /* https://developer.mozilla.org/en-US/docs/Web/CSS/content https://css-tricks.com/css-content/*/
   content: '';
   background-image: url('../images/location.png');
   background-size: cover;
@@ -38,14 +36,15 @@
   left: 0;
   width: 100%;
   height: 100%;
+  border-radius: var(--border-radius);
 }
 
 .location-info {
   margin-top: var(--space-sm);
 }
 
-.location-info h2 {
-  font-size: 1.5rem;
+.location-info h3 {
+  font-size: 1.25rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
 }
@@ -59,18 +58,29 @@
 }
 
 .btn-open {
-  background-color: var(--color-surface-darker);
+  display: inline-block;
+  background-color: var(--color-primary);
   color: var(--color-text);
   border: none;
-  padding: 0.75rem var(--space-md);
+  padding: 0.75rem 1.5rem;
   border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
   width: 100%;
+  transition: all 0.3s ease;
 }
 
 .btn-open:hover {
-  background-color: #444;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-0.125rem);
+}
+
+.btn-open:focus {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
 }
 
 .hours-card {
@@ -80,8 +90,8 @@
   border-radius: var(--border-radius);
 }
 
-.hours-card h2 {
-  font-size: 1.5rem;
+.hours-card h3 {
+  font-size: 1.25rem;
   font-weight: 600;
   margin-bottom: var(--space-md);
 }
@@ -101,7 +111,6 @@
   border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.1);
 }
 
-/* https://www.w3schools.com/cssref/sel_last-child.php */
 .hours-row:last-child {
   border-bottom: none;
 }
@@ -122,14 +131,14 @@
   flex: 1;
   min-height: 18.75rem;
   background-color: white;
-  background-image: url('/images/climbing.png');
+  background-image: url('../images/climbing.png');
   background-size: cover;
   background-position: center;
 }
 
 .community-text {
   flex: 1;
-  padding: var(--space-md) var(--space-md);
+  padding: var(--space-md) var(--space-sm);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -137,15 +146,10 @@
 }
 
 .community-text h2 {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   font-weight: 700;
-  margin-bottom: var(--space-md);
-  background-color: var(--color-surface-darker);
-  color: var(--color-text);
-  padding: 0.75rem var(--space-md);
-  display: inline-block;
-  align-self: flex-start;
-  /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
+  margin-bottom: 1.5rem;
+  color: var(--color-background);
 }
 
 .community-text p {
@@ -156,26 +160,37 @@
 }
 
 .btn-events {
-  background-color: var(--color-surface-darker);
+  display: inline-block;
+  background-color: var(--color-primary);
   color: var(--color-text);
   border: none;
-  padding: 0.75rem var(--space-md);
+  padding: 0.75rem 1.5rem;
   border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
   align-self: flex-start;
   width: 100%;
+  transition: all 0.3s ease;
 }
 
 .btn-events:hover {
-  background-color: #444;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-0.125rem);
+}
+
+.btn-events:focus {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
 }
 
 /* Newsletter Section */
 .newsletter-section {
   background-color: var(--color-text);
   color: var(--color-background);
-  padding: var(--space-md) var(--space-md);
+  padding: var(--space-md) var(--space-sm);
   text-align: center;
   margin: 0 auto;
 }
@@ -185,6 +200,7 @@
   font-weight: 700;
   margin-bottom: var(--space-sm);
   letter-spacing: 0.05em;
+  text-transform: capitalize;
 }
 
 .newsletter-section p {
@@ -210,49 +226,85 @@
   font-size: 0.9rem;
 }
 
+.newsletter-input:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.125rem;
+  border-color: var(--color-accent);
+}
+
 .btn-subscribe {
-  background-color: var(--color-background);
+  background-color: var(--color-accent);
   color: var(--color-text);
   border: none;
   padding: 0.75rem var(--space-md);
   border-radius: 0.25rem;
   cursor: pointer;
   font-size: 0.9rem;
+  font-weight: 600;
   width: 100%;
+  transition: all 0.3s ease;
 }
 
 .btn-subscribe:hover {
-  background-color: var(--color-surface-darker);
+  background-color: var(--color-accent-dark);
+  transform: translateY(-0.125rem);
+}
+
+.btn-subscribe:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.25rem;
 }
 
 /* Features Section */
 .features-section {
   background-color: #0a0a0a;
-  padding: var(--space-md) var(--space-md);
+  padding: var(--space-md) var(--space-sm);
+  margin: 0 auto;
+}
+
+.features-section > h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  letter-spacing: 0.05em;
+}
+
+.features-grid {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  max-width: var(--container-max-width);
   margin: 0 auto;
 }
 
 .feature-card {
   flex: 1;
   background-color: var(--color-surface-dark);
-  padding: var(--space-md) var(--space-md);
+  padding: var(--space-md);
   border-radius: var(--border-radius);
   text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-0.25rem);
 }
 
 .feature-icon {
   font-size: 2.5rem;
   margin-bottom: var(--space-sm);
   display: block;
+  color: var(--color-primary);
 }
 
 .feature-card h3 {
-  font-size: 1.3rem;
+  font-size: 1.25rem;
   font-weight: 600;
   margin-bottom: var(--space-sm);
+  color: var(--color-text);
 }
 
 .feature-card p {
@@ -261,10 +313,9 @@
   color: var(--color-text-muted);
 }
 
-/* https://fonts.google.com/icons?selected=Material+Symbols+Outlined:groups:FILL@0;wght@400;GRAD@0;opsz@24&icon.query=people&icon.size=24&icon.color=%23e3e3e3 */
+/* https://fonts.google.com/icons */
 .material-symbols-outlined {
   font-size: 3rem !important;
-  /* override other font-size settings */
   font-variation-settings:
     'FILL' 0,
     'wght' 400,
@@ -312,7 +363,7 @@
   }
 
   .community-text h2 {
-    font-size: 1.75rem;
+    font-size: 2rem;
   }
 
   .btn-events {
@@ -333,11 +384,15 @@
 
   .btn-subscribe {
     width: auto;
+    min-width: 10rem;
   }
 
   .features-section {
     padding: var(--space-lg) var(--space-md);
-    flex-direction: column;
+  }
+
+  .features-grid {
+    flex-direction: row;
     gap: var(--space-md);
   }
 
@@ -369,7 +424,7 @@
   }
 
   .community-text h2 {
-    font-size: 2rem;
+    font-size: 2.25rem;
   }
 
   .newsletter-section {
@@ -382,8 +437,10 @@
 
   .features-section {
     padding: var(--space-xl) var(--space-lg);
-    flex-direction: row;
-    gap: var(--space-md);
+  }
+
+  .features-section > h2 {
+    font-size: 2rem;
   }
 
   .feature-card {

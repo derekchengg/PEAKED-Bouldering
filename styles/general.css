@@ -3,6 +3,12 @@
   --color-background: #000;
   --color-text: #fff;
   
+  /* New Colors instead of Black and White (Monochrome) */
+  --color-primary: #ff6b35; 
+  --color-primary-dark: #cc5529;
+  --color-primary-light: #ff8c61;
+  --color-accent: rgb(255, 207, 50);
+  
   /* Surface colors */
   --color-surface-light: #f5f5f5;
   --color-surface-dark: #1a1a1a;
@@ -15,7 +21,8 @@
   --color-text-muted: #aaa;
   --color-text-secondary: #666;
   
-  /* Spacing */
+  /* FIXED: Spacing using rem/em instead of fixed values */
+  --space-xs: 0.5rem;
   --space-sm: 1rem;
   --space-md: 2rem;
   --space-lg: 3rem;
@@ -58,11 +65,10 @@ body {
   align-items: center;
   padding: 0.5rem;
   position: fixed;
-  /* stretches the navbar to the edges of the screen */
   top: 0;
   left: 0;
   right: 0;
-  background-color: transparent;
+  background-color: rgba(0, 0, 0, 0.95);
   z-index: 100;
   /* mix-blend-mode: difference; */
   background-color: rgba(0, 0, 0, 0.842);
@@ -122,22 +128,23 @@ body {
 }
 
 .nav-links a:hover {
-  opacity: 0.6;
+  color: var(--color-primary);
 }
 
-/* Invert navbar colors on dark background, needed with the mix-blend-mode in navbar class */
-/* https://stackoverflow.com/questions/76140621/how-to-set-text-colour-based-on-background-colour */
+.nav-links a:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0.25rem;
+}
+
 .logo-text,
 .nav-links a {
   color: var(--color-text);
-  mix-blend-mode: difference;
 }
 
 /* Hero Section */
 .hero {
   position: relative;
   height: 100vh;
-  /* view ports https://css-tricks.com/fun-viewport-units/ */
   overflow: hidden;
 }
 
@@ -145,11 +152,8 @@ body {
   width: 100%;
   height: 100%;
   background-image: url('/images/header.png');
-  /* background image https://www.w3schools.com/css/css_background.asp */
   background-repeat: no-repeat;
-  /* https://stackoverflow.com/questions/50595480/zooming-in-out-inside-of-window-causes-image-to-duplicate */
   background-size: cover;
-  /* this makes sure the image covers entire container, if using auto then it will be a fixed size (zoom in and out to see effect) */
   background-position: center;
 }
 
@@ -160,7 +164,6 @@ body {
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.5);
-  /* flexbox centering - https://css-tricks.com/centering-css-complete-guide/ */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -189,7 +192,7 @@ body {
 /* Footer */
 .footer {
   background-color: var(--color-background);
-  padding: var(--space-lg) var(--space-lg) var(--space-md);
+  padding: var(--space-lg) var(--space-md) var(--space-md);
   border-top: 1px solid #222;
 }
 
@@ -223,10 +226,16 @@ body {
   color: var(--color-text-muted);
   text-decoration: none;
   font-size: 0.9rem;
+  transition: color 0.3s ease;
 }
 
 .footer-column a:hover {
-  color: var(--color-text);
+  color: var(--color-primary);
+}
+
+.footer-column a:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0.25rem;
 }
 
 .social-icons {
@@ -235,8 +244,8 @@ body {
 }
 
 .social-icons a {
-  width: 2.1875rem;
-  height: 2.1875rem;
+  width: 2.5rem;
+  height: 2.5rem;
   background-color: #222;
   border-radius: 50%;
   display: flex;
@@ -244,10 +253,17 @@ body {
   justify-content: center;
   text-decoration: none;
   color: var(--color-text);
+  transition: all 0.3s ease;
 }
 
 .social-icons a:hover {
-  background-color: var(--color-surface-darker);
+  background-color: var(--color-primary);
+  transform: translateY(-0.125rem);
+}
+
+.social-icons a:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0.25rem;
 }
 
 /* Tablet */
