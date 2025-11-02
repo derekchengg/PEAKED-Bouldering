@@ -27,7 +27,7 @@
 
 .map-image::before {
   content: '';
-  background-image: url('../images/location.png');
+  background-image: url('../../images/location.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
