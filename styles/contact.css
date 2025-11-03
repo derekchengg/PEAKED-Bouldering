@@ -1,3 +1,19 @@
-.content-section  {
+
+
+.contact-section  {
     background-color: white;
+    min-height: 100vh;
+    position: relative;
+     
+}
+
+.contact-text {
+   padding-left: var(--space-lg);
+   margin-top: 6rem;
+    
+
+}
+.contact-text h1 {
+    font-size: var(--space-lg);
+    color: var(--color-background);
 }
