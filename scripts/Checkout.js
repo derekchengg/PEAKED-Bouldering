@@ -91,16 +91,17 @@ function validateUserDetails() {
     const lastName = lastNameInput.value.trim();
 
     // Basic validation for required fields
+    // https://www.w3schools.com/jsref/met_win_alert.asp
     if (!firstName || !lastName) {
         alert('Please enter your first and last name');
-        return false;
+        return;
     }
-
     // Store validated data
     checkoutData.firstName = firstName;
     checkoutData.lastName = lastName;
+    updateOrderSummary();
+    goToNextStep();
 
-    return true;
 }
 
 // CSS-Tricks updateSummaryValues() function
@@ -155,50 +156,75 @@ function handleFormSubmit() {
     console.log('Order submitted:', checkoutData);
 }
 
-// CSS-Tricks DOMContentLoaded pattern
+// CSS-Tricks DOMContentLoaded pattern referenced
 // purpose: controls event flow for checkout process
-document.addEventListener('DOMContentLoaded', () => {
-    // Show first step on load
-    updateStepVisibility(0);
 
-    document.addEventListener('click', (event) => {
-        const target = event.target;
-        const button = target.closest('.pass-card, .next-btn, .back-btn, #final-submit');
-
-        if (!button) return;
-
-        event.preventDefault();
-        
-        if (button.classList.contains('pass-card')) {
-            const allCards = document.querySelectorAll('.pass-card');
-            allCards.forEach(card => card.classList.remove('selected'));
-
-            const membershipCard = button.closest('.pass-card');
-            if (membershipCard) {
-                membershipCard.classList.add('selected');
-            }
-        }
-        else if (button.classList.contains('next-btn')) {
-            //First step: membership selection
-            if(currentFormStep === 0) {
-                const selectedCard = document.querySelector('.pass-card.selected');
-                if (selectedCard) {
-                    selectMembership(selectedCard);
-                }
-            // Validate and proceed to confirmation
-            }
-            else if (validateUserDetails()) {
-                updateOrderSummary();
-                goToNextStep();
-            }
-        }
-        else if (button.classList.contains('back-btn')) {
-            // Navigate backwards
-            goToPreviousStep();
-        }
-        else if (button.id === 'final-submit') {
-            // Final submission
-            handleFormSubmit();
-        }
-    });
+// Next button click handlers
+document.querySelectorAll('.next-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    if (currentFormStep === 0) {
+      const selected = document.querySelector('.pass-card.selected');
+      if (selected) {selectMembership(selected);}
+      else {alert('Please select a membership option to proceed.');}
+    } else if (currentFormStep === 1) {
+      validateUserDetails();
+    }
+  });
 });
+
+// back button click handlers
+document.querySelectorAll('.back-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    goToPreviousStep();
+  });
+})
+
+// submit button click handlers
+document.getElementById('final-submit')?.addEventListener('click', (e) => {
+  e.preventDefault();
+  handleFormSubmit();
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  updateStepVisibility(0);
+
+  // Click handler 
+  document.addEventListener('click', (event) => {
+    const el = event.target.closest('.pass-card, .next-btn, .back-btn, #final-submit');
+    if (!el) return;
+    event.preventDefault();
+
+    if (el.classList.contains('pass-card')) {
+      selectCard(el);
+    }
+  });
+
+  // Keyboard handler 
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+
+    const card = event.target.closest('.pass-card');
+    if (!card) return;
+
+    // Prevent page scroll on space key
+    event.preventDefault();
+    selectCard(card);
+  });
+
+  // purpose: to select a membership card
+  function selectCard(card) {
+    const all = document.querySelectorAll('.pass-card');
+    all.forEach(c => {
+      c.classList.remove('selected');
+      c.setAttribute('aria-pressed', 'false');
+    });
+    card.classList.add('selected');
+    card.setAttribute('aria-pressed', 'true');
+  }
+});
+
+
+

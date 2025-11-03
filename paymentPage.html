@@ -55,7 +55,7 @@
             <h2 class="step-title">Select a membership</h2>
             
             <div class="membership-flex">
-                <div class="pass-card" data-pass="day" data-price="24" aria-label="Select Day Pass">
+                <div class="pass-card" data-pass="day" data-price="24" aria-label="Select Day Pass" role="button" tabindex="0">
                     <div class="card-badge">Day Pass</div>
                     <div class="card-body">
                         <p class="amount"><span class="currency">$</span>24</p>
@@ -70,7 +70,7 @@
                     </div>
                 </div>
 
-                <div class="pass-card" data-pass="monthly" data-price="150" aria-label="Select Monthly Pass">
+                <div class="pass-card" data-pass="monthly" data-price="150" aria-label="Select Monthly Pass" role="button" tabindex="0">
                     <div class="card-badge">Monthly Pass</div>
                     <div class="card-body">
                         <p class="amount"><span class="currency">$</span>150</p>
@@ -81,7 +81,7 @@
                     </div>
                 </div>
 
-                <div class="pass-card recommended" data-pass="annual" data-price="1200" aria-label="Select Annual Pass">
+                <div class="pass-card recommended" data-pass="annual" data-price="1200" aria-label="Select Annual Pass" role="button" tabindex="0">
                     <div class="card-badge">Annual Pass</div>
                     <div class="recommended-badge">BEST VALUE</div>
                     <div class="card-body">
@@ -94,7 +94,25 @@
                 </div>
             </div>
             <div class="button-row">
-                    <button type="button" class="next-btn">Next Step</button>
+                <button class="cssbuttons-io-button next-btn">
+                    Next Step
+                    <div class="icon">
+                        <svg
+                        height="24"
+                        width="24"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        >
+                        <path d="M0 0h24v24H0z" fill="none"></path>
+                        <path
+                            d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
+                            fill="currentColor"
+                        ></path>
+                        </svg>
+                    </div>
+                    </button>
+
+                    <!-- <button type="button" class="next-btn">Next Step</button> -->
                 </div>
         </div>
     </div>

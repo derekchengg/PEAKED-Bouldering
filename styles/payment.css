@@ -99,7 +99,7 @@ body {
 .card-badge {
   position: absolute;
   top: 0;
-  right: 6rem;
+  right: 6.5rem;
   background: var(--color-text);
   color: var(--color-background);
   font-weight: 700;
@@ -345,6 +345,7 @@ input::placeholder {
   animation: fadeIn 0.5s ease;
 }
 
+/* https://www.w3schools.com/cssref/atrule_keyframes.php */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -366,6 +367,66 @@ input::placeholder {
   color: var(--color-text-muted);
   font-size: 1.1rem;
 }
+
+
+/*---------- Next button styling ----------*/
+/* https://uiverse.io/adamgiebl/new-bird-34 */
+
+.cssbuttons-io-button {
+  background: #FFC50F;
+  color: rgb(0, 0, 0);
+  font-family: 'Manrope', sans-serif;
+  padding: 1.5rem;
+  padding-left: 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.9rem;
+  border: none;
+  letter-spacing: 0.05rem;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  height: 2.8rem;
+  padding-right: 3.3rem;
+  cursor: pointer;
+}
+
+.cssbuttons-io-button .icon {
+  background: white;
+  margin-left: 1em;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.4rem;
+  width: 2.4rem;
+  border-radius: 0.7rem;
+  box-shadow: 0.1rem 0.1rem 0.6rem 0.6rem #FFC50F;
+  right: 0.3rem;
+  transition: all 0.3s;
+}
+
+/* https://www.w3schools.com/cssref/func_calc.php */
+.cssbuttons-io-button:hover .icon {
+  width: calc(100% - 0.6rem);
+}
+
+.cssbuttons-io-button .icon svg {
+  width: 1.1em;
+  transition: transform 0.3s;
+  color: #000000;
+}
+
+.cssbuttons-io-button:hover .icon svg {
+  transform: translateX(0.1em);
+}
+
+.cssbuttons-io-button:active .icon {
+  transform: scale(0.95);
+}
+
+/* ------------------------------------------- */
 
 /* Tablet */
 @media (min-width: 48rem) {
