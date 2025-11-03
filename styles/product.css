@@ -1,221 +1,169 @@
 /* overwrite */
-.overlay{
-    margin-right:0;
-    margin-left:0;
-    background-color: none;
-}
-.hero-container{
-    margin-top:1rem;
-    background-color: rgba(43, 43, 43, 0.25);
+.overlay {
+  margin-right: 0;
+  margin-left: 0;
+  background-color: none;
 }
 
-/* 
-  https://www.w3schools.com/cssref/func_minmax.php 
-  https://www.w3schools.com/cssref/func_repeat.php
-*/
-.hero-content {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-    text-align: center;
-    align-items: center;
-    justify-content: center;
-    margin-right:0;
-    margin-left:0;
-    height:45rem;
+/* Membership Container */
+.membership-container {
+  padding: 3rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-/* https://www.w3schools.com/cssref/pr_background-image.php */
-.hero-image {
-    background-image: url('../IAT339-CompanyProject/images/Passes_Image.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat, repeat;
-    width: auto;
-    height: 50rem;
-    margin-top: 6.4rem;
-}
-.sub-heading {
-    display: block;
-    width: 43rem;
-    font-size: 2rem;
-    font-weight: 700;
-    background-color: #3b3b3b8c;
-    text-align: center;
-    margin: 4rem 0 2rem 3rem;
-    letter-spacing: 0.3rem;
-    color: #ffffff;
-    padding: 1rem;
-}
-
-.pass-title-container {
-    max-width: 45rem; 
-    margin: 4.3rem;
-    align-items: center;
-    justify-content: center;
-}
-
-.pass-title {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-    width: 100%;
-    text-align: center;
-    letter-spacing: 0.3rem;
-}
-
-.pass-description {
-    margin:2rem;
-    font-size: 1rem;
-    line-height: 1.5;
-    color: #b3b2b2;
-    letter-spacing: 0.3rem;
-
-}
-/* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
-.pass-title-image{
-  background-image: url('../IAT339-CompanyProject/images/Passes_Image.png');
-  flex: 1;
-  justify-content: right;
-  background-repeat: no-repeat;
-  height:auto; 
-  width:20rem;
-}
-
-.join-button {
-    margin-top: 2rem;
-    padding: 0.75rem 1.5rem;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #000000;
-    background-color: #d8d8d8;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-
+/* Flex Container for Cards */
 .membership-flex {
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    margin: 5rem auto;
-    gap: 8rem;
-    flex-wrap: wrap;
-  }   
-
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  margin-top: 2rem;
+}
 
 /* Card */
 .pass-card {
   position: relative;
-  width: 20rem;
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
   background: #fff;
   color: #111;
-  border-radius: 18px;
+  border-radius: 0.5rem;
   padding: 2.5rem 1.75rem 2rem;
-  box-shadow: 1.3rem 1.3rem 0 rgba(160, 160, 160, 0.25);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
-  margin: 1rem;
-  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.pass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
 }
 
 /* Tag at top */
 .card-badge {
   position: absolute;
-  top: 0rem;
-  right: 5.5rem;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
   background: #333;
   color: #fff;
   font-weight: 700;
   letter-spacing: .03em;
-  padding: .5rem 1.1rem;
-  border-radius: 0  0 0.5rem  0.5rem ;
+  padding: .5rem 1.5rem;
+  border-radius: 0 0 0.5rem 0.5rem;
   min-width: 8rem;
-}
-.card-body {
-    min-height: 19rem;
+  text-align: center;
 }
 
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 1.5rem;
+}
 
 .currency {
   color: #aaaaaa;
-  font-size: 2.4rem;
+  font-size: 2rem;
   font-weight: 750;
+  vertical-align: super;
 }
 
 .amount {
-margin-top: 1rem;
-  font-size: 4rem;
+  margin-top: 1rem;
+  font-size: 3.5rem;
   font-weight: 800;
   line-height: 1;
+  margin-bottom: 0.5rem;
 }
 
 /* Subtext */
 .discount {
   color: #999;
-  font-size: 1rem;
+  font-size: 0.9rem;
   margin: 0.5rem 0 1.5rem;
 }
 
 /* Body text */
 .card-description {
   color: #333;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .card-suggestion {
   color: #111;
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 2rem;
+  font-size: 0.9rem;
 }
-
 
 /* Button */
 .buy-btn {
-  position: relative;
-  align-self: bottom;
+  display: inline-block;
   background: #000;
   color: #fff;
   font-weight: 700;
   border: none;
   border-radius: 0.5rem;
   padding: 0.9rem 1.5rem;
-  transition: opacity 0.2s ease, transform 0.06s ease;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  margin-top: auto;
 }
 
 .buy-btn:hover {
-  opacity: 0.85;
+  background: #333;
+  transform: translateY(-2px);
 }
 
+.buy-btn:active {
+  transform: scale(0.98);
+}
 
-
+/* Mobile & Tablet Responsive */
 @media (max-width: 55rem) {
-  .hero-content {
-    display: flex;
-  
-  }
-  .overlay{
-    background-color: #0000008c;
-    height:52rem;
+  .membership-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
   }
 
-  .hero-image {
+  .pass-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .pass-content {
+    display: flex;
+  }
+
+  .overlay {
+    background-color: #0000008c;
+    height: 52rem;
+  }
+
+  .pass-image {
     background-image: url('../IAT339-CompanyProject/images/Passes_Image_Mobile.png');
     width: 100%;
     margin-top: 5.1rem;
-    height:52rem;
+    height: 52rem;
+  }
 
-  }
-  .membership-flex{
-    gap: 1rem;
-  }
-  .sub-heading{
+  .sub-heading {
     width: 95%;
     font-size: 1.8rem;
     margin: 3rem auto 2rem auto;
   }
-.pass-description{
-  width: 22rem;
-}
-    
+
+  .pass-description {
+    width: 22rem;
+  }
 }
