@@ -71,12 +71,13 @@ body {
   /* mix-blend-mode: difference; */
   background-color: rgba(0, 0, 0, 0.842);
 }
+
 .hamburger {
   display: none;
   font-size: 2rem;
   color: var(--color-text);
-  
 }
+
 /* Remove link underlines - https://www.w3schools.com/css/css_link.asp */
 .logo a {
   text-decoration: none;
@@ -98,10 +99,9 @@ body {
   text-align: center;
 }
 
-
 .nav-links {
   display: block;
-  width:30rem;
+  width: 30rem;
   top: 4rem;
   left: 0;
   right: 0;
@@ -123,7 +123,6 @@ body {
   display: block;
   padding: 0.5rem 0;
   letter-spacing: 0.1rem;
-
 }
 
 .nav-links a:hover {
@@ -138,46 +137,6 @@ body {
 .logo-text,
 .nav-links a {
   color: var(--color-text);
-}
-
-/* Hero Section */
-.hero {
-  position: relative;
-  height: 100vh;
-  overflow: hidden;
-}
-
-
-.hero-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-content {
-  text-align: center;
-  padding: 0 var(--space-sm);
-}
-
-.hero-title {
-  font-size: 3rem;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  margin-bottom: var(--space-sm);
-  color: var(--color-text);
-}
-
-.hero-subtitle {
-  font-size: 1rem;
-  font-weight: 300;
-  letter-spacing: 0.1em;
-  color: var(--color-text-muted);
 }
 
 /* Footer */
@@ -257,18 +216,18 @@ body {
   outline-offset: 0.25rem;
 }
 
+.social-icons a i {
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover i {
+  color: #0a0a0a; 
+}
+
 /* Tablet */
 @media (min-width: 48rem) {
-    .logo-text {
+  .logo-text {
     font-size: 1.8rem;
-  }
-
-  .hero-title {
-    font-size: 4.5rem;
-  }
-
-  .hero-subtitle {
-    font-size: 1.25rem;
   }
 
   .footer {
@@ -280,7 +239,8 @@ body {
     gap: var(--space-lg);
   }
 }
-@media(max-width:48rem){
+
+@media (max-width: 48rem) {
   .top-nav-level {
     display: flex;
     justify-content: space-between;
@@ -288,12 +248,14 @@ body {
     flex-direction: row;
     width: 100%;
   }
-  .hamburger-container{
+
+  .hamburger-container {
     display: flex;
     width: 35rem;
     justify-content: right;
   }
-  .hamburger{
+
+  .hamburger {
     display: block;
     cursor: pointer;
     background: none;
@@ -301,60 +263,53 @@ body {
   }
 
   .navbar {
-  display: flex;
-  justify-items: space-between;
-  flex-direction: column;
-  align-items: center;
-  padding: 1rem 2rem;
-  background: #111;
-  color: white;
-}
-.nav-links {
-  display:none;
-  width: 100%;
-  overflow: hidden;
-  transition: max-height 0.3s ease;
-  background: #111;
-  margin-top: 1rem;
-  border-top: 1px solid #333;
-}
-.nav-links ul {
-  list-style: none;
-  flex-direction: column;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  gap: 1.5rem;
-}
+    display: flex;
+    justify-items: space-between;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #111;
+    color: white;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background: #111;
+    margin-top: 1rem;
+    border-top: 1px solid #333;
+  }
+
+  .nav-links ul {
+    list-style: none;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+  }
 
   .nav-links a {
     display: block;
     font-size: 1rem;
     padding: 0;
   }
-  
 }
 
 /* Desktop */
 @media (min-width: 64rem) {
   .nav-links {
     display: block;
-  
   }
+
   .navbar {
     padding: var(--space-sm) var(--space-sm);
   }
 
   .nav-links ul {
     gap: 2.5rem;
-  }
-
-  .hero-title {
-    font-size: 6rem;
-  }
-
-  .hero-subtitle {
-    font-size: 1.5rem;
   }
 
   .footer {

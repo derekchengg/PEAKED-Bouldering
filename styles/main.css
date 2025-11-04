@@ -1,3 +1,10 @@
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
 .hero-image {
   width: 100%;
   height: 100%;
@@ -6,121 +13,136 @@
   background-size: cover;
   background-position: center;
 }
-/* Location Section */
-.location-section {
-  background-color: var(--color-background);
-  padding: var(--space-md) var(--space-sm);
-}
 
-.location-content {
-  max-width: var(--container-max-width);
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.map-container {
-  flex: 1.5;
-}
-
-.map-image {
-  width: 100%;
-  height: 15rem;
-  background: var(--color-map-bg);
-  border-radius: var(--border-radius);
-  margin-bottom: var(--space-md);
-  position: relative;
-}
-
-.map-image::before {
-  content: '';
-  background-image: url('../../IAT339-CompanyProject/images/location.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+.hero-overlay {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  border-radius: var(--border-radius);
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.location-info {
-  margin-top: var(--space-sm);
+.hero-content {
+  text-align: center;
+  padding: 0 var(--space-sm);
 }
 
-.location-info h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
-
-.location-info p,
-.location-info address {
-  font-size: 0.95rem;
-  color: var(--color-text-muted);
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
   margin-bottom: var(--space-sm);
-  font-style: normal;
+  color: var(--color-text);
 }
 
-.btn-open {
-  display: inline-block;
-  background-color: var(--color-primary);
-  color: black;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.25rem;
+.hero-subtitle {
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+/* Pass Container Section */
+.pass-container {
+  position: relative;
+  min-height: 31.25rem;
+  /* https://www.w3schools.com/cssref/pr_background-image.php */
+  background-image: url('../images/Passes_Image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: var(--space-md) var(--space-sm);
+}
+
+.pass-content {
+  width: 100%;
+  padding: 5rem;
+  margin: 0 auto;
+}
+
+.pass-content-text {
+  /* max-width: 25rem; */
+  color: var(--color-text);
+}
+
+.pass-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+  letter-spacing: 0.15rem;
+}
+
+.pass-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+.join-button {
+  outline: none;
   cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
   font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: black;
   text-decoration: none;
   text-align: center;
-  font-weight: 600;
-  width: 100%;
-  transition: all 0.3s ease;
+  align-self: flex-start;
 }
 
-.btn-open:hover {
-  background-color: var(--color-primary-dark);
-  transform: translateY(-0.125rem);
+.join-button span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
 }
 
-.btn-open:focus {
+.join-button:hover span {
+  color: #0a0a0a; 
+}
+
+.join-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #ffffff; /* White overlay */
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.join-button:hover::before {
+  transform: translate3d(100%, 0, 0); /* Slide white overlay away */
+}
+
+.join-button:focus {
   outline: 2px solid var(--color-primary-light);
   outline-offset: 0.25rem;
 }
 
-.hours-card {
-  flex: 1;
-  background-color: var(--color-surface-dark);
-  padding: var(--space-md);
-  border-radius: var(--border-radius);
-}
-
-.hours-card h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: var(--space-md);
-}
-
-.hours-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.hours-row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.9rem;
-  color: var(--color-border-subtle);
-  padding-bottom: 0.5rem;
-  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.1);
-}
-
-.hours-row:last-child {
-  border-bottom: none;
+.join-button:active {
+  transform: scale(0.95);
 }
 
 /* Community Section */
@@ -167,99 +189,58 @@
   margin-bottom: var(--space-md);
 }
 
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
 .btn-events {
-  display: inline-block;
-  background-color: var(--color-primary);
-  color:#0a0a0a;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.25rem;
+  outline: none;
   cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
   font-size: 0.9rem;
-  font-weight: 600;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: ghostwhite;
   text-decoration: none;
   text-align: center;
   align-self: flex-start;
-  width: 100%;
-  transition: all 0.3s ease;
 }
 
-.btn-events:hover {
-  background-color: var(--color-primary-dark);
-  transform: translateY(-0.125rem);
+.btn-events span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-events:hover span {
+  color: #0a0a0a;
+}
+
+.btn-events::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #000;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-events:hover::before {
+  transform: translate3d(100%, 0, 0);
 }
 
 .btn-events:focus {
   outline: 2px solid var(--color-primary-light);
-  outline-offset: 0.25rem;
-}
-
-/* Newsletter Section */
-.newsletter-section {
-  background-color: var(--color-text);
-  color: var(--color-background);
-  padding: var(--space-md) var(--space-sm);
-  text-align: center;
-  margin: 0 auto;
-}
-
-.newsletter-section h2 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: var(--space-sm);
-  letter-spacing: 0.05em;
-  text-transform: capitalize;
-}
-
-.newsletter-section p {
-  font-size: 0.95rem;
-  line-height: 1.8;
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-md);
-}
-
-.newsletter-form {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-  max-width: 31.25rem;
-  margin: 0 auto;
-}
-
-.newsletter-input {
-  flex: 1;
-  padding: 0.75rem var(--space-sm);
-  border: 0.0625rem solid var(--color-border);
-  border-radius: 0.25rem;
-  font-size: 0.9rem;
-}
-
-.newsletter-input:focus {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 0.125rem;
-  border-color: var(--color-accent);
-}
-
-.btn-subscribe {
-  background-color: var(--color-accent);
-  color:#0a0a0a;
-  border: none;
-  padding: 0.75rem var(--space-md);
-  border-radius: 0.25rem;
-  cursor: pointer;
-  font-size: 0.9rem;
-  font-weight: 600;
-  width: 100%;
-  transition: all 0.3s ease;
-}
-
-.btn-subscribe:hover {
-  background-color: var(--color-accent-dark);
-  transform: translateY(-0.125rem);
-}
-
-.btn-subscribe:focus {
-  outline: 2px solid var(--color-accent);
   outline-offset: 0.25rem;
 }
 
@@ -331,8 +312,283 @@
     'opsz' 24
 }
 
+/* Location Section */
+.location-section {
+  background-color: var(--color-background);
+  padding: var(--space-md) var(--space-sm);
+}
+
+.location-content {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.map-container {
+  flex: 1.5;
+}
+
+.map-image {
+  width: 100%;
+  height: 15rem;
+  background: var(--color-map-bg);
+  border-radius: var(--border-radius);
+  margin-bottom: var(--space-md);
+  position: relative;
+}
+
+.map-image::before {
+  content: '';
+  background-image: url('../../IAT339-CompanyProject/images/location.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--border-radius);
+}
+
+.location-info {
+  margin-top: var(--space-sm);
+}
+
+.location-info h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.location-info p,
+.location-info address {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+  font-style: normal;
+}
+
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+.btn-open {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+}
+
+.btn-open span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-open:hover span {
+  color: #0a0a0a;
+}
+
+.btn-open::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #ffffff;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-open:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-open:focus {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
+}
+
+.btn-open:active {
+  transform: scale(0.95);
+}
+
+.hours-card {
+  flex: 1;
+  background-color: var(--color-surface-dark);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+}
+
+.hours-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--color-border-subtle);
+  padding-bottom: 0.5rem;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.1);
+}
+
+.hours-row:last-child {
+  border-bottom: none;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  background-color: var(--color-text);
+  color: var(--color-background);
+  padding: var(--space-md) var(--space-sm);
+  text-align: center;
+  margin: 0 auto;
+}
+
+.newsletter-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.05em;
+  text-transform: capitalize;
+}
+
+.newsletter-section p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 31.25rem;
+  margin: 0 auto;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0.75rem var(--space-sm);
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.newsletter-input:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.125rem;
+  border-color: var(--color-accent);
+}
+
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+.btn-subscribe {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: ghostwhite;
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+}
+
+.btn-subscribe span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-subscribe:hover span {
+  color: #0a0a0a;
+}
+
+.btn-subscribe::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #000;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-subscribe:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-subscribe:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.25rem;
+}
+
+.btn-subscribe:active {
+  transform: scale(0.95);
+}
+
+/* Mobile */
+@media (max-width: 47.99rem) {
+  .pass-container {
+    min-height: 25rem;
+    padding: var(--space-md) var(--space-sm);
+  }
+
+  .pass-content-text {
+    max-width: 100%;
+  }
+}
+
 /* Tablet */
 @media (min-width: 48rem) {
+  .hero-title {
+    font-size: 4.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+
   .location-section {
     padding: var(--space-lg) var(--space-md);
   }
@@ -374,6 +630,15 @@
     font-size: 2rem;
   }
 
+  .pass-container {
+    min-height: 31.25rem;
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .pass-title {
+    font-size: 2rem;
+  }
+
   .btn-events {
     width: auto;
   }
@@ -411,6 +676,14 @@
 
 /* Desktop */
 @media (min-width: 64rem) {
+  .hero-title {
+    font-size: 6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
   .location-section {
     padding: var(--space-xl) var(--space-lg);
   }
@@ -432,6 +705,15 @@
   }
 
   .community-text h2 {
+    font-size: 2.25rem;
+  }
+
+  .pass-container {
+    min-height: 37.5rem;
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .pass-title {
     font-size: 2.25rem;
   }
 
