@@ -1,78 +1,26 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: 'Manrope', sans-serif;
-  background-color: #000;
-  color: #fff;
-  line-height: 1.6;
-}
-
-.navbar {
-  display: flex;
-  justify-content: space-between; /* sets the space between the logo and nav */
-  align-items: center;
-  padding: 1.5rem 3rem;
-  position: fixed;
-  /* stretches the navbar to the edges of the screen */
-  top: 0;
-  left: 0;
-  right: 0;
-  background-color: transparent;
-  z-index: 100;
-}
-
-/* Remove link underlines - https://www.w3schools.com/css/css_link.asp */
-.logo a {
-  text-decoration: none;
-}
-
-.logo-text {
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: #fff;
-  letter-spacing: 0.15em;
-}
-
-.nav-links ul {
-  display: flex;
-  list-style: none;
-  gap: 2.5rem;
-}
-
-.nav-links a {
-  color: #fff;
-  text-decoration: none;
-  letter-spacing: 0.02em;
-}
-
-.nav-links a:hover {
-  opacity: 0.6;
-}
-
-.hero-container {
+/* Hero Section */
+.hero {
   position: relative;
-  height: 100vh; /* view ports https://css-tricks.com/fun-viewport-units/ */
+  height: 100vh;
   overflow: hidden;
 }
 
 .hero-image {
   width: 100%;
   height: 100%;
-  background-image: url('/images/header.png'); /* background image https://www.w3schools.com/css/css_background.asp */
+  background-image: url('../images/header.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 }
 
-.overlay {
+.hero-overlay {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.5); 
-  /* flexbox centering - https://css-tricks.com/centering-css-complete-guide/ */
+  background-color: rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -80,335 +28,594 @@ body {
 
 .hero-content {
   text-align: center;
+  padding: 0 var(--space-sm);
 }
 
-.hero-title-large {
-  font-size: 6rem;
+.hero-title {
+  font-size: 3rem;
   font-weight: 800;
   letter-spacing: 0.2em;
-  margin: 0;
-  margin-bottom: 1rem;
-  color: #fff;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
 }
 
-.hero-title-small {
-  font-size: 1.5rem;
+.hero-subtitle {
+  font-size: 1rem;
   font-weight: 300;
   letter-spacing: 0.1em;
-  color: #aaa;
-}
-.location-section {
-  background-color: #000;
-  padding: 4rem 3rem;
+  color: var(--color-text-muted);
 }
 
-.location-content {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  gap: 3rem;
-}
-
-.map-container {
-  flex: 1.5;
-}
-
-.map-image {
-  width: 100%;
-  height: 350px;
-  background: #2a2a2a;
-  border-radius: 8px;
-  margin-bottom: 1.5rem;
+/* Pass Container Section */
+.pass-container {
   position: relative;
-}
-
-/* https://www.w3schools.com/css/css_pseudo_elements.asp */
-.map-image::before {
-  /* https://developer.mozilla.org/en-US/docs/Web/CSS/content https://css-tricks.com/css-content/*/
-  content: '';
-  background-image: url('images/location.png');
+  min-height: 31.25rem;
+  /* https://www.w3schools.com/cssref/pr_background-image.php */
+  background-image: url('../images/Passes_Image.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  position: absolute;
-  top: 0;
-  left: 0;
+  display: flex;
+  align-items: center;
+  padding: var(--space-md) var(--space-sm);
+}
+
+.pass-content {
   width: 100%;
-  height: 100%;
+  padding: 5rem;
+  margin: 0 auto;
 }
 
-.location-info {
-  margin-top: 1rem;
+.pass-content-text {
+  /* max-width: 25rem; */
+  color: var(--color-text);
 }
 
-.location-info h2 {
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
-
-.location-info p {
-  font-size: 0.95rem;
-  color: #aaa;
-  margin-bottom: 1rem;
-}
-
-.btn-open {
-  background-color: #333;
-  color: #fff;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.btn-open:hover {
-  background-color: #444;
-}
-
-.hours-card {
-  flex: 1;
-  background-color: #1a1a1a;
-  padding: 2rem;
-  border-radius: 8px;
-}
-
-.hours-card h2 {
-  font-size: 1.5rem;
-  font-weight: 600;
+.pass-title {
+  font-size: 1.75rem;
+  font-weight: 700;
   margin-bottom: 1.5rem;
+  color: var(--color-text);
+  letter-spacing: 0.15rem;
+    width:45%;
+
 }
 
-.hours-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+.pass-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  width:45%;
 }
 
-.hours-row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.9rem;
-  color: #ccc;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-/* https://www.w3schools.com/cssref/sel_last-child.php */
-.hours-row:last-child {
-  border-bottom: none;
-}
 
 /* Community Section */
 .community-section {
-  background-color: #f5f5f5;
+  background-color: var(--color-surface-light);
   padding: 0;
 }
 
 .community-content {
   display: flex;
-  min-height: 500px;
+  flex-direction: column;
+  min-height: 31.25rem;
 }
 
 .community-image {
   flex: 1;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  background-image: url('images/climbing.jpg');
+  min-height: 18.75rem;
+  background-color: white;
+  background-image: url('../images/climbing.png');
   background-size: cover;
   background-position: center;
 }
 
 .community-text {
   flex: 1;
-  padding: 4rem 3rem;
+  padding: var(--space-md) var(--space-sm);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background-color: #fff;
+  background-color: var(--color-text);
 }
 
 .community-text h2 {
-  font-size: 2rem;
+  font-size: 1.75rem;
   font-weight: 700;
   margin-bottom: 1.5rem;
-  background-color: #333;
-  color: #fff;
-  padding: 0.75rem 1.5rem;
-  display: inline-block;
-  align-self: flex-start; /* https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
+  color: var(--color-background);
 }
 
 .community-text p {
   font-size: 0.95rem;
   line-height: 1.8;
-  color: #333;
-  margin-bottom: 2rem;
+  color: var(--color-surface-darker);
+  margin-bottom: var(--space-md);
 }
 
-.btn-events {
-  background-color: #333;
-  color: #fff;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.9rem;
-  align-self: flex-start;
-}
-
-.btn-events:hover {
-  background-color: #444;
-}
-
-/* Newsletter Section */
-.newsletter-section {
-  background-color: #fff;
-  color: #000;
-  padding: 4rem 3rem;
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-.newsletter-section h2 {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-  letter-spacing: 0.05em;
-}
-
-.newsletter-section p {
-  font-size: 0.95rem;
-  line-height: 1.8;
-  color: #666;
-  margin-bottom: 2rem;
-}
-
-.newsletter-form {
-  display: flex;
-  gap: 1rem;
-  max-width: 500px;
-  margin: 0 auto;
-}
-
-.newsletter-input {
-  flex: 1;
-  padding: 0.75rem 1rem;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  font-size: 0.9rem;
-}
-
-.btn-subscribe {
-  background-color: #000;
-  color: #fff;
-  border: none;
-  padding: 0.75rem 2rem;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.btn-subscribe:hover {
-  background-color: #333;
-}
 
 /* Features Section */
 .features-section {
   background-color: #0a0a0a;
-  padding: 4rem 3rem;
+  padding: var(--space-md) var(--space-sm);
+  margin: 0 auto;
+}
+
+.features-section > h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  letter-spacing: 0.05em;
+}
+
+.features-grid {
   display: flex;
-  gap: 2rem;
-  max-width: 1400px;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: var(--container-max-width);
   margin: 0 auto;
 }
 
 .feature-card {
   flex: 1;
-  background-color: #1a1a1a;
-  padding: 2.5rem;
-  border-radius: 8px;
+  background-color: var(--color-surface-dark);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
   text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
 }
+
+/* .feature-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-0.25rem);
+} */
 
 .feature-icon {
   font-size: 2.5rem;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
   display: block;
+  color: var(--color-primary);
 }
 
 .feature-card h3 {
-  font-size: 1.3rem;
+  font-size: 1.25rem;
   font-weight: 600;
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
 }
 
 .feature-card p {
   font-size: 0.9rem;
   line-height: 1.7;
-  color: #aaa;
+  color: var(--color-text-muted);
 }
 
-/* Footer */
-.footer {
-  background-color: #000;
-  padding: 3rem 3rem 2rem;
-  border-top: 1px solid #222;
+/* https://fonts.google.com/icons */
+.material-symbols-outlined {
+  font-size: 3rem !important;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
 }
 
-.footer-content {
-  max-width: 1200px;
+/* Location Section */
+.location-section {
+  background-color: var(--color-background);
+  padding: var(--space-md) var(--space-sm);
+}
+
+.location-content {
+  max-width: var(--container-max-width);
   margin: 0 auto;
   display: flex;
-  gap: 4rem;
+  flex-direction: column;
+  gap: var(--space-md);
 }
 
-.footer-column {
-  flex: 1;
+.map-container {
+  flex: 1.5;
+  justify-content: center;
+}
+#map-image {
+  display: block;
+  width: 95%;
+  height: auto;
 }
 
-.footer-column h4 {
-  font-size: 1.1rem;
+.location-info {
+  margin-top: var(--space-sm);
+}
+
+.location-info h3 {
+  font-size: 1.25rem;
   font-weight: 600;
-  margin-bottom: 1rem;
-}
-
-.footer-column ul {
-  list-style: none;
-}
-
-.footer-column ul li {
   margin-bottom: 0.5rem;
 }
 
-.footer-column a {
-  color: #aaa;
+.location-info p,
+.location-info address {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+  font-style: normal;
+}
+
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+.btn-open {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: black;
   text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+}
+
+.btn-open span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-open:hover span {
+  color: #0a0a0a;
+}
+
+.btn-open::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #ffffff;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-open:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-open:focus {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
+}
+
+.btn-open:active {
+  transform: scale(0.95);
+}
+
+.hours-card {
+  flex: 1;
+  background-color: var(--color-surface-dark);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+}
+
+.hours-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--color-border-subtle);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.1);
+}
+
+.hours-row:last-child {
+  border-bottom: none;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  background-color: var(--color-text);
+  color: var(--color-background);
+  padding: var(--space-md) var(--space-sm);
+  text-align: center;
+  margin: 0 auto;
+}
+
+.newsletter-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.05em;
+  text-transform: capitalize;
+}
+
+.newsletter-section p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 31.25rem;
+  margin: 0 auto;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0.75rem var(--space-sm);
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.25rem;
   font-size: 0.9rem;
 }
 
-.footer-column a:hover {
-  color: #fff;
+.newsletter-input:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.125rem;
+  border-color: var(--color-accent);
 }
 
-.social-icons {
-  display: flex;
-  gap: 1rem;
-}
-
-.social-icons a {
-  width: 35px;
-  height: 35px;
-  background-color: #222;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+.btn-subscribe {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: ghostwhite;
   text-decoration: none;
-  color: #fff;
+  text-align: center;
+  align-self: flex-start;
 }
 
-.social-icons a:hover {
-  background-color: #333;
+.btn-subscribe span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-subscribe:hover span {
+  color: #0a0a0a;
+}
+
+.btn-subscribe::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #000;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-subscribe:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-subscribe:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0.25rem;
+}
+
+.btn-subscribe:active {
+  transform: scale(0.95);
+}
+
+/* Mobile */
+@media (max-width: 47.99rem) {
+  .pass-container {
+    min-height: 25rem;
+    padding: var(--space-md) var(--space-sm);
+  }
+
+  .pass-content-text {
+    max-width: 100%;
+  }
+}
+
+/* Tablet */
+@media (min-width: 48rem) {
+  .hero-title {
+    font-size: 4.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .location-section {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .location-content {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .map-container {
+    flex: 1;
+  }
+
+  .map-image {
+    height: 18.75rem;
+  }
+
+  .btn-open {
+    width: auto;
+  }
+
+  .hours-card {
+    padding: var(--space-md);
+  }
+
+  .community-content {
+    flex-direction: row;
+  }
+
+  .community-image {
+    min-height: 31.25rem;
+  }
+
+  .community-text {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .community-text h2 {
+    font-size: 2rem;
+  }
+
+  .pass-container {
+    min-height: 31.25rem;
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .pass-title {
+    font-size: 2rem;
+  }
+
+  .btn-events {
+    width: auto;
+  }
+
+  .newsletter-section {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .newsletter-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .btn-subscribe {
+    width: auto;
+    min-width: 10rem;
+  }
+
+  .features-section {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .features-grid {
+    flex-direction: row;
+    gap: var(--space-md);
+  }
+
+  .feature-card {
+    padding: var(--space-md);
+  }
+}
+
+/* Desktop */
+@media (min-width: 64rem) {
+  .hero-title {
+    font-size: 6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .location-section {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .location-content {
+    gap: var(--space-lg);
+  }
+
+  .map-container {
+    flex: 1.5;
+  }
+
+  .map-image {
+    height: 21.875rem;
+  }
+
+  .community-text {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .community-text h2 {
+    font-size: 2.25rem;
+  }
+
+  .pass-container {
+    min-height: 37.5rem;
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .pass-title {
+    font-size: 2.25rem;
+  }
+
+  .newsletter-section {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .newsletter-section h2 {
+    font-size: 2rem;
+  }
+
+  .features-section {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .features-section > h2 {
+    font-size: 2rem;
+  }
+
+  .feature-card {
+    padding: 2.5rem;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 80rem) {
+  .newsletter-form {
+    max-width: 37.5rem;
+  }
 }

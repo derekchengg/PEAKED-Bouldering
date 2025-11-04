@@ -1,51 +1,165 @@
-.pass-header {
-    height: 45rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: #020202;
-    color: white;
+/* Membership Container */
+.membership-container {
+  padding: 7rem 1rem 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.pass-title-container {
-    flex: 1;
-    width:20rem;
-    margin: 5rem;
-    text-align: center;
-    justify-content: center;
+.sub-heading {
+  text-align: center;
+  margin: 0 auto 4rem;
+  max-width: 50rem;
+  justify-items: center;
 }
 
-.pass-title {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-    width: 100%;
-    text-align: center;
+.sub-heading h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+  color: var(--color-text);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
 }
 
-.pass-description {
-    font-size: 1.25rem;
-    line-height: 1.5;
-    color: #ccc;
+.sub-heading p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  max-width: 45rem;
+  margin-bottom: 2rem;
 }
 
-/* background image -> https://www.w3schools.com/cssref/pr_background-image.php */
-.pass-title-image{
-    background-image: url('images/Passes_Image.png');
+/* Flex Container for Cards */
+.membership-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Card */
+.pass-card {
+  position: relative;
+  width: 22rem;
+  min-width: 22rem;
+  background: var(--color-surface-dark);
+  border: 2px solid var(--color-surface-darker);
+  border-radius: var(--border-radius);
+  padding: 2.5rem 1.75rem 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Tag at top */
+.card-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: .03em;
+  padding: .5rem 1.5rem;
+  border-radius: 0 0 0.5rem 0.5rem;
+  min-width: 8rem;
+  text-align: center;
+}
+
+.recommended-badge {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  background: #4CAF50;
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.5rem 0.8rem 0.7rem;
+  letter-spacing: 0.05em;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  height: 2.5rem;
+}
+
+.card-body {
   flex: 1;
-  justify-content: right;
-  background-repeat: no-repeat;
-  height:auto; 
-  width:20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 1.5rem;
 }
 
-.join-button {
-    margin-top: 2rem;
-    padding: 0.75rem 1.5rem;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #000000;
-    background-color: #d8d8d8;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+.currency {
+  color: #aaaaaa;
+  font-size: 2rem;
+  font-weight: 750;
+  vertical-align: super;
+}
+
+.amount {
+  margin-top: 1rem;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+/* Subtext */
+.discount {
+  color: var(--color-border-subtle);
+  font-size: 0.9rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* Body text */
+.card-description {
+  color: var(--color-border);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.card-suggestion {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.buy-btn{
+  width:18rem;
+}
+
+/* Mobile & Tablet Responsive */
+@media (max-width: 55rem) {
+  .membership-container {
+    padding: 4rem 1rem 2rem;
+  }
+
+  .membership-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .pass-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .sub-heading {
+    margin: 0 auto 3rem;
+    padding: 0 1rem;
+  }
+
+  .sub-heading h1 {
+    font-size: 1.75rem;
+  }
+
+  .sub-heading p {
+    font-size: 0.95rem;
+  }
 }
