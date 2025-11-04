@@ -1,15 +1,21 @@
-/* overwrite */
-.overlay {
-  margin-right: 0;
-  margin-left: 0;
-  background-color: none;
-}
-
 /* Membership Container */
 .membership-container {
   padding: 3rem 1rem;
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.sub-heading {
+  display: block;
+  width: 38rem;
+  font-size: 2rem;
+  font-weight: 700;
+  background-color: #3b3b3b8c;
+  text-align: center;
+  margin: 4rem 0 2rem 3rem;
+  letter-spacing: 0.15rem;
+  color: #ffffff;
+  padding: 1rem;
 }
 
 /* Flex Container for Cards */
@@ -141,29 +147,9 @@
     width: 100%;
   }
 
-  .pass-content {
-    display: flex;
-  }
-
-  .overlay {
-    background-color: #0000008c;
-    height: 52rem;
-  }
-
-  .pass-image {
-    background-image: url('../IAT339-CompanyProject/images/Passes_Image_Mobile.png');
-    width: 100%;
-    margin-top: 5.1rem;
-    height: 52rem;
-  }
-
   .sub-heading {
     width: 95%;
     font-size: 1.8rem;
     margin: 3rem auto 2rem auto;
-  }
-
-  .pass-description {
-    width: 22rem;
   }
 }
