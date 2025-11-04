@@ -1,6 +1,7 @@
 # IAT339-CompanyProject
 
-# PEAKED - Bouldering Gym Website
+## Link
+[PEAKED - Bouldering Gym Website Link](https://pages.github.sfu.ca/mgc11/IAT339-CompanyProject/main.html#)
 
 ## Citations
 
