@@ -43,17 +43,34 @@
                     <h1>Contact Us</h1>
                     <h2>Name</h2>
                     <form class="contact-form">
-                        <label for="first-name" >First Name</label>
-                        <input type="text" id="first-name" placeholder="Enter your first name" class="input-box" required>
 
-                        <label for="last-name" >Last Name</label>
-                        <input type="text" id="last-name" placeholder="Enter your last name" class="input-box" required>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="first-name">First Name *</label>
+                                <input id="first-name" type="text" placeholder="Enter First Name" required />
+                            </div>
+                            <div class="input-group">
+                                <label for="last-name">Last Name *</label>
+                                <input id="last-name" type="text" placeholder="Enter Last Name" required />
+                            </div>
+                        </div>
 
-                        <label for="email" >Email</label>
-                        <input type="text" id="email" placeholder="Enter your email" class="input-box" required>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="email" >Email *</label>
+                                <input type="text" id="email" placeholder="Enter your Email" class="input-box" required>
+                            </div>
+                        </div>
 
-                        <label for="message" >Message</label>
-                        <input type="text" id="message" placeholder="Enter a message" class="input-box" required>
+                         <div class="input-row">
+                            <div class="input-group">
+                                    <label for="message" >Message *</label>
+                                     <input type="text" id="message" placeholder="Enter a Message" class="input-box" required>
+                            </div>
+                        </div>
+                        
+
+                 
 
                         <button type="submit" class="send-btn">Send</button>
                     </form>
