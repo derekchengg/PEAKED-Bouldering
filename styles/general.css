@@ -228,7 +228,6 @@ body {
 /* https://www.w3schools.com/cssref/func_cubic-bezier.php */
 /* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d */
 
-/* MERGED: All button styles with yellow background - used across main.css, payment.css, product.css */
 .btn-style-white,
 .btn-style-black,
 .join-button,
@@ -266,38 +265,25 @@ body {
 /*button style black */
 .btn-style-black,
 .btn-events,
-.btn-subscribe,
-.buy-btn {
+.btn-subscribe {
   color: ghostwhite;
 }
 
 /* Button span styling */
 .btn-style-white span,
-.btn-style-black span,
-.join-button span,
-.btn-events span,
-.btn-open span,
-.btn-subscribe span,
-.buy-btn span {
+.btn-style-black span {
   position: relative;
   z-index: 10;
   transition: color 0.4s;
 }
 
 .btn-style-white:hover span,
-.btn-style-black:hover span,
-.join-button:hover span,
-.btn-events:hover span,
-.btn-open:hover span,
-.btn-subscribe:hover span,
-.buy-btn:hover span {
+.btn-style-black:hover span{
   color: #0a0a0a;
 }
 
 /* White overlay for buttons on dark backgrounds */
-.btn-style-white::before,
-.join-button::before,
-.btn-open::before {
+.btn-style-white::before {
   content: "";
   position: absolute;
   top: 0;
@@ -311,10 +297,7 @@ body {
 }
 
 /* Black overlay for buttons on light backgrounds */
-.btn-style-black::before,
-.btn-events::before,
-.btn-subscribe::before,
-.buy-btn::before {
+.btn-style-black::before {
   content: "";
   position: absolute;
   top: 0;
@@ -328,31 +311,18 @@ body {
 }
 
 .btn-style-white:hover::before,
-.btn-style-black:hover::before,
-.join-button:hover::before,
-.btn-events:hover::before,
-.btn-open:hover::before,
-.btn-subscribe:hover::before,
-.buy-btn:hover::before {
+.btn-style-black:hover::before{
   transform: translate3d(100%, 0, 0);
 }
 
 .btn-style-white:focus-visible,
-.btn-style-black:focus-visible,
-.join-button:focus,
-.btn-events:focus,
-.btn-open:focus,
-.btn-subscribe:focus,
-.buy-btn:focus {
+.btn-style-black:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 0.25rem;
 }
 
 .btn-style-white:active,
-.join-button:active,
-.btn-open:active,
-.btn-subscribe:active,
-.buy-btn:active {
+.btn-style-black:active{
   transform: scale(0.95);
 }
 
@@ -385,10 +355,6 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-.pass-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
-}
 
 /* Tag at top */
 .card-badge {

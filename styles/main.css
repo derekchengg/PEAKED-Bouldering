@@ -86,64 +86,6 @@
   margin-bottom: var(--space-md);
 }
 
-/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
-.join-button {
-  outline: none;
-  cursor: pointer;
-  border: none;
-  padding: 0.9rem 2rem;
-  margin: 0;
-  font-family: inherit;
-  position: relative;
-  display: inline-block;
-  letter-spacing: 0.05rem;
-  font-weight: 700;
-  font-size: 0.9rem;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--color-primary);
-  color: black;
-  text-decoration: none;
-  text-align: center;
-  align-self: flex-start;
-}
-
-.join-button span {
-  position: relative;
-  z-index: 10;
-  transition: color 0.4s;
-}
-
-.join-button:hover span {
-  color: #0a0a0a; 
-}
-
-.join-button::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 120%;
-  height: 100%;
-  z-index: 0;
-  background: #ffffff; /* White overlay */
-  left: -10%;
-  transform: skew(30deg);
-  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
-}
-
-.join-button:hover::before {
-  transform: translate3d(100%, 0, 0); /* Slide white overlay away */
-}
-
-.join-button:focus {
-  outline: 2px solid var(--color-primary-light);
-  outline-offset: 0.25rem;
-}
-
-.join-button:active {
-  transform: scale(0.95);
-}
 
 /* Community Section */
 .community-section {
@@ -189,60 +131,6 @@
   margin-bottom: var(--space-md);
 }
 
-/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
-.btn-events {
-  outline: none;
-  cursor: pointer;
-  border: none;
-  padding: 0.9rem 2rem;
-  margin: 0;
-  font-family: inherit;
-  position: relative;
-  display: inline-block;
-  letter-spacing: 0.05rem;
-  font-weight: 700;
-  font-size: 0.9rem;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--color-primary);
-  color: ghostwhite;
-  text-decoration: none;
-  text-align: center;
-  align-self: flex-start;
-}
-
-.btn-events span {
-  position: relative;
-  z-index: 10;
-  transition: color 0.4s;
-}
-
-.btn-events:hover span {
-  color: #0a0a0a;
-}
-
-.btn-events::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 120%;
-  height: 100%;
-  z-index: 0;
-  background: #000;
-  left: -10%;
-  transform: skew(30deg);
-  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
-}
-
-.btn-events:hover::before {
-  transform: translate3d(100%, 0, 0);
-}
-
-.btn-events:focus {
-  outline: 2px solid var(--color-primary-light);
-  outline-offset: 0.25rem;
-}
 
 /* Features Section */
 .features-section {
