@@ -3,7 +3,7 @@
   --color-background: #000;
   --color-text: #fff;
   
-  /* New Colors instead of Black and White (Monochrome) */
+  /* New Colors */
   --color-primary: #FFC50F; 
   --color-accent: #FFC50F;
   
@@ -19,7 +19,7 @@
   --color-text-muted: #aaa;
   --color-text-secondary: #666;
   
-  /* FIXED: Spacing using rem/em instead of fixed values */
+  /* Spacing */
   --space-xs: 0.5rem;
   --space-sm: 1rem;
   --space-md: 2rem;
@@ -229,12 +229,7 @@ body {
 /* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d */
 
 .btn-style-white,
-.btn-style-black,
-.join-button,
-.btn-events,
-.btn-open,
-.btn-subscribe,
-.buy-btn {
+.btn-style-black {
   outline: none;
   cursor: pointer;
   border: none;
