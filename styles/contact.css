@@ -17,3 +17,7 @@
     font-size: var(--space-lg);
     color: var(--color-background);
 }
+
+.contact-text h2 {
+     color: var(--color-background);
+}
