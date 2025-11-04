@@ -1,21 +1,31 @@
 /* Membership Container */
 .membership-container {
-  padding: 3rem 1rem;
+  padding: 7rem 1rem 3rem;
   max-width: 1200px;
   margin: 0 auto;
 }
 
 .sub-heading {
-  display: block;
-  width: 38rem;
-  font-size: 2rem;
-  font-weight: 700;
-  background-color: #3b3b3b8c;
   text-align: center;
-  margin: 4rem 0 2rem 3rem;
-  letter-spacing: 0.15rem;
-  color: #ffffff;
-  padding: 1rem;
+  margin: 0 auto 4rem;
+  max-width: 50rem;
+}
+
+.sub-heading h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.sub-heading p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  max-width: 45rem;
+  margin: 0 auto;
 }
 
 /* Flex Container for Cards */
@@ -113,21 +123,58 @@
 
 /* Button */
 .buy-btn {
-  display: inline-block;
-  background: #000;
-  color: #fff;
-  font-weight: 700;
+  outline: none;
+  cursor: pointer;
   border: none;
-  border-radius: 0.5rem;
-  padding: 0.9rem 1.5rem;
-  transition: all 0.2s ease;
-  text-decoration: none;
+  padding: 0.9rem 2rem;
   margin-top: auto;
+  font-family: inherit;
+  position: relative;
+  display: block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: ghostwhite;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  transition: all 0.3s ease;
 }
 
-.buy-btn:hover {
-  background: #333;
-  transform: translateY(-2px);
+.buy-btn span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.buy-btn:hover span {
+  color: #0a0a0a; 
+}
+
+.buy-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #000;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.buy-btn:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.buy-btn:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0.25rem;
 }
 
 .buy-btn:active {
@@ -136,6 +183,10 @@
 
 /* Mobile & Tablet Responsive */
 @media (max-width: 55rem) {
+  .membership-container {
+    padding: 4rem 1rem 2rem;
+  }
+
   .membership-flex {
     flex-direction: column;
     align-items: center;
@@ -148,8 +199,15 @@
   }
 
   .sub-heading {
-    width: 95%;
-    font-size: 1.8rem;
-    margin: 3rem auto 2rem auto;
+    margin: 0 auto 3rem;
+    padding: 0 1rem;
+  }
+
+  .sub-heading h1 {
+    font-size: 1.75rem;
+  }
+
+  .sub-heading p {
+    font-size: 0.95rem;
   }
 }
