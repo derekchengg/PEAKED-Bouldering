@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>PEAKED - Bouldering Gym</title>
+
         <link rel="stylesheet" href="../IAT339-CompanyProject/styles/main.css">
         <link rel="stylesheet"
             href="../IAT339-CompanyProject/styles/general.css">
@@ -16,7 +17,8 @@
             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <link rel="stylesheet"
             href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=groups">
-        <!-- <link rel="stylesheet" href="../styles/main.css">
+        
+            <!-- <link rel="stylesheet" href="../styles/main.css">
         <link rel="stylesheet" href="../styles/general.css">
         <link rel="stylesheet" href="../styles/product.css">
         <script src="../scripts/dropDown.js"></script>
@@ -31,8 +33,10 @@
                 </div>
                 <div class="hamburger-container">
                     <!-- Hamburger icon -->
-                    <button class="hamburger" id="menu"><span
-                            class="hamburger-icon">&#9776;</span></button>
+                    <button class="hamburger" id="menu"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span class="hamburger-icon">&#9776;</span></button>
                 </div>
             </div>
             <div class="nav-links">
@@ -47,11 +51,13 @@
 
         <!-- Membership section -->
         <section class="membership-container" id="memberships">
-            <div class="passes-intro">
-                <h2>Passes</h2>
-                <p>Choose the perfect membership for your climbing journey. From single-day visits to unlimited annual access, we have options for every climber.</p>
+            <div class="sub-heading">
+                <h1>Passes</h1>
+                <p>Choose the perfect membership for your climbing journey. From
+                    single-day visits to unlimited annual access, we have
+                    options for every climber.</p>
             </div>
-            
+
             <div class="membership-flex">
                 <!-- 1 day Membership -->
                 <div class="pass-card">
@@ -72,7 +78,7 @@
                         </div>
 
                     </div>
-                    <a href="./paymentPage.html" class="buy-btn">Buy now</a>
+                    <a href="./paymentPage.html" class="buy-btn"><span>Buy now</span></a>
                 </div>
 
                 <!-- 1 Month Membership -->
@@ -91,7 +97,7 @@
                             flexibility. </p>
 
                     </div>
-                    <a href="./paymentPage.html" class="buy-btn">Buy now</a>
+                    <a href="./paymentPage.html" class="buy-btn"><span>Buy now</span></a>
                 </div>
 
                 <!-- 1 Year Membership -->
@@ -114,12 +120,12 @@
                                 climbers.</p>
                         </div>
                     </div>
-                    <a href="./paymentPage.html" class="buy-btn">Buy now</a>
+                    <a href="./paymentPage.html" class="buy-btn"><span>Buy now</span></a>
 
                 </div>
             </div>
         </section>
-        
+
         <footer class="footer">
             <div class="footer-content">
                 <div class="footer-column">
