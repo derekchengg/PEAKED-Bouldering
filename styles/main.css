@@ -77,6 +77,8 @@
   margin-bottom: 1.5rem;
   color: var(--color-text);
   letter-spacing: 0.15rem;
+    width:45%;
+
 }
 
 .pass-description {
@@ -84,6 +86,7 @@
   line-height: 1.8;
   color: var(--color-text-muted);
   margin-bottom: var(--space-md);
+  width:45%;
 }
 
 
@@ -216,29 +219,12 @@
 
 .map-container {
   flex: 1.5;
+  justify-content: center;
 }
-
-.map-image {
-  width: 100%;
-  height: 15rem;
-  background: var(--color-map-bg);
-  border-radius: var(--border-radius);
-  margin-bottom: var(--space-md);
-  position: relative;
-}
-
-.map-image::before {
-  content: '';
-  background-image: url('../../IAT339-CompanyProject/images/location.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: var(--border-radius);
+#map-image {
+  display: block;
+  width: 95%;
+  height: auto;
 }
 
 .location-info {
