@@ -3,7 +3,7 @@
   --color-background: #000;
   --color-text: #fff;
   
-  /* New Colors instead of Black and White (Monochrome) */
+  /* New Colors */
   --color-primary: #FFC50F; 
   --color-accent: #FFC50F;
   
@@ -19,7 +19,7 @@
   --color-text-muted: #aaa;
   --color-text-secondary: #666;
   
-  /* FIXED: Spacing using rem/em instead of fixed values */
+  /* Spacing */
   --space-xs: 0.5rem;
   --space-sm: 1rem;
   --space-md: 2rem;
@@ -228,7 +228,6 @@ body {
 /* https://www.w3schools.com/cssref/func_cubic-bezier.php */
 /* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d */
 
-/* MERGED: All button styles with yellow background - used across main.css, payment.css, product.css */
 .btn-style-white,
 .btn-style-black,
 .join-button,
