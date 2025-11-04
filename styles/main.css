@@ -1,3 +1,5 @@
+
+
 /* Hero Section */
 .hero {
   position: relative;
@@ -60,6 +62,9 @@
   padding: var(--space-md) var(--space-sm);
 }
 
+.pass-image-mobile {
+  display: none;
+}
 .pass-content {
   width: 100%;
   padding: 5rem;
@@ -352,6 +357,8 @@
   margin-bottom: var(--space-sm);
   letter-spacing: 0.05em;
   text-transform: capitalize;
+  padding-top: 3rem;
+
 }
 
 .newsletter-section p {
@@ -359,6 +366,8 @@
   line-height: 1.8;
   color: var(--color-text-secondary);
   margin-bottom: var(--space-md);
+  width: 80%;
+  margin:var(--space-md) auto;
 }
 
 .newsletter-form {
@@ -367,6 +376,8 @@
   gap: var(--space-sm);
   max-width: 31.25rem;
   margin: 0 auto;
+  padding-bottom: 4rem;
+  padding-top:2rem;
 }
 
 .newsletter-input {
@@ -448,11 +459,46 @@
     min-height: 25rem;
     padding: var(--space-md) var(--space-sm);
   }
-
+  .pass-content{
+    padding: var(--space-md);
+  }
   .pass-content-text {
     max-width: 100%;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
   }
-}
+  .pass-description {
+    width:100%;
+  }
+  .pass-image-mobile {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: var(--space-md);
+  }
+  .pass-container {
+    background-image: none;
+  }
+  .community-text {
+    padding: var(--space-md);
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+  }
+  .community-content a{
+    display: block;
+    margin: auto;
+  }
+  .location-info{
+    text-align: center;
+    justify-content: center;
+  }
+  .newsletter-form button{
+    margin:auto;
+  }
+
+
 
 /* Tablet */
 @media (min-width: 48rem) {
