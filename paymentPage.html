@@ -139,13 +139,13 @@
                                     <label for="first-name">First Name *</label>
                                     <input id="first-name" type="text"
                                         placeholder="Enter First Name"
-                                        required />
+                                        required>
                                 </div>
                                 <div class="input-group">
                                     <label for="last-name">Last Name *</label>
                                     <input id="last-name" type="text"
                                         placeholder="Enter Last Name"
-                                        required />
+                                        required>
                                 </div>
                             </div>
 
@@ -153,12 +153,12 @@
                                 <div class="input-group">
                                     <label for="email">Email</label>
                                     <input id="email" type="email"
-                                        placeholder="example@email.com" />
+                                        placeholder="example@email.com">
                                 </div>
                                 <div class="input-group">
                                     <label for="phone">Phone Number</label>
                                     <input id="phone" type="tel"
-                                        placeholder="(555) 123-4567" />
+                                        placeholder="(555) 123-4567">
                                 </div>
                             </div>
                         </div>
@@ -170,19 +170,19 @@
                             <div class="input-group full-width">
                                 <label for="address">Street Address</label>
                                 <input id="address" type="text"
-                                    placeholder="123 Main St" />
+                                    placeholder="123 Main St">
                             </div>
 
                             <div class="input-row">
                                 <div class="input-group">
                                     <label for="city">City</label>
                                     <input id="city" type="text"
-                                        placeholder="Enter City" />
+                                        placeholder="Enter City">
                                 </div>
                                 <div class="input-group">
                                     <label for="state">Province/State</label>
                                     <input id="state" type="text"
-                                        placeholder="BC" />
+                                        placeholder="BC">
                                 </div>
                             </div>
 
@@ -190,12 +190,12 @@
                                 <div class="input-group">
                                     <label for="postal">Postal Code</label>
                                     <input id="postal" type="text"
-                                        placeholder="A1A 1A1" />
+                                        placeholder="A1A 1A1">
                                 </div>
                                 <div class="input-group">
                                     <label for="country">Country</label>
                                     <input id="country" type="text"
-                                        placeholder="Canada" />
+                                        placeholder="Canada">
                                 </div>
                             </div>
                         </div>
@@ -208,25 +208,25 @@
                                 <label for="cardholder-name">Cardholder
                                     Name</label>
                                 <input id="cardholder-name" type="text"
-                                    placeholder="John Doe" />
+                                    placeholder="John Doe">
                             </div>
 
                             <div class="input-group full-width">
                                 <label for="card-number">Card Number</label>
                                 <input id="card-number" type="text"
-                                    placeholder="1234 5678 9012 3456" />
+                                    placeholder="1234 5678 9012 3456">
                             </div>
 
                             <div class="input-row">
                                 <div class="input-group">
                                     <label for="expiry">Expiry Date</label>
                                     <input id="expiry" type="text"
-                                        placeholder="MM/YY" />
+                                        placeholder="MM/YY">
                                 </div>
                                 <div class="input-group">
                                     <label for="cvv">CVV</label>
                                     <input id="cvv" type="text"
-                                        placeholder="123" />
+                                        placeholder="123">
                                 </div>
                             </div>
                         </div>
@@ -289,238 +289,6 @@
                         id="final-submit">
                         <span>Complete Purchase</span>
                     </button>
-                </div>
-
-                <div class="success-message" id="success-message"
-                    style="display:none;">
-                    <h2>Welcome to the PEAKED family, <span
-                            id="welcome-name"></span>!</h2>
-                    <p>Thank you for joining us. Get ready to reach new
-                        heights!</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Step 1: Membership Selection -->
-        <div class="checkout-step active" id="step-1">
-            <div class="step-container">
-                <h2 class="step-title">Select a membership</h2>
-
-                <div class="membership-flex">
-                    <div class="pass-card" data-pass="day" data-price="24">
-                        <div class="card-badge">Day Pass</div>
-                        <div class="card-body">
-                            <p class="amount"><span
-                                    class="currency">$</span>24</p>
-                            <div class="discount">regular price</div>
-                            <div class="card-description">
-                                Drop in anytime for a full day of climbing.
-                            </div>
-                            <div class="card-suggestion">
-                                Perfect for visitors or those just testing the
-                                walls before committing.
-                            </div>
-                            <!-- <button class="select-btn">Select</button> -->
-                        </div>
-                    </div>
-
-                    <div class="pass-card" data-pass="monthly" data-price="150">
-                        <div class="card-badge">Monthly Pass</div>
-                        <div class="card-body">
-                            <p class="amount"><span
-                                    class="currency">$</span>150</p>
-                            <p class="discount">save 58%</p>
-                            <p class="card-description">Climb up to 15 times a
-                                month.</p>
-                            <p class="card-suggestion">Great for regulars who
-                                want flexibility.</p>
-                            <!-- <button class="select-btn">Select</button> -->
-                        </div>
-                    </div>
-
-                    <div class="pass-card recommended" data-pass="annual"
-                        data-price="1200">
-                        <div class="card-badge">Annual Pass</div>
-                        <div class="recommended-badge">BEST VALUE</div>
-                        <div class="card-body">
-                            <p class="amount"><span
-                                    class="currency">$</span>1200</p>
-                            <p class="discount">save over 75%</p>
-                            <p class="card-description">Unlimited climbing all
-                                year long. Includes a free day pass every
-                                month.</p>
-                            <p class="card-suggestion">The best value for
-                                dedicated climbers.</p>
-                            <!-- <button class="select-btn">Select</button> -->
-                        </div>
-                    </div>
-                    <div class="button-row">
-                        <button type="button" class="next-btn btn-style-white">Next
-                            Step</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Step 2: Your Details -->
-        <div class="checkout-step" id="step-2">
-            <div class="step-container wide">
-                <h2 class="step-title">Your Details</h2>
-
-                <form id="checkout-form">
-                    <div class="form-sections">
-                        <!-- Personal Information -->
-                        <div class="form-section">
-                            <h3>Personal Information</h3>
-
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="first-name">First Name *</label>
-                                    <input id="first-name" type="text"
-                                        placeholder="Enter First Name"
-                                        required />
-                                </div>
-                                <div class="input-group">
-                                    <label for="last-name">Last Name *</label>
-                                    <input id="last-name" type="text"
-                                        placeholder="Enter Last Name"
-                                        required />
-                                </div>
-                            </div>
-
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="email">Email</label>
-                                    <input id="email" type="email"
-                                        placeholder="example@email.com" />
-                                </div>
-                                <div class="input-group">
-                                    <label for="phone">Phone Number</label>
-                                    <input id="phone" type="tel"
-                                        placeholder="(555) 123-4567" />
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Address Information -->
-                        <div class="form-section">
-                            <h3>Address</h3>
-
-                            <div class="input-group full-width">
-                                <label for="address">Street Address</label>
-                                <input id="address" type="text"
-                                    placeholder="123 Main St" />
-                            </div>
-
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="city">City</label>
-                                    <input id="city" type="text"
-                                        placeholder="Enter City" />
-                                </div>
-                                <div class="input-group">
-                                    <label for="state">Province/State</label>
-                                    <input id="state" type="text"
-                                        placeholder="BC" />
-                                </div>
-                            </div>
-
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="postal">Postal Code</label>
-                                    <input id="postal" type="text"
-                                        placeholder="A1A 1A1" />
-                                </div>
-                                <div class="input-group">
-                                    <label for="country">Country</label>
-                                    <input id="country" type="text"
-                                        placeholder="Canada" />
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Payment Information -->
-                        <div class="form-section">
-                            <h3>Payment Information</h3>
-
-                            <div class="input-group full-width">
-                                <label for="cardholder-name">Cardholder
-                                    Name</label>
-                                <input id="cardholder-name" type="text"
-                                    placeholder="John Doe" />
-                            </div>
-
-                            <div class="input-group full-width">
-                                <label for="card-number">Card Number</label>
-                                <input id="card-number" type="text"
-                                    placeholder="1234 5678 9012 3456" />
-                            </div>
-
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="expiry">Expiry Date</label>
-                                    <input id="expiry" type="text"
-                                        placeholder="MM/YY" />
-                                </div>
-                                <div class="input-group">
-                                    <label for="cvv">CVV</label>
-                                    <input id="cvv" type="text"
-                                        placeholder="123" />
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="button-row">
-                        <button type="button" class="back-btn">Back</button>
-                        <button type="button" class="next-btn btn-style-white">Continue to
-                            Confirmation</button>
-                    </div>
-                </form>
-            </div>
-        </div>
-
-        <!-- Step 3: Confirm & Pay -->
-        <div class="checkout-step" id="step-3">
-            <div class="step-container">
-                <h2 class="step-title">Confirm & Pay</h2>
-
-                <div class="confirmation-layout">
-                    <div class="order-summary">
-                        <h3>Order Summary</h3>
-
-                        <div class="summary-item">
-                            <span>Membership:</span>
-                            <span class="summary-value"
-                                id="confirm-membership">—</span>
-                        </div>
-
-                        <div class="summary-divider"></div>
-
-                        <div class="summary-item">
-                            <span>Subtotal:</span>
-                            <span class="summary-value"
-                                id="confirm-subtotal">—</span>
-                        </div>
-
-                        <div class="summary-item">
-                            <span>Tax (12%):</span>
-                            <span class="summary-value"
-                                id="confirm-tax">—</span>
-                        </div>
-
-                        <div class="summary-item total">
-                            <span>Total:</span>
-                            <span class="summary-value"
-                                id="confirm-total">—</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="button-row">
-                    <button type="button" class="back-btn">Back</button>
-                    <button type="button" class="submit-btn btn-style-white"
-                        id="final-submit">Complete Purchase</button>
                 </div>
 
                 <div class="success-message" id="success-message"
