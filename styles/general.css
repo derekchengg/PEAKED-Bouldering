@@ -228,8 +228,15 @@ body {
 /* https://www.w3schools.com/cssref/func_cubic-bezier.php */
 /* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d */
 
-/* button styles white */
-.btn-style-white {
+/* MERGED: All button styles with yellow background - used across main.css, payment.css, product.css */
+.btn-style-white,
+.btn-style-black,
+.join-button,
+.btn-events,
+.btn-open,
+.btn-subscribe,
+.buy-btn {
+  outline: none;
   cursor: pointer;
   border: none;
   padding: 0.9rem 2rem;
@@ -243,24 +250,54 @@ body {
   border-radius: 12px;
   overflow: hidden;
   background: var(--color-primary);
-  color: black;
   text-decoration: none;
   text-align: center;
   align-self: flex-start;
   transition: background-color 0.3s, color 0.3s, transform 0.2s ease;
 }
 
-.btn-style-white span {
+/* button styles white */
+.btn-style-white,
+.join-button,
+.btn-open {
+  color: black;
+}
+
+/*button style black */
+.btn-style-black,
+.btn-events,
+.btn-subscribe,
+.buy-btn {
+  color: ghostwhite;
+}
+
+/* Button span styling */
+.btn-style-white span,
+.btn-style-black span,
+.join-button span,
+.btn-events span,
+.btn-open span,
+.btn-subscribe span,
+.buy-btn span {
   position: relative;
   z-index: 10;
   transition: color 0.4s;
 }
 
-.btn-style-white:hover span {
+.btn-style-white:hover span,
+.btn-style-black:hover span,
+.join-button:hover span,
+.btn-events:hover span,
+.btn-open:hover span,
+.btn-subscribe:hover span,
+.buy-btn:hover span {
   color: #0a0a0a;
 }
 
-.btn-style-white::before {
+/* White overlay for buttons on dark backgrounds */
+.btn-style-white::before,
+.join-button::before,
+.btn-open::before {
   content: "";
   position: absolute;
   top: 0;
@@ -268,57 +305,16 @@ body {
   width: 120%;
   height: 100%;
   z-index: 0;
-  background: var( --color-surface-light);
+  background: var(--color-surface-light);
   transform: skew(30deg);
   transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
 }
 
-.btn-style-white:hover::before {
-  transform: translate3d(100%, 0, 0);
-}
-
-.btn-style-white:focus-visible {
-  outline: 2px solid var(--color-primary-light);
-  outline-offset: 0.25rem;
-}
-
-.btn-style-white:active {
-  transform: scale(0.95);
-}
-
-/*button style black */
-.btn-style-black {
-  cursor: pointer;
-  border: none;
-  padding: 0.9rem 2rem;
-  margin: 0;
-  font-family: inherit;
-  position: relative;
-  display: inline-block;
-  letter-spacing: 0.05rem;
-  font-weight: 700;
-  font-size: 0.9rem;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--color-primary);
-  color: var(--color-surface-light);
-  text-decoration: none;
-  text-align: center;
-  align-self: flex-start;
-  transition: background-color 0.3s, color 0.3s;
-}
-
-.btn-style-black span {
-  position: relative;
-  z-index: 10;
-  transition: color 0.4s;
-}
-
-.btn-style-black:hover span {
-  color: #0a0a0a;
-}
-
-.btn-style-black::before {
+/* Black overlay for buttons on light backgrounds */
+.btn-style-black::before,
+.btn-events::before,
+.btn-subscribe::before,
+.buy-btn::before {
   content: "";
   position: absolute;
   top: 0;
@@ -331,15 +327,143 @@ body {
   transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
 }
 
-.btn-style-black:hover::before {
+.btn-style-white:hover::before,
+.btn-style-black:hover::before,
+.join-button:hover::before,
+.btn-events:hover::before,
+.btn-open:hover::before,
+.btn-subscribe:hover::before,
+.buy-btn:hover::before {
   transform: translate3d(100%, 0, 0);
 }
 
-.btn-style-black:focus-visible {
-  outline: 2px solid var(--color-primary-light);
+.btn-style-white:focus-visible,
+.btn-style-black:focus-visible,
+.join-button:focus,
+.btn-events:focus,
+.btn-open:focus,
+.btn-subscribe:focus,
+.buy-btn:focus {
+  outline: 2px solid var(--color-primary);
   outline-offset: 0.25rem;
 }
 
+.btn-style-white:active,
+.join-button:active,
+.btn-open:active,
+.btn-subscribe:active,
+.buy-btn:active {
+  transform: scale(0.95);
+}
+
+/* Button specific overrides */
+.buy-btn {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* https://codepen.io/CodeOpacity/pen/rNQVwXP */
+.membership-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.pass-card {
+  position: relative;
+  width: 22rem;
+  min-width: 22rem;
+  background: var(--color-surface-dark);
+  border: 2px solid var(--color-surface-darker);
+  border-radius: var(--border-radius);
+  padding: 2.5rem 1.75rem 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.pass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Tag at top */
+.card-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: .03em;
+  padding: .5rem 1.5rem;
+  border-radius: 0 0 0.5rem 0.5rem;
+  min-width: 8rem;
+  text-align: center;
+}
+
+.recommended-badge {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  background: #4CAF50;
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.5rem 0.8rem 0.7rem;
+  letter-spacing: 0.05em;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  height: 2.5rem;
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 1.5rem;
+  gap: 0.5rem;
+}
+
+.currency {
+  color: #aaaaaa;
+  font-size: 2rem;
+  font-weight: 750;
+  vertical-align: super;
+}
+
+.amount {
+  margin-top: 1rem;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+/* Subtext */
+.discount {
+  color: #999;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* Body text */
+.card-description {
+  color: var(--color-border);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.card-suggestion {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+  line-height: 1.5;
+}
 
 form > div {
   display: flex;
@@ -485,6 +609,20 @@ input::placeholder {
     display: block;
     font-size: 1rem;
     padding: 0;
+  }
+
+  .membership-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pass-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .input-row {
+    grid-template-columns: 1fr;
   }
 }
 
