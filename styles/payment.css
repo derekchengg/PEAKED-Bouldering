@@ -81,15 +81,14 @@ body {
 
 .selected {
   border-color: #FFC50F;
-  transform: translateY(-5px);
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+.unselected:hover {
+  border-color: #ffecaf;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
-.pass-card:hover {
-  border-color: #ffdc6a;
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
-}
 
 
 /* .pass-card.recommended {
@@ -161,7 +160,7 @@ body {
   line-height: 1.5;
 }
 
-button {
+/* button {
   padding: 1rem 2.5rem;
   font-size: 1rem;
   font-weight: 700;
@@ -169,32 +168,8 @@ button {
   border-radius: var(--border-radius);
   cursor: pointer;
   transition: all 0.3s ease;
-}
+} */
 
-.select-btn,
-.next-btn,
-.submit-btn {
-  background: var(--color-text);
-  color: var(--color-background);
-}
-
-.select-btn:hover,
-.next-btn:hover,
-.submit-btn:hover {
-  background: var(--color-border);
-  transform: translateY(-2px);
-}
-
-.back-btn {
-  background: transparent;
-  color: var(--color-text);
-  border: 2px solid var(--color-text);
-}
-
-.back-btn:hover {
-  background: var(--color-text);
-  color: var(--color-background);
-}
 
 .button-row {
   display: flex;
@@ -206,78 +181,6 @@ button {
   margin-top: var(--space-lg);
 }
 
-form > div {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.form-sections {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.form-section {
-  background: var(--color-surface-dark);
-  border: 1px solid var(--color-surface-darker);
-  border-radius: var(--border-radius);
-  padding: var(--space-md);
-}
-
-.form-section h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
-  color: var(--color-text);
-}
-
-.input-row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.input-group {
-  display: flex;
-  flex-direction: column;
-}
-
-.full-width {
-  grid-column-start: 1;
-  grid-column-end: -1;
-  margin-bottom: 1.5rem;
-}
-
-label {
-  color: var(--color-text-muted);
-  margin-bottom: 0.5rem;
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
-input,
-select,
-textarea {
-  padding: 0.875rem;
-  border: 1px solid var(--color-surface-darker);
-  border-radius: var(--border-radius);
-  background: #111;
-  color: var(--color-text);
-  font-size: 0.95rem;
-  transition: border-color 0.3s ease;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  border-color: var(--color-text);
-}
-
-input::placeholder {
-  color: var(--color-text-secondary);
-}
 
 .confirmation-layout {
   display: grid;
@@ -369,62 +272,6 @@ input::placeholder {
 }
 
 
-/*---------- Next button styling ----------*/
-/* https://uiverse.io/adamgiebl/new-bird-34 */
-
-.cssbuttons-io-button {
-  background: #FFC50F;
-  color: rgb(0, 0, 0);
-  font-family: 'Manrope', sans-serif;
-  padding: 1.5rem;
-  padding-left: 1.2rem;
-  font-size: 1rem;
-  font-weight: 600;
-  border-radius: 0.9rem;
-  border: none;
-  letter-spacing: 0.05rem;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  position: relative;
-  height: 2.8rem;
-  padding-right: 3.3rem;
-  cursor: pointer;
-}
-
-.cssbuttons-io-button .icon {
-  background: white;
-  margin-left: 1em;
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 2.4rem;
-  width: 2.4rem;
-  border-radius: 0.7rem;
-  box-shadow: 0.1rem 0.1rem 0.6rem 0.6rem #FFC50F;
-  right: 0.3rem;
-  transition: all 0.3s;
-}
-
-/* https://www.w3schools.com/cssref/func_calc.php */
-.cssbuttons-io-button:hover .icon {
-  width: calc(100% - 0.6rem);
-}
-
-.cssbuttons-io-button .icon svg {
-  width: 1.1em;
-  transition: transform 0.3s;
-  color: #000000;
-}
-
-.cssbuttons-io-button:hover .icon svg {
-  transform: translateX(0.1em);
-}
-
-.cssbuttons-io-button:active .icon {
-  transform: scale(0.95);
-}
 
 /* ------------------------------------------- */
 

@@ -224,6 +224,196 @@ body {
   color: #0a0a0a; 
 }
 
+/* https://uiverse.io/BHARGAVPATEL1244/great-catfish-18 */
+/* https://www.w3schools.com/cssref/func_cubic-bezier.php */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate3d */
+
+/* button styles white */
+.btn-style-white {
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s ease;
+}
+
+.btn-style-white span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-style-white:hover span {
+  color: #0a0a0a;
+}
+
+.btn-style-white::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: var( --color-surface-light);
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-style-white:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-style-white:focus-visible {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
+}
+
+.btn-style-white:active {
+  transform: scale(0.95);
+}
+
+/*button style black */
+.btn-style-black {
+  cursor: pointer;
+  border: none;
+  padding: 0.9rem 2rem;
+  margin: 0;
+  font-family: inherit;
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.05rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: var(--color-surface-light);
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-style-black span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+}
+
+.btn-style-black:hover span {
+  color: #0a0a0a;
+}
+
+.btn-style-black::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 120%;
+  height: 100%;
+  z-index: 0;
+  background: #000;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-style-black:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.btn-style-black:focus-visible {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 0.25rem;
+}
+
+
+form > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.form-sections {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.form-section {
+  background: var(--color-surface-dark);
+  border: 1px solid var(--color-surface-darker);
+  border-radius: var(--border-radius);
+  padding: var(--space-md);
+}
+
+.form-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  grid-column-start: 1;
+  grid-column-end: -1;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  padding: 0.875rem;
+  border: 1px solid var(--color-surface-darker);
+  border-radius: var(--border-radius);
+  background: #111;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-text);
+}
+
+input::placeholder {
+  color: var(--color-text-secondary);
+}
+
 /* Tablet */
 @media (min-width: 48rem) {
   .logo-text {
