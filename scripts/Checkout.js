@@ -21,6 +21,17 @@ const checkoutData = {
 const CHECKOUT_STEPS = ['step-1', 'step-2', 'step-3'];
 const TOTAL_STEPS = CHECKOUT_STEPS.length;
 
+
+// Set unselected for all cards on load
+// https://www.geeksforgeeks.org/html/difference-between-domcontentloaded-and-load-events/
+// https://www.w3schools.com/jsref/jsref_foreach.asp
+document.addEventListener('DOMContentLoaded', () => {
+    const allCards = document.querySelectorAll('.pass-card');
+    allCards.forEach(card => {
+        card.classList.add('unselected');
+    });
+});
+
 // CSS-Tricks updateStepVisibility() function
 // purpose: update progress indicator visual
 function updateStepVisibility(stepIndex) {
@@ -163,11 +174,11 @@ function handleFormSubmit() {
 document.querySelectorAll('.next-btn').forEach(btn => {
   btn.addEventListener('click', (e) => {
     e.preventDefault();
-    if (currentFormStep === 0) {
+    if (currentFormStep === 0) {    // First step next button
       const selected = document.querySelector('.pass-card.selected');
       if (selected) {selectMembership(selected);}
       else {alert('Please select a membership option to proceed.');}
-    } else if (currentFormStep === 1) {
+    } else if (currentFormStep === 1) { // Second step next button
       validateUserDetails();
     }
   });
@@ -193,12 +204,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Click handler 
   document.addEventListener('click', (event) => {
-    const el = event.target.closest('.pass-card, .next-btn, .back-btn, #final-submit');
-    if (!el) return;
+    const card = event.target.closest('.pass-card');
+    if (!card) return;
     event.preventDefault();
 
-    if (el.classList.contains('pass-card')) {
-      selectCard(el);
+    if (card.classList.contains('pass-card')) {
+      selectCard(card);
     }
   });
 
@@ -219,9 +230,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const all = document.querySelectorAll('.pass-card');
     all.forEach(c => {
       c.classList.remove('selected');
+      c.classList.add('unselected');
       c.setAttribute('aria-pressed', 'false');
     });
     card.classList.add('selected');
+    card.classList.remove('unselected');
     card.setAttribute('aria-pressed', 'true');
   }
 });
