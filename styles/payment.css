@@ -78,7 +78,10 @@ body {
   transition: all 0.3s ease;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
-
+.pass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
 .selected {
   border-color: #FFC50F;
   transform: translateY(-5px);
@@ -99,15 +102,16 @@ body {
 .card-badge {
   position: absolute;
   top: 0;
-  right: 6.5rem;
-  background: var(--color-text);
-  color: var(--color-background);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
   font-weight: 700;
-  padding: 0.5rem 1rem;
-  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  letter-spacing: .03em;
+  padding: .5rem 1.5rem;
+  border-radius: 0 0 0.5rem 0.5rem;
   min-width: 8rem;
-  font-size: 0.9rem;
-  letter-spacing: 0.05em;
+  text-align: center;
 }
 
 .recommended-badge {
@@ -118,9 +122,10 @@ body {
   color: var(--color-text);
   font-weight: 700;
   font-size: 0.7rem;
-  padding: 0.4rem 0.8rem;
-  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  padding: 0.5rem 0.8rem 0.7rem;
   letter-spacing: 0.05em;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  height: 2.5rem;
 }
 
 .card-body {
@@ -144,8 +149,8 @@ body {
 
 .discount {
   color: var(--color-border-subtle);
-  margin: 0.5rem 0 1.5rem;
   font-size: 0.9rem;
+  margin: 0.5rem 0 1.5rem;
 }
 
 .card-description {
@@ -204,6 +209,33 @@ button {
   justify-content: center;
   align-items: center;
   margin-top: var(--space-lg);
+}
+.back-btn {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 0.75rem 2rem;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.back-btn:active {
+  transform: scale(0.95);
+}
+
+.back-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
 }
 
 form > div {
@@ -308,7 +340,7 @@ input::placeholder {
   align-items: center;
   padding: 0.75rem 0;
   color: var(--color-text-muted);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  /* border-bottom: 1px solid rgba(255, 255, 255, 0.05); */
 }
 
 .summary-item:last-child {

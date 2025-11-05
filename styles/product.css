@@ -9,6 +9,7 @@
   text-align: center;
   margin: 0 auto 4rem;
   max-width: 50rem;
+  justify-items: center;
 }
 
 .sub-heading h1 {
@@ -16,7 +17,7 @@
   font-weight: 700;
   letter-spacing: 0.05rem;
   color: var(--color-text);
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
   line-height: 1.2;
 }
 
@@ -25,7 +26,7 @@
   line-height: 1.6;
   color: var(--color-text-muted);
   max-width: 45rem;
-  margin: 0 auto;
+  margin-bottom: 2rem;
 }
 
 /* Flex Container for Cards */
@@ -41,24 +42,17 @@
 /* Card */
 .pass-card {
   position: relative;
-  flex: 1;
-  min-width: 280px;
-  max-width: 350px;
-  background: #fff;
-  color: #111;
-  border-radius: 0.5rem;
+  width: 22rem;
+  min-width: 22rem;
+  background: var(--color-surface-dark);
+  border: 2px solid var(--color-surface-darker);
+  border-radius: var(--border-radius);
   padding: 2.5rem 1.75rem 2rem;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-.pass-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
-}
 
 /* Tag at top */
 .card-badge {
@@ -74,6 +68,20 @@
   border-radius: 0 0 0.5rem 0.5rem;
   min-width: 8rem;
   text-align: center;
+}
+
+.recommended-badge {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  background: #4CAF50;
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.5rem 0.8rem 0.7rem;
+  letter-spacing: 0.05em;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  height: 2.5rem;
 }
 
 .card-body {
@@ -101,84 +109,28 @@
 
 /* Subtext */
 .discount {
-  color: #999;
+  color: var(--color-border-subtle);
   font-size: 0.9rem;
   margin: 0.5rem 0 1.5rem;
 }
 
 /* Body text */
 .card-description {
-  color: #333;
+  color: var(--color-border);
   margin-bottom: 1rem;
-  font-size: 0.95rem;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .card-suggestion {
-  color: #111;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
   font-weight: 600;
+  line-height: 1.5;
   margin-bottom: 2rem;
-  font-size: 0.9rem;
 }
 
-/* Button */
-.buy-btn {
-  outline: none;
-  cursor: pointer;
-  border: none;
-  padding: 0.9rem 2rem;
-  margin-top: auto;
-  font-family: inherit;
-  position: relative;
-  display: block;
-  letter-spacing: 0.05rem;
-  font-weight: 700;
-  font-size: 0.9rem;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--color-primary);
-  color: ghostwhite;
-  text-decoration: none;
-  text-align: center;
-  width: 100%;
-  transition: all 0.3s ease;
-}
-
-.buy-btn span {
-  position: relative;
-  z-index: 10;
-  transition: color 0.4s;
-}
-
-.buy-btn:hover span {
-  color: #0a0a0a; 
-}
-
-.buy-btn::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 120%;
-  height: 100%;
-  z-index: 0;
-  background: #000;
-  left: -10%;
-  transform: skew(30deg);
-  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
-}
-
-.buy-btn:hover::before {
-  transform: translate3d(100%, 0, 0);
-}
-
-.buy-btn:focus {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 0.25rem;
-}
-
-.buy-btn:active {
-  transform: scale(0.98);
+.buy-btn{
+  width:18rem;
 }
 
 /* Mobile & Tablet Responsive */
