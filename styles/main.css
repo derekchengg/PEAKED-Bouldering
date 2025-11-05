@@ -1,4 +1,7 @@
-
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.75rem; /* so that the section stops below the nav bar */
+}
 
 /* Hero Section */
 .hero {
