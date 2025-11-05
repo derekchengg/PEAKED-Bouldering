@@ -9,10 +9,10 @@
 
 .description-text {
   display: flex;
-  /* flex-direction: column; */
+
   justify-content: center;
   align-items: center;
-  /* text-align: center; */
+
   min-height: 40rem;
   padding: 2rem;
   gap: 10rem;
@@ -20,27 +20,21 @@
 }
 
 .description-text h3 {
-  /* flex: 1;
-  display:inline-block; */
   font-size: 2rem;
   font-weight: 700;
   color: #333;
   margin: 0;
-  /* text-align: center;
-  margin:3rem auto; */
 
-  /* align-self: flex-start; https://developer.mozilla.org/en-US/docs/Web/CSS/align-self */
 }
 
 .description-text p {
-  /* display: inline-block; */
-  /* flex: 1; */
+
   font-size: 0.95rem;
   line-height: 1.8;
   color: #333;
   max-width: 50rem;
   margin: 0;
-  /* margin-bottom: 2rem; */
+
 }
 
 .team-section {
@@ -87,15 +81,31 @@
   display: inline-block;
   align-self: flex-start;
 }
-/* 
-.team-content h3 {
-  font-size: 2rem;
-  padding-top: 4rem;
-  padding-left: 2rem;
-  font-weight: 700;
-  display: inline-block;
-  align-self: flex-start;
-} */
+
+@media (max-width: 48rem) {
+  .team-content {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
 
 
+  .content-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+
+@media (max-width: 76rem){
+  .description-text {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+}
 
