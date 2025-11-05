@@ -44,3 +44,9 @@
 - Fitness World. **Membership Page Design Inspiration**. Retrieved from [https://fitnessworld.ca/join/](https://fitnessworld.ca/join/)
 
 - Hive Climbing. **Membership Design Inspiration**. Retrieved from [https://www.hiveclimbing.com/](https://www.hiveclimbing.com/)
+
+- Unsplash. (n.d.). A man climbing up the side of a climbing wall [Photograph]. Unsplash. https://unsplash.com/photos/wcltFcAMzAs
+
+- Shelley, A. (2021, June 23). Man in black helmet climbing on brown tree during daytime [Photograph]. 
+
+- Unknown author. (n.d.). Orange and red wall climbing [Photograph]. Unsplash. https://unsplash.com/photos/orange-and-red-wall-climbing-oyPLmauJzzo
