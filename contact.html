@@ -5,27 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PEAKED - Bouldering Gym</title>
-    <link rel="stylesheet" href="../styles/general.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/general.css">
+    <link rel="stylesheet" href="./styles/contact.css">
+    <script src="./scripts/dropDown.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=groups">
 
-
-    <script src="../scripts/dropDown.js"></script>
 </head>
 
 <body>
     <nav class="navbar">
         <div class="top-nav-level">
             <div class="logo">
-                <a href="#"><span class="logo-text">PEAKED</span></a>
+                <a href="./main.html"><span class="logo-text">PEAKED</span></a>
             </div>
             <div class="hamburger-container">
+                <!-- Hamburger icon -->
                 <button class="hamburger" id="menu" aria-label="Toggle navigation menu" aria-expanded="false">
-                    <span class="hamburger-icon">&#9776;</span>
-                </button>
+                    <span class="hamburger-icon">&#9776;</span></button>
             </div>
         </div>
         <div class="nav-links">
@@ -38,93 +37,90 @@
         </div>
     </nav>
 
+
     <section class="contact-section">
-        <div class="contact-content">
-            <form class="contact-form">
-                <div class="form-section">
-                    <h1>Contact Us</h1>
+        <div class="section-header">
+            <p class="contact-subtitle">CONTACT US</p>
+            <h1 class="contact-title">Get in touch with Peaked</h1>
+            <p class="contact-description">
+                We love hearing from our climbers — whether you have a question about passes, events, or group bookings,
+                we’re always happy to help.
+            </p>
 
-                    <div class="input-row">
-                        <div class="input-group">
-                            <label for="first-name">First Name</label>
-                            <input id="first-name" type="text" placeholder="Enter First Name" required>
-                        </div>
-                        <div class="input-group">
-                            <label for="last-name">Last Name</label>
-                            <input id="last-name" type="text" placeholder="Enter Last Name" required>
-                        </div>
-                    </div>
+            <div class="contact-card">
+                <div class="contact-icon">📧</div>
+                <div class="contact-info">
+                    <p>Email:</p>
+                    <strong>hello@peakedclimb.ca</strong>
+                </div>
+            </div>
 
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <div class="contact-info">
+                    <p>Phone:</p>
+                    <strong>(604) 555-2913</strong>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <div class="contact-info">
+                    <p>Visit Us:</p>
+                    <strong>245 Summit Avenue, Vancouver, BC V5K 3M2</strong>
+                </div>
+            </div>
+            <p class="social-title">Reach out to us on:</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Visit our Facebook page">
+                    <i class="fa fa-facebook" aria-hidden="true"></i>
+                </a>
+                <a href="#" aria-label="Visit our Instagram page">
+                    <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <div class="form-section">
+                <div class="input-row">
                     <div class="input-group">
-                        <label for="email">Email</label>
-                        <input id="email" type="email" placeholder="example@email.com" required>
+                        <label for="first-name">First Name</label>
+                        <input id="first-name" type="text" placeholder="Enter First Name" required>
                     </div>
-
                     <div class="input-group">
-                        <label for="message">Message</label>
-                        <input id="message" placeholder="Enter your message" required></input>
-                    </div>
-
-                    <div class="button-row">
-                        <button class="btn-style-black"><span>Send</span></button>
+                        <label for="last-name">Last Name</label>
+                        <input id="last-name" type="text" placeholder="Enter Last Name" required>
                     </div>
                 </div>
-            </form>
-        </div>
-    </section>
 
-    <!-- <section class="contact-section">
-            <div class="contact-content">
-                    <form class="contact-form">
-                        <div class="form-section">
-                            <h1>Contact Us</h1>
-                            <div class="input-row">
-                                <div class="input-group">
-                                    <label for="first-name">First Name </label>
-                                    <input id="first-name" type="text"
-                                        placeholder="Enter First Name"
-                                        required />
-                                </div>
-                                <div class="input-group">
-                                    <label for="last-name">Last Name</label>
-                                    <input id="last-name" type="text"
-                                        placeholder="Enter Last Name"
-                                        required />
-                                </div>
-                            </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="example@email.com" required>
+                </div>
 
-                            <div class="input-row">
-                                <div class="input-group full-width">
-                                    <label for="email">Email</label>
-                                    <input id="email" type="email"
-                                        placeholder="example@email.com" />
-                                </div>
-                                <div class="input-group full-width">
-                                    <label for="message">Message</label>
-                                    <input id="message" type="text"
-                                        placeholder="Enter a Message" />
-                                </div>
-                            </div>
-                            
-                             <div class="button-row">
-                                <button class="btn-style-black">
-                                <span>Send</span>
-                                </button>
-                            </div>
+                <div class="input-group">
+                    <label for="message-title">Title</label>
+                    <input id="message-title" placeholder="Enter a title" required></input>
+                </div>
+                <div class="input-group">
+                    <label for="message-text">Message</label>
+                    <textarea id="message-text" placeholder="Enter your message" required></textarea>
+                </div>
 
-                            
-                        </div>
-
-                    </form>
+                <div class="button-row">
+                    <button class="btn-style-black"><span>Send</span></button>
+                </div>
             </div>
-        </section> -->
-
+        </form>
+    </section>
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-column">
                 <h4>Explore</h4>
                 <ul>
                     <li><a href="./productPage.html">Passes</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
                     <li><a href="#community-section">Community Events</a></li>
 
                 </ul>
@@ -134,7 +130,6 @@
                 <ul>
                     <li><a href="./aboutPage.html">About Us</a></li>
                     <li><a href="#location-section">Location & Hours</a></li>
-                    <li><a href="./contact.html">Contact Us</a></li>
                 </ul>
             </div>
             <div class="footer-column">
@@ -150,8 +145,4 @@
             </div>
         </div>
     </footer>
-
-
 </body>
-
-</html>
