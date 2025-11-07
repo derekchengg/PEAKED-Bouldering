@@ -6,11 +6,9 @@
 
 }
 
-
 .form-section{
  margin: 2rem;
 }
-
 
 
 .contact-section{
@@ -76,6 +74,9 @@
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
   border: 2px solid var(--color-accent);
 }
+.btn-style-black{
+  border: #1a1a1a 2px solid;
+}
 
 
 .contact-icon {
@@ -85,7 +86,7 @@
   background: var(--color-background);
   color: var(--color-primary);
   font-size: 1.3rem;
-  width: 3rem;
+  min-width: 3rem;
   height: 3rem;
   border-radius: 10px;
   margin-right: 1rem;
@@ -97,6 +98,8 @@
   color: #ffffff;
   font-size: 0.9rem;
   font-weight: 600;
+  min-width: 4rem;
+  text-align: right;
 }
 
 .contact-link {
@@ -137,6 +140,9 @@
   color: #fff;
   transform: translateY(-2px);
 }
+#message-text{
+  width:100%;
+}
 
 
 @media (max-width: 48rem) {
@@ -144,21 +150,32 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    padding: 2rem 1rem;
+    padding: 1rem;
     display: block;
+    width: 100%;
   }
+  
  
   .section-header {
-    width: 25rem;
+    width: 100%;
+    margin:0rem 0rem 2rem 0rem;
   }
-
+  .contact-form{
+    width: 100%;
+  }
+  .form-section{
+    margin:0rem;
+    padding:1rem;
+    gap:1rem;
+  }
+  .contact-info-title {
+    display:none;
+}
 }
 
 
 
 @media (max-width: 20rem){
-  .section-header {
-    width: 16rem;
-  }
+  
 }
 
