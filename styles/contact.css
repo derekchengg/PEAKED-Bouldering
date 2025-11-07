@@ -142,6 +142,19 @@
   .contact-section {
     justify-content: center;
     flex-direction: column;
+    padding: 2rem 1rem;
+  }
 
+  .contact-card {
+    width: 100%
+  }
+  .contact-form {
+    width: 100%;
+  }
+
+  .section-header {
+    text-align: left;
   }
 }
+
+
