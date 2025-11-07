@@ -353,10 +353,6 @@ body {
     align-items: center;
   }
 
-  .progress-indicator {
-    width:auto;
-  }
-
   .pass-card {
     width: 100%;
     max-width: 40rem;
