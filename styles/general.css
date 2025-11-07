@@ -188,6 +188,11 @@ body {
   outline: 2px solid var(--color-primary);
   outline-offset: 0.25rem;
 }
+.footer h2{
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+}
 
 .social-icons {
   display: flex;
@@ -205,14 +210,6 @@ body {
   text-decoration: none;
   color: var(--color-text);
   transition: all 0.3s ease;
-}
-
-/* Make sure the SVG inherits color and scales nicely */
-.social-icons a svg {
-  width: 1.25rem;       /* adjusts icon size */
-  height: 1.25rem;
-  fill: currentColor;   /* inherits the parent’s text color */
-  display: block;       /* avoids stray spacing */
 }
 
 .social-icons a:hover {
