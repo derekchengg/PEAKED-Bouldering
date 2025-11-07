@@ -43,7 +43,7 @@
 .pass-card {
   position: relative;
   width: 22rem;
-  min-width: 22rem;
+  /* min-width: 22rem; */
   background: var(--color-surface-dark);
   border: 2px solid var(--color-surface-darker);
   border-radius: var(--border-radius);
@@ -136,7 +136,7 @@
 /* Mobile & Tablet Responsive */
 @media (max-width: 55rem) {
   .membership-container {
-    padding: 4rem 1rem 2rem;
+    padding: 7rem 1rem 2rem;
   }
 
   .membership-flex {
