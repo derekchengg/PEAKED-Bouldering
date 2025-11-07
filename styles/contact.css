@@ -145,7 +145,20 @@
     justify-content: center;
     flex-direction: column;
     padding: 2rem 1rem;
+    display: block;
+  }
+ 
+  .section-header {
+    width: 25rem;
   }
 
-
 }
+
+
+
+@media (max-width: 20rem){
+  .section-header {
+    width: 16rem;
+  }
+}
+
