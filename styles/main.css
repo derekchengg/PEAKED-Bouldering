@@ -181,11 +181,12 @@ html {
   transform: translateY(-0.25rem);
 } */
 
-.feature-icon {
-  font-size: 2.5rem;
-  margin-bottom: var(--space-sm);
-  display: block;
-  color: var(--color-primary);
+.feature-icon svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  max-width: 100%;
+  max-height: 100%;
+  padding-bottom: 0.5rem;
 }
 
 .feature-card h3 {
