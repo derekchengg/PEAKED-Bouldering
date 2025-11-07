@@ -252,8 +252,7 @@ body {
 
 /* button styles white */
 .btn-style-white,
-.join-button,
-.btn-open {
+.join-button {
   color: black;
 }
 
