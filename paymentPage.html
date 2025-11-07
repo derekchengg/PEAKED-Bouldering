@@ -1,211 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join PEAKED - Membership Checkout</title>
-    <link rel="stylesheet" href="./styles/general.css">
-    <link rel="stylesheet" href="./styles/payment.css">
-    <script src="./scripts/Checkout.js" defer></script>
-    <script src="./scripts/dropDown.js" defer></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=groups">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Join PEAKED - Membership Checkout</title>
+        <link rel="stylesheet" href="./styles/general.css">
+        <link rel="stylesheet" href="./styles/payment.css">
+        <script src="./scripts/Checkout.js" defer></script>
+        <script src="./scripts/dropDown.js" defer></script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+            integrity="sha512-rXhQ6O1PtEXZkLfO0QW9nUKp+zXvs15MKpnfPRN0pb2eb4D9v8dQ+6hKXH2RZJrL76xkMWK4xqjC0AJ+Lx9l0w=="
+            crossorigin="anonymous" referrerpolicy="no-referrer">
 
-</head>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
 
-<body>
-    <nav class="navbar">
-        <div class="top-nav-level">
-            <div class="logo">
-                <a href="./main.html"><span class="logo-text">PEAKED</span></a>
-            </div>
-            <div class="hamburger-container">
-                <button class="hamburger" id="menu" aria-label="Toggle navigation menu" aria-expanded="false">
-                    <span class="hamburger-icon">&#9776;</span>
-                </button>
-            </div>
-        </div>
+    </head>
 
-        <div class="nav-links">
-            <ul>
-                <li><a href="./main.html">Home</a></li>
-                <li><a href="./productPage.html">Passes</a></li>
-                <li><a href="./about.html">About Us</a></li>
-                <li><a href="./contact.html">Contacts</a></li>
-            </ul>
-        </div>
-
-    </nav>
-
-    <!-- Progress Indicator -->
-    <div class="progress-indicator">
-        <div class="progress-step active">
-            <p class="step-label">SELECT MEMBERSHIP</p>
-        </div>
-        <div class="progress-step">
-            <p class="step-label">YOUR DETAILS</p>
-        </div>
-        <div class="progress-step">
-            <p class="step-label">CONFIRM & PAY</p>
-        </div>
-    </div>
-
-    <!-- Step 1: Membership Selection -->
-    <div class="checkout-step active" id="step-1">
-        <div class="step-container">
-            <h2 class="step-title">Select a membership</h2>
-
-            <div class="membership-flex">
-                <div class="pass-card" data-pass="day" data-price="24" aria-label="Select Day Pass" role="button"
-                    tabindex="0">
-                    <div class="card-badge">Day Pass</div>
-                    <div class="card-body">
-                        <p class="amount"><span class="currency">$</span>24</p>
-                        <p class="discount">regular price</p>
-                        <p class="card-description">
-                            Drop in anytime for a full day of climbing.
-                        </p>
-                        <p class="card-suggestion">
-                            Perfect for visitors or those just testing the
-                            walls before committing.
-                        </p>
-                        <!-- <button class="select-btn">Select</button> -->
-                    </div>
+    <body>
+        <nav class="navbar">
+            <div class="top-nav-level">
+                <div class="logo">
+                    <a href="./main.html"><span
+                            class="logo-text">PEAKED</span></a>
                 </div>
-
-                <div class="pass-card" data-pass="monthly" data-price="150" aria-label="Select Monthly Pass"
-                    role="button" tabindex="0">
-                    <div class="card-badge">Monthly Pass</div>
-                    <div class="card-body">
-                        <p class="amount"><span class="currency">$</span>150</p>
-                        <p class="discount">save 58%</p>
-                        <p class="card-description">Climb up to 15 times a
-                            month.</p>
-                        <p class="card-suggestion">Great for regulars who
-                            want flexibility without the full
-                            commitment.</p>
-                        <!-- <button class="select-btn">Select</button> -->
-                    </div>
-                </div>
-
-                <div class="pass-card recommended" data-pass="annual" data-price="1200" aria-label="Select Annual Pass"
-                    role="button" tabindex="0">
-                    <div class="card-badge">Annual Pass</div>
-                    <div class="recommended-badge"></div>
-                    <div class="card-body">
-                        <p class="amount"><span class="currency">$</span>1200</p>
-                        <p class="discount">save over 75%</p>
-                        <p class="card-description">Unlimited climbing all
-                            year long.</p>
-                        <p class="card-suggestion">The best value for
-                            dedicated climbers who are fully committed.</p>
-                        <!-- <button class="select-btn">Select</button> -->
-                    </div>
+                <div class="hamburger-container">
+                    <button class="hamburger" id="menu"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span class="hamburger-icon">&#9776;</span>
+                    </button>
                 </div>
             </div>
-            <div class="button-row">
-                <button class="btn-style-white next-btn">
-                    <span>Next Step</span>
-                </button>
 
-                <!-- <button type="button" class="next-btn">Next Step</button> -->
+            <div class="nav-links">
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./productPage.html">Passes</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contacts</a></li>
+                </ul>
+            </div>
+
+        </nav>
+
+        <!-- Progress Indicator -->
+        <div class="progress-indicator">
+            <div class="progress-step active">
+                <p class="step-label">SELECT MEMBERSHIP</p>
+            </div>
+            <div class="progress-step">
+                <p class="step-label">YOUR DETAILS</p>
+            </div>
+            <div class="progress-step">
+                <p class="step-label">CONFIRM & PAY</p>
             </div>
         </div>
-    </div>
 
-    <!-- Step 2: Your Details -->
-    <!-- ideally everything in the form should be required but for everyone's convenience, we made everything but the name optional -->
-    <div class="checkout-step" id="step-2">
-        <div class="step-container wide">
-            <h2 class="step-title">Your Details</h2>
+        <!-- Step 1: Membership Selection -->
+        <div class="checkout-step active" id="step-1">
+            <div class="step-container">
+                <h1 class="step-title">Select a membership</h1>
 
-            <form id="checkout-form">
-                <div class="form-sections">
-                    <!-- Personal Information -->
-                    <div class="form-section">
-                        <h3>Personal Information</h3>
+                <div class="membership-flex">
+                    <div class="pass-card" data-pass="day" data-price="24"
+                        role="button" tabindex="0"
+                        aria-label="Day Pass">
+                        <div class="card-badge">Day Pass</div>
+                        <div class="card-body">
+                            <p class="amount"><span
+                                    class="currency">$</span>24</p>
+                            <p class="discount">regular price</p>
+                            <p class="card-description">
+                                Drop in anytime for a full day of climbing.
+                            </p>
+                            <p class="card-suggestion">
+                                Perfect for visitors or those just testing the
+                                walls before committing.
+                            </p>
+                            <!-- <button class="select-btn">Select</button> -->
+                        </div>
+                    </div>
 
-                        <div class="input-row">
-                            <div class="input-group">
-                                <label for="first-name">First Name *</label>
-                                <input id="first-name" type="text" placeholder="Enter First Name" required>
+                    <div class="pass-card" data-pass="monthly" data-price="150"
+                        aria-label="Monthly Pass"
+                        role="button" tabindex="0">
+                        <div class="card-badge">Monthly Pass</div>
+                        <div class="card-body">
+                            <p class="amount"><span
+                                    class="currency">$</span>150</p>
+                            <p class="discount">save 58%</p>
+                            <p class="card-description">Climb up to 15 times a
+                                month.</p>
+                            <p class="card-suggestion">Great for regulars who
+                                want flexibility without the full
+                                commitment.</p>
+                            <!-- <button class="select-btn">Select</button> -->
+                        </div>
+                    </div>
+
+                    <div class="pass-card recommended" data-pass="annual"
+                        data-price="1200" aria-label="Annual Pass"
+                        role="button" tabindex="0">
+                        <div class="card-badge">Annual Pass</div>
+                        <div class="recommended-badge"></div>
+                        <div class="card-body">
+                            <p class="amount"><span
+                                    class="currency">$</span>1200</p>
+                            <p class="discount">save over 75%</p>
+                            <p class="card-description">Unlimited climbing all
+                                year long.</p>
+                            <p class="card-suggestion">The best value for
+                                dedicated climbers who are fully committed.</p>
+                            <!-- <button class="select-btn">Select</button> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="button-row">
+                    <button class="btn-style-white next-btn">
+                        <span>Next Step</span>
+                    </button>
+
+                    <!-- <button type="button" class="next-btn">Next Step</button> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: Your Details -->
+        <!-- ideally everything in the form should be required but for everyone's convenience, we made everything but the name optional -->
+        <div class="checkout-step" id="step-2">
+            <div class="step-container wide">
+                <h2 class="step-title">Your Details</h2>
+
+                <form id="checkout-form">
+                    <div class="form-sections">
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input id="first-name" type="text"
+                                        placeholder="Enter First Name" required>
+                                </div>
+                                <div class="input-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input id="last-name" type="text"
+                                        placeholder="Enter Last Name" required>
+                                </div>
                             </div>
-                            <div class="input-group">
-                                <label for="last-name">Last Name *</label>
-                                <input id="last-name" type="text" placeholder="Enter Last Name" required>
+
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <label for="email">Email</label>
+                                    <input id="email" type="email"
+                                        placeholder="example@email.com">
+                                </div>
+                                <div class="input-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input id="phone" type="tel"
+                                        placeholder="(555) 123-4567">
+                                </div>
                             </div>
                         </div>
 
-                        <div class="input-row">
-                            <div class="input-group">
-                                <label for="email">Email</label>
-                                <input id="email" type="email" placeholder="example@email.com">
+                        <!-- Address Information -->
+                        <div class="form-section">
+                            <h3>Address</h3>
+
+                            <div class="input-group full-width">
+                                <label for="address">Street Address</label>
+                                <input id="address" type="text"
+                                    placeholder="123 Main St">
                             </div>
-                            <div class="input-group">
-                                <label for="phone">Phone Number</label>
-                                <input id="phone" type="tel" placeholder="(555) 123-4567">
+
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <label for="city">City</label>
+                                    <input id="city" type="text"
+                                        placeholder="Enter City">
+                                </div>
+                                <div class="input-group">
+                                    <label for="state">Province/State</label>
+                                    <input id="state" type="text"
+                                        placeholder="BC">
+                                </div>
+                            </div>
+
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <label for="postal">Postal Code</label>
+                                    <input id="postal" type="text"
+                                        placeholder="A1A 1A1">
+                                </div>
+                                <div class="input-group">
+                                    <label for="country">Country</label>
+                                    <input id="country" type="text"
+                                        placeholder="Canada">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment Information -->
+                        <div class="form-section">
+                            <h3>Payment Information</h3>
+
+                            <div class="input-group full-width">
+                                <label for="cardholder-name">Cardholder
+                                    Name</label>
+                                <input id="cardholder-name" type="text"
+                                    placeholder="John Doe">
+                            </div>
+
+                            <div class="input-group full-width">
+                                <label for="card-number">Card Number</label>
+                                <input id="card-number" type="text"
+                                    placeholder="1234 5678 9012 3456">
+                            </div>
+
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <label for="expiry">Expiry Date</label>
+                                    <input id="expiry" type="text"
+                                        placeholder="MM/YY">
+                                </div>
+                                <div class="input-group">
+                                    <label for="cvv">CVV</label>
+                                    <input id="cvv" type="text"
+                                        placeholder="123">
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Address Information -->
-                    <div class="form-section">
-                        <h3>Address</h3>
-
-                        <div class="input-group full-width">
-                            <label for="address">Street Address</label>
-                            <input id="address" type="text" placeholder="123 Main St">
-                        </div>
-
-                        <div class="input-row">
-                            <div class="input-group">
-                                <label for="city">City</label>
-                                <input id="city" type="text" placeholder="Enter City">
-                            </div>
-                            <div class="input-group">
-                                <label for="state">Province/State</label>
-                                <input id="state" type="text" placeholder="BC">
-                            </div>
-                        </div>
-
-                        <div class="input-row">
-                            <div class="input-group">
-                                <label for="postal">Postal Code</label>
-                                <input id="postal" type="text" placeholder="A1A 1A1">
-                            </div>
-                            <div class="input-group">
-                                <label for="country">Country</label>
-                                <input id="country" type="text" placeholder="Canada">
-                            </div>
-                        </div>
+                    <div class="button-row">
+                        <button class="back-btn">
+                            <span>Back</span>
+                        </button>
+                        <button class="btn-style-white next-btn">
+                            <span>Next Step</span>
+                        </button>
                     </div>
+                </form>
+            </div>
+        </div>
 
-                    <!-- Payment Information -->
-                    <div class="form-section">
-                        <h3>Payment Information</h3>
+        <!-- Step 3: Confirm & Pay -->
+        <div class="checkout-step" id="step-3">
+            <div class="step-container">
+                <h2 class="step-title">Confirm & Pay</h2>
 
-                        <div class="input-group full-width">
-                            <label for="cardholder-name">Cardholder
-                                Name</label>
-                            <input id="cardholder-name" type="text" placeholder="John Doe">
+                <div class="confirmation-layout">
+                    <div class="order-summary">
+                        <h3>Order Summary</h3>
+
+                        <div class="summary-item">
+                            <span>Membership:</span>
+                            <span class="summary-value"
+                                id="confirm-membership">—</span>
                         </div>
 
-                        <div class="input-group full-width">
-                            <label for="card-number">Card Number</label>
-                            <input id="card-number" type="text" placeholder="1234 5678 9012 3456">
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-item">
+                            <span>Subtotal:</span>
+                            <span class="summary-value"
+                                id="confirm-subtotal">—</span>
                         </div>
 
-                        <div class="input-row">
-                            <div class="input-group">
-                                <label for="expiry">Expiry Date</label>
-                                <input id="expiry" type="text" placeholder="MM/YY">
-                            </div>
-                            <div class="input-group">
-                                <label for="cvv">CVV</label>
-                                <input id="cvv" type="text" placeholder="123">
-                            </div>
+                        <div class="summary-item">
+                            <span>Tax (12%):</span>
+                            <span class="summary-value"
+                                id="confirm-tax">—</span>
+                        </div>
+
+                        <div class="summary-item total">
+                            <span>Total:</span>
+                            <span class="summary-value"
+                                id="confirm-total">—</span>
                         </div>
                     </div>
                 </div>
@@ -214,96 +289,66 @@
                     <button class="back-btn">
                         <span>Back</span>
                     </button>
-                    <button class="btn-style-white next-btn">
-                        <span>Next Step</span>
+                    <button class="btn-style-white submit-btn"
+                        id="final-submit">
+                        <span>Complete Purchase</span>
                     </button>
                 </div>
-            </form>
-        </div>
-    </div>
 
-    <!-- Step 3: Confirm & Pay -->
-    <div class="checkout-step" id="step-3">
-        <div class="step-container">
-            <h2 class="step-title">Confirm & Pay</h2>
-
-            <div class="confirmation-layout">
-                <div class="order-summary">
-                    <h3>Order Summary</h3>
-
-                    <div class="summary-item">
-                        <span>Membership:</span>
-                        <span class="summary-value" id="confirm-membership">—</span>
-                    </div>
-
-                    <div class="summary-divider"></div>
-
-                    <div class="summary-item">
-                        <span>Subtotal:</span>
-                        <span class="summary-value" id="confirm-subtotal">—</span>
-                    </div>
-
-                    <div class="summary-item">
-                        <span>Tax (12%):</span>
-                        <span class="summary-value" id="confirm-tax">—</span>
-                    </div>
-
-                    <div class="summary-item total">
-                        <span>Total:</span>
-                        <span class="summary-value" id="confirm-total">—</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="button-row">
-                <button class="back-btn">
-                    <span>Back</span>
-                </button>
-                <button class="btn-style-white submit-btn" id="final-submit">
-                    <span>Complete Purchase</span>
-                </button>
-            </div>
-
-            <div class="success-message" id="success-message" style="display:none;">
-                <h2>Welcome to the PEAKED family, <span id="welcome-name"></span>!</h2>
-                <p>Thank you for joining us. Get ready to reach new
-                    heights!</p>
-            </div>
-        </div>
-    </div>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-column">
-                <h4>Explore</h4>
-                <ul>
-                    <li><a href="./productPage.html">Passes</a></li>
-                    <li><a href="./main.html#community-section">Community Events</a></li>
-
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h4>PEAKED</h4>
-                <ul>
-                    <li><a href="./aboutPage.html">About Us</a></li>
-                    <li><a href="./main.html#location-section">Location & Hours</a></li>
-                    <li><a href="./contact.html">Contact Us</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h4>Follow Us</h4>
-                <div class="social-icons">
-                    <a href="#" aria-label="Visit our Facebook page">
-                        <i class="fa fa-facebook" aria-hidden="true"></i>
-                    </a>
-                    <a href="#" aria-label="Visit our Instagram page">
-                        <i class="fa fa-instagram" aria-hidden="true"></i>
-                    </a>
+                <div class="success-message" id="success-message"
+                    style="display:none;">
+                    <h2>Welcome to the PEAKED family, <span
+                            id="welcome-name"></span>!</h2>
+                    <p>Thank you for joining us. Get ready to reach new
+                        heights!</p>
                 </div>
             </div>
         </div>
-    </footer>
 
-</body>
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./productPage.html">Passes</a></li>
+                        <li><a href="./main.html#community-section">Community
+                                Events</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>PEAKED</h4>
+                    <ul>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./main.html#location-section">Location &
+                                Hours</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Visit our Facebook page">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor"
+                                class="bi bi-facebook" viewBox="0 0 16 16">
+                                <path
+                                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Visit our Instagram page">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor"
+                                class="bi bi-instagram" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
 
 </html>

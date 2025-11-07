@@ -69,7 +69,7 @@ body {
 .pass-card {
   position: relative;
   width: 22rem;
-  min-width: 22rem;
+  /* min-width: 22rem; */
   background: var(--color-surface-dark);
   border: 2px solid var(--color-surface-darker);
   border-radius: var(--border-radius);
@@ -355,7 +355,7 @@ body {
 
   .pass-card {
     width: 100%;
-    max-width: 25rem;
+    max-width: 40rem;
   }
 
   .input-row {
