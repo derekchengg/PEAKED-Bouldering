@@ -1,3 +1,4 @@
+
 :root {
   /* Base colors */
   --color-background: #000;
@@ -45,14 +46,14 @@ body {
 }
 
 /* https://css-tricks.com/inclusively-hidden/ for screen reader */
-.visually-hidden {
+/* .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
-}
+} */
 
 /* Navbar */
 .navbar {
@@ -186,6 +187,11 @@ body {
 .footer-column a:focus {
   outline: 2px solid var(--color-primary);
   outline-offset: 0.25rem;
+}
+.footer h2{
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
 }
 
 .social-icons {
@@ -609,3 +615,4 @@ input::placeholder {
     gap: var(--space-xl);
   }
 }
+
