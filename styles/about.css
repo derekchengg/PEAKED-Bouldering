@@ -101,9 +101,10 @@
   padding-top: 4rem;
   padding-left: 2rem;
   font-weight: 700;
-  display: inline-block;
+  /* display: inline-block; */
   align-self: flex-start;
   letter-spacing: 0.2rem;
+  text-align: center;
 }
 
 .team-content{
